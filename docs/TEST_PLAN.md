@@ -50,6 +50,9 @@ File names get a suffix automatically in `run_mab.sh`; for LoCoMo name
 | C3 | experience bank: bootstrapped (held-out) vs empty | R1: contribution; R2: cost/conflicts. A 1-conversation bank previously hurt; all published runs use an empty bank | ✅ bank from 90 trajectories on conversations 5–10 (~1 h to build, 9.3 MB): no effect. LoCoMo-4 vs D2 (same machine) F1 −0.003 (CI −0.021..+0.016); LME vs B2 judge −0.007 (CI −0.047..+0.033). No longer hurts, but adds nothing. `cached_results/stageC/` | `bash scripts/run_c3.sh` (`ITERRET_BANK_PATH=…`) |
 | C4 | relative-date resolution on/off | R1 praises temporal results; much of that comes from this step | ✅ LoCoMo-4 vs D2 (same machine): F1 −0.094 (CI −0.123..−0.065), almost all from temporal 0.617 → 0.207 (−0.410, 99 losses / 7 wins); other categories unchanged. `cached_results/stageC/` | `ITERRET_RESOLVE_DATES=0` |
 | C5 | facet ranking keyword-only vs keyword+meaning | +0.081 measured on an older config; re-measure | ✅ no measurable effect in the final config. LoCoMo-4 vs D2 F1 −0.010 (CI −0.032..+0.013; multi-hop −0.028 n.s.); LME vs B2 judge +0.017 (CI −0.027..+0.063). The earlier +0.081 does not carry over. `cached_results/stageC/` | `DISABLE_TAG_EMBEDDER_FUSION=1` |
+| C3b | experience bank at 1 retrieval round: empty vs held-out bank, same machine | does the bank help when iteration can't recover what it hints at? (C3 was only tested at 5 rounds) | ✅ no effect at 1 round either. LoCoMo-4 F1 0.200 → 0.204 (answered-paired +0.004, CI −0.006..+0.014); LME judge +0.009 (CI −0.014..+0.037), F1 +0.000. Bank does not help even when iteration is removed. Note: this machine's 1-round LoCoMo-4 has 237/584 no-evidence questions (C1: 0.345 overall), so the rebuilt graphs differ; compare within stage F only. `cached_results/stageF/` | `ITERRET_MAX_ITERATIONS=1 [ITERRET_BANK_PATH=…]` |
+| C3c | larger / more diverse bank | C3's bank used the only 6 held-out LoCoMo conversations; more data might help | ✏️ needs a source beyond LoCoMo (e.g. LME histories, MSC); run after C3b shows whether the bank can help at all | — |
+| C5b | facet fusion: switch audit | C5 showed no F1 change; check it is not a bug | ✅ no bug found. Switch is live (embedder attached in both LoCoMo and LME runners). C5 vs D2 evidence overlap (Jaccard) 0.34, vs 0.45 between two identical-config runs: fusion does change retrieval, but F1 is unchanged. Not logged: how often the 15-tag cap actually binds | — |
 | C6 | evidence presentation | free from A1 (LoCoMo) / done on Qasper | ✅ Qasper | — |
 
 ## Stage D — generalisation and reproducibility
@@ -66,6 +69,15 @@ File names get a suffix automatically in `run_mab.sh`; for LoCoMo name
 |---|---|---|---|
 | E1 | Retrained adapter (w1024) vs base model, Qasper 200 | beat the released adapter by +0.05, never compared with plain Qwen | ✅ cap 1024, same machine: base 0.369, w1024 0.412 (+0.043, CI [+0.008,+0.078]). Released (uncapped, B3) 0.450 — not same cap, so w1024 vs released is unresolved |
 | E2 | S memory span with per-passage (message_mean) writes | span (~5 writes) measured only with token writes | ✅ ran 5 LME q, 32k window covers ~110 of ~1260 passages; 0/5 judge-correct, mean Δo/o ≈0.035. Smoke-level only |
+
+## Stage F — δ-mem paper reproduction (A100 80 GB)
+
+Paper (arXiv 2605.12357, Table 1, Qwen3-4B-Instruct, TSW): LoCoMo avg 40.79 → 46.53; MemoryAgentBench AR 29.54 → 36.48; SF 14.37 → 15.88.
+
+| # | Test | Status |
+|---|---|---|
+| R1 | Authors' LoCoMo harness (`deltamem.eval.locomo_delta`, full history), base vs TSW | ✅ **reproduced.** 1,540 q: base 39.75 vs TSW 45.97 (+6.22, CI +4.62..+7.73); paper 40.79 → 46.53. Per category base/TSW: multi-hop 37.6/35.3 (paper 38.4/42.1), temporal 30.8/35.4, open 10.8/14.7, single 47.2/57.2. δ-mem answers are shorter (6.3 vs 11.2 words) and almost never refuse (2 vs 55 refusal-style answers), so part of the gain is answer style |
+| R2 | Authors' MemoryAgentBench harness, LongMemEval S*, 128k window (we only fit 64k before), base vs TSW | ✅ 300 q: substring EM 15.0 → 16.3 (+1.3, CI −2..+5); EM 6.7 → 9.0 (+2.3, CI 0..+5); F1 17.4 → 19.6 (+2.2, CI −1..+5). Not significant; 128k raised both from ~10 (64k). Paper's AR +7 averages 4 datasets, not directly comparable |
 
 ## Order
 

@@ -1,0 +1,7 @@
+Generating train split: 0 examples [00:00, ? examples/s]Generating train split: 22 examples [00:00, 202.17 examples/s]Generating train split: 22 examples [00:00, 200.15 examples/s]
+/home/shadeform/caimms/external/pydeps/nltk/downloader.py:1554: UserWarning: NLTK will not authorize the non-private download directory '/home/shadeform/nltk_data': it (or an ancestor) is world- or group-writable, so another local user could plant files there. Choose a private location such as ~/nltk_data.
+  for msg in self.incr_download(
+/home/shadeform/caimms/external/pydeps/nltk/downloader.py:980: UserWarning: NLTK will not authorize the non-private download directory '/home/shadeform/nltk_data': it (or an ancestor) is world- or group-writable, so another local user could plant files there. Choose a private location such as ~/nltk_data.
+  for msg in self.incr_download(info_or_id, download_dir, force, (), extract):
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 1/3 [00:00<00:01,  1.09it/s]Loading checkpoint shards:  67%|██████▋   | 2/3 [00:01<00:00,  1.31it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:01<00:00,  1.89it/s]
+`generation_config` default values have been modified to match model-specific defaults: {'do_sample': True}. If this is not desired, please set these values explicitly.

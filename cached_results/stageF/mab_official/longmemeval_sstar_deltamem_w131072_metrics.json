@@ -1,0 +1,1 @@
+{"input_len": 127137.6, "output_len": 13.5567, "memory_construction_time": 0.0, "query_time_len": 34.9616, "exact_match": 9.0, "f1": 19.579, "substring_exact_match": 16.3333, "rougeL_f1": 20.9202, "rougeL_recall": 26.4736, "rougeLsum_f1": 20.9202, "rougeLsum_recall": 26.4736}
