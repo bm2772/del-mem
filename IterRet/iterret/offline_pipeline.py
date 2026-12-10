@@ -1,6 +1,7 @@
 
 from __future__ import annotations
 
+import os
 import sys
 from typing import Any, Dict, List
 
@@ -47,6 +48,9 @@ def construct_experience_banks(
     k_high: int = evaluator.K_HIGH,
 ) -> ExperienceBank:
     bank = ExperienceBank(build_default_embedding_backend())
+    dropped = {"Planning": 0, "Reflection": 0}
+    duplicates = {"Planning": 0, "Reflection": 0}
+    seen: Dict[str, List[Any]] = {}
 
     for record in trajectory_records:
         original_query = record["original_query"]
@@ -66,6 +70,34 @@ def construct_experience_banks(
                     step, reason, advice, quality, module, llm,
                     original_query=original_query, accumulated_evidence=final_evidence,
                 )
+                if entry is None:
+                    dropped[module] += 1
+                    continue
+                if _is_duplicate(bank, entry["experience"], module, seen):
+                    duplicates[module] += 1
+                    continue
                 bank.add_experience(entry["condition"], entry["situation"], entry["experience"], module)
 
+    print(f"[offline] experience bank: kept Planning={len(bank.planning_bank)} Reflection={len(bank.reflection_bank)}; "
+          f"dropped (unparseable / names no action) {dropped}; duplicates removed {duplicates}", file=sys.stderr)
     return bank
+
+
+DEDUP_SIMILARITY = float(os.environ.get("ITERRET_BANK_DEDUP_SIM", "0.92"))
+
+
+def _is_duplicate(bank: ExperienceBank, experience: str, module: str,
+                  seen: Dict[str, List[Any]]) -> bool:
+    """A rule whose text matches (normalised) or is embedding-similar to an
+    already kept rule of the same module is a duplicate. The old bank had
+    ~720 differently-worded copies of a few generic rules."""
+    norm = " ".join(experience.lower().split())
+    texts, embs = seen.setdefault(module + ":text", []), seen.setdefault(module + ":emb", [])
+    if norm in texts:
+        return True
+    emb = bank.backend.encode(experience)
+    if any(bank.backend.similarity(emb, e) >= DEDUP_SIMILARITY for e in embs):
+        return True
+    texts.append(norm)
+    embs.append(emb)
+    return False
