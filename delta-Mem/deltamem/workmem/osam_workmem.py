@@ -655,6 +655,10 @@ def build_answer_prompt(query, system_instruction=None, *,
     return formatted_query
 
 
+_S_CACHE_ENABLED = os.environ.get("OSAM_S_CACHE", "1") != "0"
+_S_CACHE: dict = {}  # single entry: {"key": ..., "snapshot": ...}
+
+
 def answer_with_modes(session, query, *, s_content, prompt_content,
                       system_instruction=None, allow_abstention: bool = False,
                       formatted_query: str | None = None,
@@ -674,14 +678,31 @@ def answer_with_modes(session, query, *, s_content, prompt_content,
     Phase-2 ingest rebuilds and resets S. past_key_values holds only the attention
     KV, not S, so dropping it loses the Phase-1 *context* while keeping the state.
     """
-    # Phase 1: write s_content into S (reset=True clears S first, then writes).
-    # Chunked, since s_content is the whole conversation in vanilla/hybrid.
-    populate_osam_from_evidence(session, s_content, chunk_tokens=INGEST_CHUNK_TOKENS)
     # reuse_context: None = reuse the Phase-1 KV whenever prompt == S content;
     # False forces the decoupled path (drop KV, re-encode the prompt against the
     # finished S) -- the matched control for an S-content swap experiment.
     if reuse_context is None:
         reuse_context = list(prompt_content) == list(s_content)
+    # Phase 1: write s_content into S (reset=True clears S first, then writes).
+    # Chunked, since s_content is the whole conversation in vanilla/hybrid.
+    #
+    # Decoupled path (hybrid): only S survives Phase 1 (the KV is dropped
+    # below), and S is a deterministic function of s_content. Re-ingesting the
+    # full conversation for every question was the hybrid bottleneck (the
+    # chunked ingest re-tokenizes the whole prefix per chunk), so snapshot S
+    # once per distinct s_content and restore it for later questions.
+    # OSAM_S_CACHE=0 disables (identical results, original speed).
+    cache_key = None
+    if not reuse_context and _S_CACHE_ENABLED:
+        cache_key = (hash(tuple(s_content)), len(s_content), PHASE1_WRITE_GRANULARITY)
+    if cache_key is not None and _S_CACHE.get("key") == cache_key:
+        reset_delta_mem_states(session.model)
+        load_delta_mem_online_state(session.model, _S_CACHE["snapshot"])
+    else:
+        populate_osam_from_evidence(session, s_content, chunk_tokens=INGEST_CHUNK_TOKENS)
+        if cache_key is not None:
+            _S_CACHE["key"] = cache_key
+            _S_CACHE["snapshot"] = get_delta_mem_online_state(session.model)
     if reuse_context:
         # Prompt == S content (vanilla): keep the Phase-1 KV context and let
         # Phase 2 ingest only the question suffix -- the same structure as
