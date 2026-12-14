@@ -32,6 +32,11 @@ DATA_FILE    = os.environ.get("CAIMMS_DATA_FILE",   f"{_ROOT}/workmem-vertical/d
 # Overridable because port 8000 is not guaranteed free on a shared workstation.
 VLLM_BASE_URL   = os.environ.get("CAIMMS_VLLM_BASE_URL", "http://localhost:8000/v1")
 VLLM_MODEL_NAME = os.environ.get("CAIMMS_SERVED_MODEL_NAME", "Qwen/Qwen3-4B-Instruct-2507")
+# Optional second server for the retrieval (search) calls only, so one model can
+# build the graph and answer while another drives IterRet's search. Unset = same
+# server as everything else.
+RETRIEVAL_BASE_URL   = os.environ.get("WORKMEM_RETRIEVAL_BASE_URL") or VLLM_BASE_URL
+RETRIEVAL_MODEL_NAME = os.environ.get("WORKMEM_RETRIEVAL_MODEL_NAME") or VLLM_MODEL_NAME
 # Answer path (test-plan D1): "deltamem" (default) = Qwen + delta-mem adapter, evidence
 # written into S; "vllm" = the served model answers from the same prompt with no
 # delta-mem (combined mode only), so graph, search and answer all use another
@@ -211,7 +216,9 @@ def main() -> None:
     GRAPH_CACHE_DIR.mkdir(parents=True, exist_ok=True)
 
     graph_llm    = OpenAICompatibleLLMClient(base_url=VLLM_BASE_URL, model=VLLM_MODEL_NAME)
-    question_llm = OpenAICompatibleLLMClient(base_url=VLLM_BASE_URL, model=VLLM_MODEL_NAME)
+    question_llm = OpenAICompatibleLLMClient(base_url=RETRIEVAL_BASE_URL, model=RETRIEVAL_MODEL_NAME)
+    if RETRIEVAL_BASE_URL != VLLM_BASE_URL or RETRIEVAL_MODEL_NAME != VLLM_MODEL_NAME:
+        print(f"[init] Retrieval through {RETRIEVAL_MODEL_NAME} at {RETRIEVAL_BASE_URL}", flush=True)
     answer_llm   = OpenAICompatibleLLMClient(base_url=VLLM_BASE_URL, model=VLLM_MODEL_NAME, max_tokens=512)
 
     # Graph-LLM health tracking (see GRAPH_LLM_CHECK_AFTER). Counts freshly
