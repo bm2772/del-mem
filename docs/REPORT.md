@@ -1,6 +1,6 @@
 # IterRet with δ-mem: tests, changes and final configuration
 
-*Status: draft, 2026-12-14. Two runs are still in progress; their results are marked `[RESULT PENDING: …]`.*
+*Status: draft, 2026-12-14. All ablation runs are complete. Alternate-model baselines (Section 5.8) are still running.*
 
 ## 1. Starting point and goals
 
@@ -357,7 +357,7 @@ LoCoMo-4 F1. The number of questions that ended with no evidence is in brackets.
 | Bank | Top-up cap | 1 round | 3 rounds | 5 rounds |
 |---|---|---|---|---|
 | Empty | 10 (full) | 0.201 (236) | 0.458 (0) | **0.471** (0) |
-| Empty | 5 (half) | 0.141 (313) | [RESULT PENDING: run T_locomo4_3round_add5_empty; partial 305 questions: 0.415 vs 0.473 full, −0.058] | [RESULT PENDING: run T_locomo4_5round_add5_empty] |
+| Empty | 5 (half) | 0.141 (313) | 0.424 (0) | 0.452 (0) |
 | Empty | 0 (none) | 0.019 (557) | 0.361 (61) | 0.377 (58) |
 | Bank v2 | 10 (full) | 0.297 (120) | 0.441 (0) | 0.459 (0) |
 | Bank v2 | 5 (half) | 0.277 (153) | 0.426 (1) | 0.455 (1) |
@@ -368,7 +368,8 @@ LoCoMo-4 F1. The number of questions that ended with no evidence is in brackets.
 **The top-up is essential.**
 - Without it, one round with an empty bank finds evidence for only 27 of 584 questions, and F1 collapses to 0.019.
 - Even at five rounds, removing it costs 0.094 F1 (0.471 → 0.377, CI −0.121 to −0.067) and leaves 58 questions with no evidence.
-- Halving it costs 0.059 at one round (CI −0.077 to −0.041). [RESULT PENDING: half top-up at 3 and 5 rounds, empty bank]
+- Halving it costs 0.059 at one round (CI −0.077 to −0.041) and 0.034 at three rounds (0.458 → 0.424, CI −0.055 to −0.013). At five rounds the cost shrinks to 0.019 (0.471 → 0.452, CI −0.041 to +0.002), which is not significant. Every extra round gives the graph search another chance to find what a smaller top-up misses.
+- With half the top-up, no question is left without evidence at three or five rounds.
 
 So the graph search alone reaches too little content, and a large part of the evidence comes from the similarity-based safety net. This matches Section 5.2: plain similarity search is competitive on its own.
 
@@ -379,7 +380,11 @@ So the graph search alone reaches too little content, and a large part of the ev
 
 The less top-up there is, the more the bank's planning rules matter. At three and five rounds the bank does not help even with no top-up (+0.004 and +0.002, neither significant), although it does halve the number of questions with no evidence.
 
-**With the bank at five rounds, the top-up can be halved at no measurable cost** (0.459 → 0.455, CI −0.023 to +0.016), cutting evidence per question by 22%. But this configuration is still not better than the best one (0.471).
+**At five rounds, the top-up can be halved at little or no measurable cost**, with or without the bank:
+- with bank v2: 0.459 → 0.455 (CI −0.023 to +0.016), cutting evidence per question by 22%;
+- with an empty bank: 0.471 → 0.452 (CI −0.041 to +0.002).
+
+With half the top-up, the bank makes no difference at three or five rounds (+0.001 and +0.003, neither significant). Neither half-top-up configuration beats the best one (0.471).
 
 ## 8. δ-mem
 
