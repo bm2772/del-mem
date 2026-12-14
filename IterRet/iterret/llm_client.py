@@ -29,8 +29,12 @@ def resolve_llm_model(cli_value: Optional[str] = None) -> str:
 class LLMClient(ABC):
     @abstractmethod
     def chat(self, system_prompt: str, user_prompt: str, *, temperature: float = 0.0,
-             max_tokens: Optional[int] = None) -> str:
+             max_tokens: Optional[int] = None, json_schema: Optional[dict] = None) -> str:
         """Return the raw text content of the model's reply.
+
+        ``json_schema``, if given, asks the server to constrain the reply to
+        that JSON schema (vLLM guided decoding). Clients that cannot enforce
+        it ignore it; callers must still validate the reply.
 
         ``max_tokens`` overrides the client's own default for this one call.
         It exists because the callers have genuinely different output-size
@@ -61,6 +65,7 @@ class OpenAICompatibleLLMClient(LLMClient):
         self._usage_lock = threading.Lock()
         self._usage = {"llm_calls": 0, "prompt_tokens": 0, "completion_tokens": 0}
         self._client = None
+        self._guided_unsupported = False
         try:
             import openai  # noqa: F401
             from openai import OpenAI
@@ -70,14 +75,14 @@ class OpenAICompatibleLLMClient(LLMClient):
             self._client = None
 
     def chat(self, system_prompt: str, user_prompt: str, *, temperature: float = 0.0,
-             max_tokens: Optional[int] = None) -> str:
+             max_tokens: Optional[int] = None, json_schema: Optional[dict] = None) -> str:
         if self._client is None:
             raise RuntimeError(
                 "OpenAICompatibleLLMClient has no usable client (the `openai` package is "
                 "missing or the endpoint could not be reached). Install `openai` and point "
                 f"--llm-base-url at a running server (tried {self.base_url})."
             )
-        response = self._client.chat.completions.create(
+        kwargs = dict(
             model=self.model,
             temperature=temperature,
             max_tokens=max_tokens if max_tokens is not None else self.max_tokens,
@@ -86,6 +91,20 @@ class OpenAICompatibleLLMClient(LLMClient):
                 {"role": "user", "content": user_prompt},
             ],
         )
+        response = None
+        if json_schema is not None and not self._guided_unsupported:
+            # vLLM's OpenAI server reads guided_json from the request body.
+            # A server without guided decoding rejects the field; remember
+            # that and fall back to unconstrained calls from then on.
+            try:
+                response = self._client.chat.completions.create(
+                    **kwargs, extra_body={"guided_json": json_schema})
+            except Exception as exc:  # noqa: BLE001
+                if getattr(exc, "status_code", None) not in (400, 422):
+                    raise
+                self._guided_unsupported = True
+        if response is None:
+            response = self._client.chat.completions.create(**kwargs)
         usage = getattr(response, "usage", None)
         with self._usage_lock:
             self._usage["llm_calls"] += 1
@@ -117,8 +136,8 @@ class MockLLMClient(LLMClient):
         self._call_count = 0
 
     def chat(self, system_prompt: str, user_prompt: str, *, temperature: float = 0.0,
-             max_tokens: Optional[int] = None) -> str:
-        # max_tokens accepted for signature compatibility; the canned replies
+             max_tokens: Optional[int] = None, json_schema: Optional[dict] = None) -> str:
+        # max_tokens / json_schema accepted for signature compatibility; the canned replies
         # below are short by construction, so there is nothing to truncate.
         self._call_count += 1
         text = system_prompt + "\n" + user_prompt

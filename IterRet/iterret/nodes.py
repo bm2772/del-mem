@@ -3,7 +3,7 @@ from __future__ import annotations
 
 import json
 import os
-from typing import Literal
+from typing import Literal, Optional
 
 from .ctc_graph import CueTagContentGraph
 from .experience_bank import ExperienceBank, planning_condition, reflection_condition
@@ -71,6 +71,35 @@ EXPAND_MAX_SEEDS = int(os.environ.get("ITERRET_EXPAND_MAX_SEEDS", "8"))
 # anything it was shown), this is how many candidates the relevance-ranked
 # fallback keeps instead of admitting the whole batch untouched.
 FAIL_OPEN_FALLBACK_TOP_K = 6
+
+# Guided decoding for the routing call: constrain kept_content_ids to the ids
+# actually shown this round (or "ALL"), so the model cannot return invented,
+# reformatted or text-instead-of-id entries. Off by default so earlier results
+# stay reproducible; needs a server that honours guided_json (vLLM).
+GUIDED_ROUTING = os.environ.get("ITERRET_GUIDED_ROUTING", "0") == "1"
+
+
+def routing_json_schema(candidate_ids: list) -> Optional[dict]:
+    """JSON schema for the routing reply, with kept ids limited to ``candidate_ids``."""
+    if not candidate_ids:
+        return None
+    ids = list(dict.fromkeys(candidate_ids))
+    return {
+        "type": "object",
+        "properties": {
+            "kept_content_ids": {
+                "anyOf": [
+                    {"type": "string", "enum": ["ALL"]},
+                    {"type": "array", "items": {"type": "string", "enum": ids},
+                     "maxItems": len(ids)},
+                ]
+            },
+            "resolved_gaps": {"type": "array", "items": {"type": "string"}},
+            "new_gaps": {"type": "array", "items": {"type": "string"}},
+            "next_query": {"type": "string"},
+        },
+        "required": ["kept_content_ids", "resolved_gaps", "new_gaps", "next_query"],
+    }
 
 # Output budget for the routing/reflection call specifically. The shared
 # client default (256) has to cover a JSON object carrying up to
@@ -336,7 +365,9 @@ def reflect_node(state: IterRetState, graph: CueTagContentGraph, bank: Experienc
         "new_content": new_content_payload,
         "reflection_advice": advice_text,
     })
-    raw = llm.chat(_ROUTING_SYSTEM_PROMPT, routing_prompt, max_tokens=ROUTING_MAX_TOKENS)
+    schema = routing_json_schema(new_content_ids) if GUIDED_ROUTING else None
+    raw = llm.chat(_ROUTING_SYSTEM_PROMPT, routing_prompt, max_tokens=ROUTING_MAX_TOKENS,
+                   json_schema=schema)
     parsed = parse_json_object(raw)
     # parse_json_object returns {} on failure, which is indistinguishable from
     # a valid-but-empty reply once it reaches .get() below -- capture it here,
