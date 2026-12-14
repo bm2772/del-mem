@@ -80,7 +80,11 @@ GUIDED_ROUTING = os.environ.get("ITERRET_GUIDED_ROUTING", "0") == "1"
 
 
 def routing_json_schema(candidate_ids: list) -> Optional[dict]:
-    """JSON schema for the routing reply, with kept ids limited to ``candidate_ids``."""
+    """JSON schema for the routing reply, with kept ids limited to ``candidate_ids``.
+
+    No minItems/maxItems: vLLM 0.8.5 treats those as unsupported by xgrammar and
+    falls back to llguidance, which panics on Mistral-7B-v0.3's tokenizer.
+    """
     if not candidate_ids:
         return None
     ids = list(dict.fromkeys(candidate_ids))
@@ -90,8 +94,7 @@ def routing_json_schema(candidate_ids: list) -> Optional[dict]:
             "kept_content_ids": {
                 "anyOf": [
                     {"type": "string", "enum": ["ALL"]},
-                    {"type": "array", "items": {"type": "string", "enum": ids},
-                     "maxItems": len(ids)},
+                    {"type": "array", "items": {"type": "string", "enum": ids}},
                 ]
             },
             "resolved_gaps": {"type": "array", "items": {"type": "string"}},
