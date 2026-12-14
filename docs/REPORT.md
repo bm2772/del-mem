@@ -1,6 +1,6 @@
 # IterRet with δ-mem: tests, changes and final configuration
 
-*Status: draft, 2026-12-14. All ablation runs are complete. Alternate-model baselines (Section 5.8) are still running.*
+*Status: draft, 2026-12-15. All runs reported here are complete.*
 
 ## 1. Starting point and goals
 
@@ -266,17 +266,21 @@ Running the identical configuration twice on LoCoMo-4 gave 0.485 vs 0.470 (+0.01
 
 The retrieval graphs, on the other hand, rebuild identically on fresh machines. Two 1-round runs on graphs rebuilt on different instances gave the same answers and scores on every one of the 584 questions.
 
-### 5.8 Another model family
+### 5.8 Full-conversation baseline
 
-To test whether the pipeline is tied to Qwen, we ran the whole system without δ-mem with two other models: **Mistral-7B-Instruct-v0.3** and **Llama-3.1-8B-Instruct**. Each model built its own graph, drove retrieval, and answered.
+The simplest alternative to retrieval is to give the model the whole conversation. LoCoMo conversations are about 16,000–26,000 tokens long, so each one fits in Qwen3-4B's prompt when the server's context limit is raised to 32,768 tokens. We ran this baseline without δ-mem, on the same passages IterRet uses (with relative dates already resolved), so the only difference is how much of the conversation the model reads.
 
-| Model | LoCoMo-4 F1 | vs Qwen3-4B |
+| System | LoCoMo-4 F1 | Passages in the prompt |
 |---|---|---|
-| Qwen3-4B | 0.435 | — |
-| Mistral-7B | 0.344 | −0.091 (CI −0.119 to −0.063) |
-| Llama-3.1-8B | 0.333 | −0.102 (CI −0.136 to −0.068) |
+| Whole conversation, no retrieval, no δ-mem | 0.448 | all (about 16,000–26,000 tokens) |
+| IterRet, no δ-mem | 0.435 | median 23 |
+| IterRet + δ-mem (final configuration) | **0.471** | median 23 |
 
-The pipeline works with both, at about 0.10 lower F1. Most of the gap is on single-hop and temporal questions, so it reflects the older models' answering ability rather than a dependence on Qwen. Multi-hop stays poor for all three models (0.07–0.14).
+- **IterRet without δ-mem matches the whole conversation** (−0.013, CI −0.035 to +0.010) while reading a small fraction of it.
+- **The final configuration beats the whole conversation by +0.023** (CI 0.000 to +0.049), just at the edge of significance.
+- **By category, the gain comes from temporal questions** (+0.089, CI +0.037 to +0.141), with a smaller, non-significant gain on multi-hop (+0.044). On single-hop questions the two are tied (−0.009), and on open-domain they are identical. Since the whole-conversation prompt already had dates resolved, this is not only date handling: collecting the few relevant turns and putting them in order seems to help the model reason about time.
+
+On LoCoMo, where every conversation fits in the model's window, retrieval's main benefit is a much shorter prompt at equal or slightly better accuracy. Its accuracy advantage would be expected to grow on histories that do not fit, as in Section 8.5.
 
 ## 6. The experience bank, rebuilt
 
@@ -579,6 +583,7 @@ We did not run vanilla mode inside our pipeline on LoCoMo. The authors' own code
 5. **Facet-ranking fusion, content-graph expansion and a recent window** do not improve the final configuration.
 6. **Evidence must stay in the prompt.** δ-mem's 64-number memory per layer cannot carry it (−0.26 F1 without it).
 7. **δ-mem's gains reproduce in the setting the paper uses,** but part of that gain is answer style, and it does not reproduce on LongMemEval. Inside IterRet it adds a consistent +0.04 that does not depend on what is stored in S. Retraining the adapter gives a larger gain only through the question written into S.
-8. **The pipeline transfers to Mistral-7B and Llama-3.1-8B** at about 0.10 lower F1. It is reproducible to within ±0.015 F1, and the graphs rebuild identically.
+8. **Against giving the model the whole conversation,** the final configuration is ahead by +0.023 F1 on LoCoMo, mostly on temporal questions, while reading a median of 23 passages instead of the full conversation.
+9. **The pipeline is reproducible** to within ±0.015 F1, and the graphs rebuild identically.
 
 *Results data: `cached_results/` (stage folders `stageA`–`stageF`, Qasper `lb_qasper_*`, LongMemEval `mab_*`, authors'-code results in `mab_official/`). Code: the `del-mem` repository, `main` branch.*
