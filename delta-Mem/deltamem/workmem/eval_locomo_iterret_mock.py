@@ -172,8 +172,8 @@ def gold_answer_of(q: dict) -> str:
 
 def main() -> None:
     print(f"[init] MAX_SAMPLES={MAX_SAMPLES!r}  OUTPUT_FILE={OUTPUT_FILE!r}", flush=True)
-    if ANSWER_BACKEND == "vllm" and OSAM_MODE != "combined":
-        raise SystemExit("[FATAL] WORKMEM_ANSWER_BACKEND=vllm supports WORKMEM_OSAM_MODE=combined only")
+    if ANSWER_BACKEND == "vllm" and OSAM_MODE not in ("combined", "vanilla"):
+        raise SystemExit("[FATAL] WORKMEM_ANSWER_BACKEND=vllm supports WORKMEM_OSAM_MODE=combined|vanilla only")
     model = tokenizer = None
     if ANSWER_BACKEND == "vllm":
         print(f"[init] Answering through vLLM ({VLLM_MODEL_NAME}), no delta-mem.\n", flush=True)
@@ -338,13 +338,21 @@ def main() -> None:
             # the decision -- which is why every retrieval hypothesis in the
             # handoff's loss attribution stayed unfalsifiable.
             retrieval_diag: dict = {}
-            try:
-                # IterRet (or the flat baseline) + relevance sort; records
-                # evidence ids, rounds, retrieval seconds and LLM cost in the diag.
-                evidence = retrieve_evidence(q_text, graph, bank.backend, question_llm,
-                                             diag=retrieval_diag, bank=bank)
-            except Exception as exc:
-                print(f"[sample {sample_idx}.{q_idx}] IterRet FAILED: {exc}", flush=True)
+            # Full-conversation baseline without delta-mem: the served model reads
+            # the whole conversation (same date-resolved episodic passages, in
+            # timeline order); no retrieval is run.
+            full_context_baseline = ANSWER_BACKEND == "vllm" and OSAM_MODE == "vanilla"
+            if full_context_baseline:
+                evidence = list(full_context_units)
+                retrieval_diag["retriever"] = "full_context"
+            else:
+                try:
+                    # IterRet (or the flat baseline) + relevance sort; records
+                    # evidence ids, rounds, retrieval seconds and LLM cost in the diag.
+                    evidence = retrieve_evidence(q_text, graph, bank.backend, question_llm,
+                                                 diag=retrieval_diag, bank=bank)
+                except Exception as exc:
+                    print(f"[sample {sample_idx}.{q_idx}] IterRet FAILED: {exc}", flush=True)
 
             # ids are aligned with the relevance-sorted list; later steps can
             # drop/reorder items, so carry them by text.
@@ -352,7 +360,7 @@ def main() -> None:
             pre_filter_evidence = list(evidence)
 
             # --- evidence shaping before OSAM write ---
-            if evidence:
+            if evidence and not full_context_baseline:
                 # Temporal narrowing, now OFF by default -- see
                 # TEMPORAL_NARROWING_ENABLED in osam_workmem.py for why. This
                 # is a no-op unless WORKMEM_TEMPORAL_NARROWING=1.

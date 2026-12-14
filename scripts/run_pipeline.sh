@@ -265,7 +265,7 @@ CUDA_VISIBLE_DEVICES="${VLLM_GPU}" setsid python3 -m vllm.entrypoints.openai.api
     --served-model-name "${CAIMMS_SERVED_MODEL_NAME}" \
     --port "${VLLM_PORT}" \
     --dtype bfloat16 \
-    --max-model-len 8192 \
+    --max-model-len "${VLLM_MAX_MODEL_LEN:-8192}" \
     --gpu-memory-utilization "${VLLM_MEM_UTIL}" \
     --enforce-eager \
     --disable-log-requests \
