@@ -33,3 +33,42 @@ def parse_json_object(raw: str) -> Dict[str, Any]:
         if isinstance(parsed, dict):
             return parsed
     return {}
+
+
+def salvage_json_fields(raw: str, keys) -> Dict[str, Any]:
+    """Recover whole fields from a JSON object that was cut off mid-way.
+
+    Meant for replies truncated at the token cap (e.g. a model that keeps
+    repeating entries of one list until it runs out of budget). For each key,
+    a complete value is returned as-is; a list cut off part-way keeps the
+    elements that were completed before the cut; anything else is skipped.
+    """
+    if not raw or not isinstance(raw, str):
+        return {}
+    dec = json.JSONDecoder()
+    out: Dict[str, Any] = {}
+    for key in keys:
+        m = re.search(r'"%s"\s*:\s*' % re.escape(key), raw)
+        if not m:
+            continue
+        pos = m.end()
+        try:
+            out[key], _ = dec.raw_decode(raw, pos)
+            continue
+        except json.JSONDecodeError:
+            pass
+        if pos >= len(raw) or raw[pos] != "[":
+            continue
+        items, pos = [], pos + 1
+        while True:
+            while pos < len(raw) and raw[pos] in " \t\r\n,":
+                pos += 1
+            if pos >= len(raw) or raw[pos] == "]":
+                break
+            try:
+                item, pos = dec.raw_decode(raw, pos)
+            except json.JSONDecodeError:
+                break
+            items.append(item)
+        out[key] = items
+    return out

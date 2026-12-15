@@ -7,7 +7,7 @@ from typing import Literal, Optional
 
 from .ctc_graph import CueTagContentGraph
 from .experience_bank import ExperienceBank, planning_condition, reflection_condition
-from .json_utils import parse_json_object
+from .json_utils import parse_json_object, salvage_json_fields
 from .llm_client import LLMClient
 from .state import DEFAULT_MAX_ITERATIONS, DEFAULT_MAX_STUCK_REFLECTS, IterRetState, SearchStep
 
@@ -82,6 +82,16 @@ GUIDED_ROUTING = os.environ.get("ITERRET_GUIDED_ROUTING", "0") == "1"
 # route_mode fail_open_all); Mistral chose it in 40% of routing calls. Off by
 # default so earlier results stay reproducible.
 ROUTING_NO_ALL = os.environ.get("ITERRET_ROUTING_NO_ALL", "0") == "1"
+# Recover routing replies cut off at ROUTING_MAX_TOKENS instead of discarding them.
+# Llama-3.1-8B tends to repeat the same few questions in new_gaps until the cap,
+# so the JSON never closes even though kept_content_ids was complete; the
+# unparsed reply left no gaps, which ended the search after round 1. With this
+# flag the complete fields are salvaged, and new_gaps is de-duplicated and
+# capped at MAX_NEW_GAPS_PER_ROUND. Off by default so earlier results stay
+# reproducible.
+ROUTE_SALVAGE = os.environ.get("ITERRET_ROUTE_SALVAGE", "0") == "1"
+MAX_NEW_GAPS_PER_ROUND = 3
+_ROUTING_KEYS = ("kept_content_ids", "resolved_gaps", "new_gaps", "next_query")
 
 
 def routing_json_schema(candidate_ids: list) -> Optional[dict]:
@@ -398,6 +408,10 @@ def reflect_node(state: IterRetState, graph: CueTagContentGraph, bank: Experienc
     # while the difference still exists, so route_mode can tell "the model
     # chose ALL" apart from "we never understood the model's answer".
     route_parse_ok = bool(parsed)
+    route_salvaged = False
+    if ROUTE_SALVAGE and not route_parse_ok:
+        parsed = salvage_json_fields(raw, _ROUTING_KEYS)
+        route_parse_ok = route_salvaged = "kept_content_ids" in parsed
 
     kept = parsed.get("kept_content_ids", "ALL")
     if kept == "ALL":
@@ -418,7 +432,7 @@ def reflect_node(state: IterRetState, graph: CueTagContentGraph, bank: Experienc
             kept_ids = _fail_open_fallback(graph, original_query, new_content_ids)
             route_mode = "fail_open_invalid_ids"
         else:
-            route_mode = "explicit"
+            route_mode = "explicit_salvaged" if route_salvaged else "explicit"
     kept_texts = [graph.contents[cid].display_text() for cid in kept_ids]
     made_progress = bool(kept_texts)
     # Track ids alongside texts so downstream consumers can report WHICH graph
@@ -445,9 +459,13 @@ def reflect_node(state: IterRetState, graph: CueTagContentGraph, bank: Experienc
 
     resolved = set(parsed.get("resolved_gaps", []))
     remaining_gaps = [g for g in gaps if g not in resolved]
+    n_added = 0
     for new_gap in parsed.get("new_gaps", []):
+        if ROUTE_SALVAGE and n_added >= MAX_NEW_GAPS_PER_ROUND:
+            break
         if new_gap not in remaining_gaps:
             remaining_gaps.append(new_gap)
+            n_added += 1
 
     state["information_gaps"] = remaining_gaps
     state["accumulated_evidence"] = evidence
