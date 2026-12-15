@@ -77,6 +77,11 @@ FAIL_OPEN_FALLBACK_TOP_K = 6
 # reformatted or text-instead-of-id entries. Off by default so earlier results
 # stay reproducible; needs a server that honours guided_json (vLLM).
 GUIDED_ROUTING = os.environ.get("ITERRET_GUIDED_ROUTING", "0") == "1"
+# Drop the "ALL" option from the routing prompt and schema, so the model must list
+# the ids it keeps. "ALL" is treated as a non-answer (top-6 relevance fallback,
+# route_mode fail_open_all); Mistral chose it in 40% of routing calls. Off by
+# default so earlier results stay reproducible.
+ROUTING_NO_ALL = os.environ.get("ITERRET_ROUTING_NO_ALL", "0") == "1"
 
 
 def routing_json_schema(candidate_ids: list) -> Optional[dict]:
@@ -91,12 +96,14 @@ def routing_json_schema(candidate_ids: list) -> Optional[dict]:
     return {
         "type": "object",
         "properties": {
-            "kept_content_ids": {
-                "anyOf": [
+            "kept_content_ids": (
+                {"type": "array", "items": {"type": "string", "enum": ids}}
+                if ROUTING_NO_ALL else
+                {"anyOf": [
                     {"type": "string", "enum": ["ALL"]},
                     {"type": "array", "items": {"type": "string", "enum": ids}},
-                ]
-            },
+                ]}
+            ),
             "resolved_gaps": {"type": "array", "items": {"type": "string"}},
             "new_gaps": {"type": "array", "items": {"type": "string"}},
             "next_query": {"type": "string"},
@@ -150,6 +157,19 @@ literal string "ALL", or a list containing only those "id" values for the
 items worth keeping as evidence (never the "text" itself, and never an id
 that isn't in "new_content").
 Reply as JSON: {"kept_content_ids": "ALL" or [str, ...], "resolved_gaps": [str, ...],
+"new_gaps": [str, ...], "next_query": str}.
+"""
+_ROUTING_SYSTEM_PROMPT_NO_ALL = """routing_and_reflection
+You perform f_route (prune/merge newly retrieved content into evidence)
+and f_reflect (judge whether gaps remain and propose a refined query) for
+an active memory reconstruction loop (MRAgent + MemR3 style), informed by
+retrieved Reflection experience advice.
+"new_content" is a list of {"id": str, "text": str} objects -- each "id"
+is that item's unique content id. "kept_content_ids" MUST be a list
+containing only those "id" values for the items worth keeping as evidence
+(never the "text" itself, and never an id that isn't in "new_content").
+List every item you want to keep by its id.
+Reply as JSON: {"kept_content_ids": [str, ...], "resolved_gaps": [str, ...],
 "new_gaps": [str, ...], "next_query": str}.
 """
 
@@ -369,7 +389,8 @@ def reflect_node(state: IterRetState, graph: CueTagContentGraph, bank: Experienc
         "reflection_advice": advice_text,
     })
     schema = routing_json_schema(new_content_ids) if GUIDED_ROUTING else None
-    raw = llm.chat(_ROUTING_SYSTEM_PROMPT, routing_prompt, max_tokens=ROUTING_MAX_TOKENS,
+    raw = llm.chat(_ROUTING_SYSTEM_PROMPT_NO_ALL if ROUTING_NO_ALL else _ROUTING_SYSTEM_PROMPT,
+                   routing_prompt, max_tokens=ROUTING_MAX_TOKENS,
                    json_schema=schema)
     parsed = parse_json_object(raw)
     # parse_json_object returns {} on failure, which is indistinguishable from
