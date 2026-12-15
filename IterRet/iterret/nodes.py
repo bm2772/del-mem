@@ -87,7 +87,8 @@ ROUTING_NO_ALL = os.environ.get("ITERRET_ROUTING_NO_ALL", "0") == "1"
 # so the JSON never closes even though kept_content_ids was complete; the
 # unparsed reply left no gaps, which ended the search after round 1. With this
 # flag the complete fields are salvaged, and new_gaps is de-duplicated and
-# capped at MAX_NEW_GAPS_PER_ROUND. Off by default so earlier results stay
+# capped at MAX_NEW_GAPS_PER_ROUND; if no gap survives the cut, the original
+# question is kept as the open gap. Off by default so earlier results stay
 # reproducible.
 ROUTE_SALVAGE = os.environ.get("ITERRET_ROUTE_SALVAGE", "0") == "1"
 MAX_NEW_GAPS_PER_ROUND = 3
@@ -466,6 +467,11 @@ def reflect_node(state: IterRetState, graph: CueTagContentGraph, bank: Experienc
         if new_gap not in remaining_gaps:
             remaining_gaps.append(new_gap)
             n_added += 1
+    if route_salvaged and not remaining_gaps:
+        # A truncated reply means the model was still writing, not that it judged
+        # the evidence complete; keep searching on the original question instead
+        # of letting the missing gap fields end the loop.
+        remaining_gaps = [original_query]
 
     state["information_gaps"] = remaining_gaps
     state["accumulated_evidence"] = evidence
