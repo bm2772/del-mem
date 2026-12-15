@@ -1,0 +1,15 @@
+==============================================
+  C-AIMMS SUBSET (4 sample(s)) -> N_locomo4_Qwen3-4B_guided_noall.jsonl
+  run  : 20261215_121526_16831 on brev-pkkleyieuk at Tue Dec 15 12:15:26 UTC 2026
+  out  : /home/shadeform/caimms/outputs/N_locomo4_Qwen3-4B_guided_noall.jsonl
+  logs : /home/shadeform/caimms/outputs/run_20261215_121526_16831.log
+==============================================
+GPU 1: 48541 MiB free -- OK
+GPUs (vLLM on 1, eval on 1, SINGLE-GPU mode, vLLM capped at 0.85):
+  1, NVIDIA RTX A6000, 1 MiB, 49140 MiB
+preflight: MiniLM retrieval encoder OK
+Ensuring port 8003 is free...
+ERROR: port 8003 is held by a non-vLLM listener:
+    LISTEN 0      4096                                           *:8003             *:*    users:(("python3",pid=16493,fd=59))  
+  Pick another port: VLLM_PORT=8xxx bash scripts/run_pipeline.sh 
+N Qwen exit 1 Tue Dec 15 12:15:45 UTC 2026
