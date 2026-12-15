@@ -1,0 +1,1866 @@
+[gpu-wait] GPU 0: 24067 MiB free -- starting (Wednesday 16 December 2026 12:20:07 AM IST)
+==============================================
+  C-AIMMS SUBSET (4 sample(s)) -> BL_locomo4_Llama-3.1-8B_flat.jsonl
+  run  : 20261216_002007_173583 on resiliente-2003 at Wednesday 16 December 2026 12:20:07 AM IST
+  out  : /home/banajmahajan/caimms/outputs/BL_locomo4_Llama-3.1-8B_flat.jsonl
+  logs : /home/banajmahajan/caimms/outputs/run_20261216_002007_173583.log
+==============================================
+GPU 0: 24067 MiB free -- OK
+GPUs (vLLM on 0, eval on 0, SINGLE-GPU mode, vLLM capped at 0.90):
+  0, NVIDIA GeForce RTX 4090, 15 MiB, 24564 MiB
+preflight: MiniLM retrieval encoder OK
+Ensuring port 8005 is free...
+      port 8005 free.
+[1/3] Starting vLLM on GPU 0 (port 8005)...
+      pid 173984, log /home/banajmahajan/caimms/outputs/server_20261216_002007_173583.log
+[2/3] Waiting for server (up to 600s)...
+      ...10s
+      ...20s
+      ...30s
+      server online (pid 173984, model verified).
+[3/3] Starting eval on GPU 0...
+[init] MAX_SAMPLES=4  OUTPUT_FILE='/home/banajmahajan/caimms/outputs/BL_locomo4_Llama-3.1-8B_flat.jsonl'
+[init] Answering through vLLM (meta-llama/Llama-3.1-8B-Instruct), no delta-mem.
+
+[init] Loading dataset from /home/banajmahajan/caimms/del-mem/delta-Mem/data/locomo10.json
+[init] 10 samples loaded.
+[sample 0] Loading cached CTC graph from /home/banajmahajan/caimms/outputs/graph_cache_G_Qwen/sample_0.json...
+[sample 0] Graph ready: ? nodes.
+[sample 0] Experience bank: empty.
+[sample 0] dates_resolved=True
+[sample 0.0] evidence after filter: 36 strings
+[sample 0.0] score=1.000 n_ev=36 osam_ratio=? pred='7 May, 2023.'
+[sample 0.1] evidence after filter: 36 strings
+[sample 0.1] score=0.500 n_ev=36 osam_ratio=? pred='Last year (2022).'
+[sample 0.2] evidence after filter: 36 strings
+[sample 0.2] score=0.286 n_ev=36 osam_ratio=? pred='Counseling, mental health, and education.'
+[sample 0.3] evidence after filter: 36 strings
+[sample 0.3] score=1.000 n_ev=36 osam_ratio=? pred='Adoption agencies.'
+[sample 0.4] evidence after filter: 36 strings
+[sample 0.4] score=1.000 n_ev=36 osam_ratio=? pred='Transgender woman.'
+[sample 0.5] evidence after filter: 36 strings
+[sample 0.5] score=0.800 n_ev=36 osam_ratio=? pred='The Saturday before 25 May, 2023.'
+[sample 0.6] evidence after filter: 36 strings
+[sample 0.6] score=0.667 n_ev=36 osam_ratio=? pred='Next month (June 2023).'
+[sample 0.7] evidence after filter: 36 strings
+[sample 0.7] score=0.000 n_ev=36 osam_ratio=? pred='Transitioning, LGBTQ+, adoption, friends, family, mentors, s'
+[sample 0.8] evidence after filter: 36 strings
+[sample 0.8] score=0.000 n_ev=36 osam_ratio=? pred='There is no mention of Caroline giving a speech at a school.'
+[sample 0.9] evidence after filter: 36 strings
+[sample 0.9] score=1.000 n_ev=36 osam_ratio=? pred='The week before 9 June, 2023.'
+[sample 0.10] evidence after filter: 36 strings
+[sample 0.10] score=1.000 n_ev=36 osam_ratio=? pred='4 years.'
+[sample 0.11] evidence after filter: 36 strings
+[sample 0.11] score=0.000 n_ev=36 osam_ratio=? pred='There is no information about Caroline moving from 4 years a'
+[sample 0.12] evidence after filter: 36 strings
+[sample 0.12] score=0.571 n_ev=36 osam_ratio=? pred='ten years ago (2013)'
+[sample 0.13] evidence after filter: 36 strings
+[sample 0.13] score=0.600 n_ev=36 osam_ratio=? pred='Counseling and mental health.'
+[sample 0.14] evidence after filter: 36 strings
+[sample 0.14] score=0.133 n_ev=36 osam_ratio=? pred='No, it really mattered. My own journey and the support I got'
+[sample 0.15] evidence after filter: 36 strings
+[sample 0.15] score=0.542 n_ev=36 osam_ratio=? pred='Pottery class, running, reading, painting, family camping tr'
+[sample 0.16] evidence after filter: 36 strings
+[sample 0.16] score=1.000 n_ev=36 osam_ratio=? pred='2 July, 2023.'
+[sample 0.17] evidence after filter: 36 strings
+[sample 0.17] score=0.667 n_ev=36 osam_ratio=? pred='This month (July 2023).'
+[sample 0.18] evidence after filter: 36 strings
+[sample 0.18] score=1.000 n_ev=36 osam_ratio=? pred='Mountains, beach, forest.'
+[sample 0.19] evidence after filter: 36 strings
+[sample 0.19] score=0.000 n_ev=36 osam_ratio=? pred='Luna, Oliver, clay, games, good food, beach, music, dancing,'
+[sample 0.20] evidence after filter: 36 strings
+[sample 0.20] score=0.000 n_ev=36 osam_ratio=? pred='There is no mention of Melanie going to the museum in the co'
+[sample 0.21] evidence after filter: 36 strings
+[sample 0.21] score=1.000 n_ev=36 osam_ratio=? pred='The week before 6 July, 2023.'
+[sample 0.22] evidence after filter: 36 strings
+[sample 0.22] score=0.000 n_ev=36 osam_ratio=? pred='No'
+[sample 0.23] evidence after filter: 36 strings
+[sample 0.23] score=0.500 n_ev=36 osam_ratio=? pred='"Charlotte\'s Web"'
+[sample 0.24] evidence after filter: 36 strings
+[sample 0.24] score=0.333 n_ev=36 osam_ratio=? pred='Running farther.'
+[sample 0.25] evidence after filter: 36 strings
+[sample 0.25] score=0.667 n_ev=36 osam_ratio=? pred='Two days ago (10 July, 2023).'
+[sample 0.26] evidence after filter: 36 strings
+[sample 0.26] score=0.000 n_ev=36 osam_ratio=? pred='There is no mention of the book "nothing is impossible" in t'
+[sample 0.27] evidence after filter: 36 strings
+[sample 0.27] score=0.200 n_ev=36 osam_ratio=? pred="No, she doesn't mention writing as a career option."
+[sample 0.28] evidence after filter: 36 strings
+[sample 0.28] score=0.500 n_ev=36 osam_ratio=? pred='Last Friday (the Friday before 22 October, 2023)'
+[sample 0.29] evidence after filter: 36 strings
+[sample 0.29] score=0.182 n_ev=36 osam_ratio=? pred='Last Friday (no specific date mentioned).'
+[sample 0.30] evidence after filter: 36 strings
+[sample 0.30] score=0.300 n_ev=36 osam_ratio=? pred='No, Melanie is not a member of the LGBTQ community.'
+[sample 0.31] evidence after filter: 36 strings
+[sample 0.31] score=1.000 n_ev=36 osam_ratio=? pred='The week before 27 June, 2023.'
+[sample 0.32] evidence after filter: 36 strings
+[sample 0.32] score=0.600 n_ev=36 osam_ratio=? pred='LGBTQ support group, LGBTQ+ counseling workshop, LGBTQ+ prid'
+[sample 0.33] evidence after filter: 36 strings
+[sample 0.33] score=0.526 n_ev=36 osam_ratio=? pred='Last week (the week before 3 July, 2023),  last Friday (the '
+[sample 0.34] evidence after filter: 36 strings
+[sample 0.34] score=0.333 n_ev=36 osam_ratio=? pred='Adoption, mentoring, advocacy event, volunteering at an LGBT'
+[sample 0.35] evidence after filter: 36 strings
+[sample 0.35] score=1.000 n_ev=36 osam_ratio=? pred='Two weekends before 17 July, 2023.'
+[sample 0.36] evidence after filter: 36 strings
+[sample 0.36] score=0.833 n_ev=36 osam_ratio=? pred='Last weekend (the weekend before 17 July, 2023)'
+[sample 0.37] evidence after filter: 36 strings
+[sample 0.37] score=0.000 n_ev=36 osam_ratio=? pred='Sunsets, abstract, nature-inspired, clay, flowers, still lif'
+[sample 0.38] evidence after filter: 36 strings
+[sample 0.38] score=0.333 n_ev=36 osam_ratio=? pred='Camping, hiking, playing games, eating good food, roasting m'
+[sample 0.39] evidence after filter: 36 strings
+[sample 0.39] score=0.518 n_ev=36 osam_ratio=? pred='LGBTQ support group, adoption, school event, LGBTQ community'
+[sample 0.40] evidence after filter: 36 strings
+[sample 0.40] score=0.000 n_ev=36 osam_ratio=? pred='At least twice.'
+[sample 0.41] evidence after filter: 36 strings
+[sample 0.41] score=0.286 n_ev=36 osam_ratio=? pred='Last Tuesday.'
+[sample 0.42] evidence after filter: 36 strings
+[sample 0.42] score=1.000 n_ev=36 osam_ratio=? pred='National park.'
+[sample 0.43] evidence after filter: 36 strings
+[sample 0.43] score=0.667 n_ev=36 osam_ratio=? pred='Paintings, self-portraits, flowers, abstract, LGBTQ art, tra'
+[sample 0.44] evidence after filter: 36 strings
+[sample 0.44] score=0.800 n_ev=36 osam_ratio=? pred='13 August, 2023'
+[sample 0.45] evidence after filter: 36 strings
+[sample 0.45] score=0.833 n_ev=36 osam_ratio=? pred='Last Friday (the Friday before 14 August, 2023)'
+[sample 0.46] evidence after filter: 36 strings
+[sample 0.46] score=0.308 n_ev=36 osam_ratio=? pred='Yes, supportive, proud, brave, awesome, great, love, accepta'
+[sample 0.47] evidence after filter: 36 strings
+[sample 0.47] score=0.667 n_ev=36 osam_ratio=? pred='Melanie, friends, family, and the LGBTQ support group.'
+[sample 0.48] evidence after filter: 36 strings
+[sample 0.48] score=0.500 n_ev=36 osam_ratio=? pred='Pots, cups, bowls.'
+[sample 0.49] evidence after filter: 36 strings
+[sample 0.49] score=0.500 n_ev=36 osam_ratio=? pred='Last year (2022)'
+[sample 0.50] evidence after filter: 36 strings
+[sample 0.50] score=0.000 n_ev=36 osam_ratio=? pred='LGBTQ+ rights, inclusivity, acceptance, support, activism, p'
+[sample 0.51] evidence after filter: 36 strings
+[sample 0.51] score=0.000 n_ev=36 osam_ratio=? pred='Nature-inspired paintings, flowers, sunsets, landscapes, sti'
+[sample 0.52] evidence after filter: 36 strings
+[sample 0.52] score=1.000 n_ev=36 osam_ratio=? pred='Luna, Oliver, and Bailey.'
+[sample 0.53] evidence after filter: 36 strings
+[sample 0.53] score=1.000 n_ev=36 osam_ratio=? pred='The week of 23 August, 2023.'
+[sample 0.54] evidence after filter: 36 strings
+[sample 0.54] score=1.000 n_ev=36 osam_ratio=? pred='The week before 23 August, 2023.'
+[sample 0.55] evidence after filter: 36 strings
+[sample 0.55] score=1.000 n_ev=36 osam_ratio=? pred='Nature, flowers, and sunsets.'
+[sample 0.56] evidence after filter: 36 strings
+[sample 0.56] score=0.500 n_ev=36 osam_ratio=? pred='Rainbow flag, eagle, love, faith, strength, guitar.'
+[sample 0.57] evidence after filter: 36 strings
+[sample 0.57] score=1.000 n_ev=36 osam_ratio=? pred='The week before 25 August, 2023.'
+[sample 0.58] evidence after filter: 36 strings
+[sample 0.58] score=1.000 n_ev=36 osam_ratio=? pred='24 August, 2023.'
+[sample 0.59] evidence after filter: 36 strings
+[sample 0.59] score=0.000 n_ev=36 osam_ratio=? pred='Local church, made for a local church, church.'
+[sample 0.60] evidence after filter: 36 strings
+[sample 0.60] score=0.667 n_ev=36 osam_ratio=? pred='Clarinet.'
+[sample 0.61] evidence after filter: 36 strings
+[sample 0.61] score=0.500 n_ev=36 osam_ratio=? pred='"Summer Sounds"'
+[sample 0.62] evidence after filter: 36 strings
+[sample 0.62] score=0.857 n_ev=36 osam_ratio=? pred='Yesterday (27 August, 2023).'
+[sample 0.63] evidence after filter: 36 strings
+[sample 0.63] score=0.667 n_ev=36 osam_ratio=? pred='Next month (September 2023).'
+[sample 0.64] evidence after filter: 36 strings
+[sample 0.64] score=0.000 n_ev=36 osam_ratio=? pred='Classical music, Bach, Mozart.'
+[sample 0.65] evidence after filter: 36 strings
+[sample 0.65] score=0.393 n_ev=36 osam_ratio=? pred='Transition, embracing herself, courage, education, career op'
+[sample 0.66] evidence after filter: 36 strings
+[sample 0.66] score=0.833 n_ev=36 osam_ratio=? pred='Roast marshmallows, tell stories around the campfire, and ju'
+[sample 0.67] evidence after filter: 36 strings
+[sample 0.67] score=1.000 n_ev=36 osam_ratio=? pred='The weekend before 13 September, 2023.'
+[sample 0.68] evidence after filter: 36 strings
+[sample 0.68] score=0.000 n_ev=36 osam_ratio=? pred='Seven years.'
+[sample 0.69] evidence after filter: 36 strings
+[sample 0.69] score=0.000 n_ev=36 osam_ratio=? pred='Caring heart, loving, supportive, strong, inspiring, brave, '
+[sample 0.70] evidence after filter: 36 strings
+[sample 0.70] score=0.733 n_ev=36 osam_ratio=? pred='LGBTQ support group, LGBTQ counseling workshop, transgender '
+[sample 0.71] evidence after filter: 36 strings
+[sample 0.71] score=0.000 n_ev=36 osam_ratio=? pred='"Charlotte\'s Web"'
+[sample 0.72] evidence after filter: 36 strings
+[sample 0.72] score=0.500 n_ev=36 osam_ratio=? pred='Last year (2022).'
+[sample 0.73] evidence after filter: 36 strings
+[sample 0.73] score=0.000 n_ev=36 osam_ratio=? pred='There is no mention of Melanie getting hurt in the conversat'
+[sample 0.74] evidence after filter: 36 strings
+[sample 0.74] score=1.000 n_ev=36 osam_ratio=? pred='The weekend before 20 October, 2023.'
+[sample 0.75] evidence after filter: 36 strings
+[sample 0.75] score=0.000 n_ev=36 osam_ratio=? pred='Luna and Oliver.'
+[sample 0.76] evidence after filter: 36 strings
+[sample 0.76] score=0.667 n_ev=36 osam_ratio=? pred='Yesterday (19 October, 2023)'
+[sample 0.77] evidence after filter: 36 strings
+[sample 0.77] score=0.000 n_ev=36 osam_ratio=? pred='Yeah, our trip got off to a bad start. I was really scared w'
+[sample 0.78] evidence after filter: 36 strings
+[sample 0.78] score=0.333 n_ev=36 osam_ratio=? pred='New shoes.'
+[sample 0.79] evidence after filter: 36 strings
+[sample 0.79] score=0.833 n_ev=36 osam_ratio=? pred='Last Friday (the Friday before 22 October, 2023).'
+[sample 0.80] evidence after filter: 36 strings
+[sample 0.80] score=0.857 n_ev=36 osam_ratio=? pred='Yesterday (21 October, 2023)'
+[sample 0.81] evidence after filter: 36 strings
+[sample 0.81] score=0.222 n_ev=36 osam_ratio=? pred="No, she's continuing her education and exploring career opti"
+[sample 0.82] evidence after filter: 36 strings
+[sample 0.82] score=1.000 n_ev=36 osam_ratio=? pred='mental health'
+[sample 0.83] evidence after filter: 36 strings
+[sample 0.83] score=0.500 n_ev=36 osam_ratio=? pred='Taking care of our minds, self-care is really important.'
+[sample 0.84] evidence after filter: 36 strings
+[sample 0.84] score=0.062 n_ev=36 osam_ratio=? pred='Running, de-stressing, taking care of herself, looking after'
+[sample 0.85] evidence after filter: 36 strings
+[sample 0.85] score=0.000 n_ev=36 osam_ratio=? pred='Creating a library for kids, reading to them, and opening up'
+[sample 0.86] evidence after filter: 36 strings
+[sample 0.86] score=0.500 n_ev=36 osam_ratio=? pred='LGBTQ+ folks.'
+[sample 0.87] evidence after filter: 36 strings
+[sample 0.87] score=0.714 n_ev=36 osam_ratio=? pred='Their inclusivity and support for LGBTQ+ folks.'
+[sample 0.88] evidence after filter: 36 strings
+[sample 0.88] score=0.857 n_ev=36 osam_ratio=? pred='Making a family for kids who need one.'
+[sample 0.89] evidence after filter: 36 strings
+[sample 0.89] score=0.070 n_ev=36 osam_ratio=? pred='Loving the inclusivity and support. \nNo doubts, you have suc'
+[sample 0.90] evidence after filter: 36 strings
+[sample 0.90] score=0.000 n_ev=36 osam_ratio=? pred='Not mentioned.'
+[sample 0.91] evidence after filter: 36 strings
+[sample 0.91] score=1.000 n_ev=36 osam_ratio=? pred='Love, faith, and strength.'
+[sample 0.92] evidence after filter: 36 strings
+[sample 0.92] score=1.000 n_ev=36 osam_ratio=? pred='Sweden.'
+[sample 0.93] evidence after filter: 36 strings
+[sample 0.93] score=0.250 n_ev=36 osam_ratio=? pred='A necklace that stands for love, faith, and strength.'
+[sample 0.94] evidence after filter: 36 strings
+[sample 0.94] score=0.000 n_ev=36 osam_ratio=? pred='watching their creativity and imagination come to life'
+[sample 0.95] evidence after filter: 36 strings
+[sample 0.95] score=0.538 n_ev=36 osam_ratio=? pred='roasted marshmallows, told stories around the campfire, expl'
+[sample 0.96] evidence after filter: 36 strings
+[sample 0.96] score=1.000 n_ev=36 osam_ratio=? pred='Working with trans people, helping them accept themselves an'
+[sample 0.97] evidence after filter: 36 strings
+[sample 0.97] score=0.000 n_ev=36 osam_ratio=? pred='Transgender poetry reading'
+[sample 0.98] evidence after filter: 36 strings
+[sample 0.98] score=0.947 n_ev=36 osam_ratio=? pred='Different therapeutic methods and how to best work with tran'
+[sample 0.99] evidence after filter: 36 strings
+[sample 0.99] score=0.300 n_ev=36 osam_ratio=? pred='My own journey and the support I got made a huge difference.'
+[sample 0.100] evidence after filter: 36 strings
+[sample 0.100] score=0.200 n_ev=36 osam_ratio=? pred='A safe and loving home.'
+[sample 0.101] evidence after filter: 36 strings
+[sample 0.101] score=0.000 n_ev=36 osam_ratio=? pred='No, Caroline made it for her 18th birthday.'
+[sample 0.102] evidence after filter: 36 strings
+[sample 0.102] score=0.875 n_ev=36 osam_ratio=? pred='Classics, stories from different cultures, educational books'
+[sample 0.103] evidence after filter: 36 strings
+[sample 0.103] score=1.000 n_ev=36 osam_ratio=? pred='"Charlotte\'s Web"'
+[sample 0.104] evidence after filter: 36 strings
+[sample 0.104] score=0.000 n_ev=36 osam_ratio=? pred='"Charlotte\'s Web"'
+[sample 0.105] evidence after filter: 36 strings
+[sample 0.105] score=0.222 n_ev=36 osam_ratio=? pred='Self-acceptance, hope, and love exist.'
+[sample 0.106] evidence after filter: 36 strings
+[sample 0.106] score=0.000 n_ev=36 osam_ratio=? pred='Getting their hands dirty and making something with clay.'
+[sample 0.107] evidence after filter: 36 strings
+[sample 0.107] score=1.000 n_ev=36 osam_ratio=? pred='To de-stress and clear her mind.'
+[sample 0.108] evidence after filter: 36 strings
+[sample 0.108] score=0.400 n_ev=36 osam_ratio=? pred='Her headspace.'
+[sample 0.109] evidence after filter: 36 strings
+[sample 0.109] score=0.500 n_ev=36 osam_ratio=? pred='Their own pots.'
+[sample 0.110] evidence after filter: 36 strings
+[sample 0.110] score=0.250 n_ev=36 osam_ratio=? pred='A pot and a cup.'
+[sample 0.111] evidence after filter: 36 strings
+[sample 0.111] score=0.500 n_ev=36 osam_ratio=? pred='Painting, exploring nature.'
+[sample 0.112] evidence after filter: 36 strings
+[sample 0.112] score=0.000 n_ev=36 osam_ratio=? pred='Nature-inspired paintings.'
+[sample 0.113] evidence after filter: 36 strings
+[sample 0.113] score=0.870 n_ev=36 osam_ratio=? pred='So many people wanted to create loving homes for children in'
+[sample 0.114] evidence after filter: 36 strings
+[sample 0.114] score=1.000 n_ev=36 osam_ratio=? pred='Warmth and happiness.'
+[sample 0.115] evidence after filter: 36 strings
+[sample 0.115] score=0.435 n_ev=36 osam_ratio=? pred='They represent growth, beauty, and reminding us to appreciat'
+[sample 0.116] evidence after filter: 36 strings
+[sample 0.116] score=0.000 n_ev=36 osam_ratio=? pred="Finding a community where I'm accepted, loved and supported."
+[sample 0.117] evidence after filter: 36 strings
+[sample 0.117] score=1.000 n_ev=36 osam_ratio=? pred='Once or twice a year.'
+[sample 0.118] evidence after filter: 36 strings
+[sample 0.118] score=0.000 n_ev=36 osam_ratio=? pred='The view from the top was amazing.'
+[sample 0.119] evidence after filter: 36 strings
+[sample 0.119] score=0.889 n_ev=36 osam_ratio=? pred='tiny and in awe of the universe.'
+[sample 0.120] evidence after filter: 36 strings
+[sample 0.120] score=1.000 n_ev=36 osam_ratio=? pred="Melanie's daughter."
+[sample 0.121] evidence after filter: 36 strings
+[sample 0.121] score=0.000 n_ev=36 osam_ratio=? pred='"Summer Sounds"'
+[sample 0.122] evidence after filter: 36 strings
+[sample 0.122] score=0.706 n_ev=36 osam_ratio=? pred='To catch the eye, make people smile, and express her feeling'
+[sample 0.123] evidence after filter: 36 strings
+[sample 0.123] score=0.667 n_ev=36 osam_ratio=? pred='Oscar, my guinea pig.'
+[sample 0.124] evidence after filter: 36 strings
+[sample 0.124] score=0.000 n_ev=36 osam_ratio=? pred='Luna, Oliver, and Bailey.'
+[sample 0.125] evidence after filter: 36 strings
+[sample 0.125] score=0.667 n_ev=36 osam_ratio=? pred='In my slipper.'
+[sample 0.126] evidence after filter: 36 strings
+[sample 0.126] score=0.667 n_ev=36 osam_ratio=? pred='Horseback riding through the fields.'
+[sample 0.127] evidence after filter: 36 strings
+[sample 0.127] score=0.000 n_ev=36 osam_ratio=? pred='A mural showing time changing our lives.'
+[sample 0.128] evidence after filter: 36 strings
+[sample 0.128] score=0.500 n_ev=36 osam_ratio=? pred='A cool rainbow sidewalk for Pride Month.'
+[sample 0.129] evidence after filter: 36 strings
+[sample 0.129] score=1.000 n_ev=36 osam_ratio=? pred='"Brave" by Sara Bareilles.'
+[sample 0.130] evidence after filter: 36 strings
+[sample 0.130] score=1.000 n_ev=36 osam_ratio=? pred='Bach, Mozart'
+[sample 0.131] evidence after filter: 36 strings
+[sample 0.131] score=1.000 n_ev=36 osam_ratio=? pred='Ed Sheeran'
+[sample 0.132] evidence after filter: 36 strings
+[sample 0.132] score=0.400 n_ev=36 osam_ratio=? pred='Seven years now.'
+[sample 0.133] evidence after filter: 36 strings
+[sample 0.133] score=0.143 n_ev=36 osam_ratio=? pred='The sign was just a precaution.'
+[sample 0.134] evidence after filter: 36 strings
+[sample 0.134] score=0.733 n_ev=36 osam_ratio=? pred='Do your research, find an adoption agency or lawyer, gather '
+[sample 0.135] evidence after filter: 36 strings
+[sample 0.135] score=0.143 n_ev=36 osam_ratio=? pred='My son got into an accident.'
+[sample 0.136] evidence after filter: 36 strings
+[sample 0.136] score=0.000 n_ev=36 osam_ratio=? pred='Running, de-stressing, family moments, playing games, eating'
+[sample 0.137] evidence after filter: 36 strings
+[sample 0.137] score=0.222 n_ev=36 osam_ratio=? pred='Abstract painting.'
+[sample 0.138] evidence after filter: 36 strings
+[sample 0.138] score=0.200 n_ev=36 osam_ratio=? pred='Abstract stuff, drawing.'
+[sample 0.139] evidence after filter: 36 strings
+[sample 0.139] score=0.429 n_ev=36 osam_ratio=? pred='A transgender poetry reading.'
+[sample 0.140] evidence after filter: 36 strings
+[sample 0.140] score=0.000 n_ev=36 osam_ratio=? pred='Pride and strength.'
+[sample 0.141] evidence after filter: 36 strings
+[sample 0.141] score=0.500 n_ev=36 osam_ratio=? pred='Freedom and being real.'
+[sample 0.142] evidence after filter: 36 strings
+[sample 0.142] score=0.227 n_ev=36 osam_ratio=? pred='Ongoing adventure of learning and growing, \nLearning and exp'
+[sample 0.143] evidence after filter: 36 strings
+[sample 0.143] score=1.000 n_ev=36 osam_ratio=? pred='He got into an accident.'
+[sample 0.144] evidence after filter: 36 strings
+[sample 0.144] score=0.250 n_ev=36 osam_ratio=? pred='They were scared but we reassured them and explained their b'
+[sample 0.145] evidence after filter: 36 strings
+[sample 0.145] score=0.444 n_ev=36 osam_ratio=? pred="They mean the world to me and I'm so thankful to have them."
+[sample 0.146] evidence after filter: 36 strings
+[sample 0.146] score=0.381 n_ev=36 osam_ratio=? pred='They were scared but we reassured them and explained their b'
+[sample 0.147] evidence after filter: 36 strings
+[sample 0.147] score=0.000 n_ev=36 osam_ratio=? pred='"Really scared"'
+[sample 0.148] evidence after filter: 36 strings
+[sample 0.148] score=0.000 n_ev=36 osam_ratio=? pred='Thankfully, they enjoyed the Grand Canyon a lot!'
+[sample 0.149] evidence after filter: 36 strings
+[sample 0.149] score=0.000 n_ev=36 osam_ratio=? pred='Love, support, and stability.'
+[sample 0.150] evidence after filter: 36 strings
+[sample 0.150] score=0.154 n_ev=36 osam_ratio=? pred='Loved, appreciated, happy, alive, grateful, awesome, special'
+[sample 0.151] evidence after filter: 36 strings
+[sample 0.151] score=0.000 n_ev=36 osam_ratio=? pred='We just did it yesterday, the kids loved it and it was a nic'
+[sample 1] Loading cached CTC graph from /home/banajmahajan/caimms/outputs/graph_cache_G_Qwen/sample_1.json...
+[sample 1] Graph ready: ? nodes.
+[sample 1] Experience bank: empty.
+[sample 1] dates_resolved=True
+[sample 1.0] evidence after filter: 36 strings
+[sample 1.0] score=1.000 n_ev=36 osam_ratio=? pred='19 January, 2023.'
+[sample 1.1] evidence after filter: 36 strings
+[sample 1.1] score=0.667 n_ev=36 osam_ratio=? pred='This month (January 2023).'
+[sample 1.2] evidence after filter: 36 strings
+[sample 1.2] score=0.000 n_ev=36 osam_ratio=? pred='Dance.'
+[sample 1.3] evidence after filter: 36 strings
+[sample 1.3] score=0.000 n_ev=36 osam_ratio=? pred='Dancing, passion, drive, commitment, and chasing dreams.'
+[sample 1.4] evidence after filter: 36 strings
+[sample 1.4] score=0.182 n_ev=36 osam_ratio=? pred='Passion for dancing, share joy, escape, and teach others.'
+[sample 1.5] evidence after filter: 36 strings
+[sample 1.5] score=0.500 n_ev=36 osam_ratio=? pred='By the water.'
+[sample 1.6] evidence after filter: 36 strings
+[sample 1.6] score=0.667 n_ev=36 osam_ratio=? pred='Next month (February 2023).'
+[sample 1.7] evidence after filter: 36 strings
+[sample 1.7] score=1.000 n_ev=36 osam_ratio=? pred='29 January, 2023'
+[sample 1.8] evidence after filter: 36 strings
+[sample 1.8] score=1.000 n_ev=36 osam_ratio=? pred='28 January, 2023.'
+[sample 1.9] evidence after filter: 36 strings
+[sample 1.9] score=1.000 n_ev=36 osam_ratio=? pred='Rome'
+[sample 1.10] evidence after filter: 36 strings
+[sample 1.10] score=0.800 n_ev=36 osam_ratio=? pred='8 February, 2023'
+[sample 1.11] evidence after filter: 36 strings
+[sample 1.11] score=1.000 n_ev=36 osam_ratio=? pred='A few years ago.'
+[sample 1.12] evidence after filter: 36 strings
+[sample 1.12] score=0.571 n_ev=36 osam_ratio=? pred='The week before 16 March, 2023.'
+[sample 1.13] evidence after filter: 36 strings
+[sample 1.13] score=1.000 n_ev=36 osam_ratio=? pred='16 March, 2023'
+[sample 1.14] evidence after filter: 36 strings
+[sample 1.14] score=0.400 n_ev=36 osam_ratio=? pred='16 June, 2023'
+[sample 1.15] evidence after filter: 36 strings
+[sample 1.15] score=0.667 n_ev=36 osam_ratio=? pred='Next month (May 2023)'
+[sample 1.16] evidence after filter: 36 strings
+[sample 1.16] score=0.000 n_ev=36 osam_ratio=? pred='No specific date mentioned.'
+[sample 1.17] evidence after filter: 36 strings
+[sample 1.17] score=0.154 n_ev=36 osam_ratio=? pred='Combining passion for dance and fashion, being her own boss,'
+[sample 1.18] evidence after filter: 36 strings
+[sample 1.18] score=1.000 n_ev=36 osam_ratio=? pred='Yes, passion and love.'
+[sample 1.19] evidence after filter: 36 strings
+[sample 1.19] score=1.000 n_ev=36 osam_ratio=? pred='10 May, 2023'
+[sample 1.20] evidence after filter: 36 strings
+[sample 1.20] score=0.667 n_ev=36 osam_ratio=? pred='10 May, 2023'
+[sample 1.21] evidence after filter: 36 strings
+[sample 1.21] score=0.800 n_ev=36 osam_ratio=? pred='27 May, 2023'
+[sample 1.22] evidence after filter: 36 strings
+[sample 1.22] score=0.800 n_ev=36 osam_ratio=? pred='13 June, 2023'
+[sample 1.23] evidence after filter: 36 strings
+[sample 1.23] score=0.282 n_ev=36 osam_ratio=? pred='ad campaign, new offers, promotions, fashion bloggers, influ'
+[sample 1.24] evidence after filter: 36 strings
+[sample 1.24] score=0.500 n_ev=36 osam_ratio=? pred='Networking event, investor meetings, and a dance competition'
+[sample 1.25] evidence after filter: 36 strings
+[sample 1.25] score=0.310 n_ev=36 osam_ratio=? pred='dance classes, workshops, one-on-one mentoring, training, pe'
+[sample 1.26] evidence after filter: 36 strings
+[sample 1.26] score=0.667 n_ev=36 osam_ratio=? pred='13 June, 2023'
+[sample 1.27] evidence after filter: 36 strings
+[sample 1.27] score=0.000 n_ev=36 osam_ratio=? pred='Gina: "I used to compete in a few dance competitions and sho'
+[sample 1.28] evidence after filter: 36 strings
+[sample 1.28] score=0.571 n_ev=36 osam_ratio=? pred='The week before 19 June, 2023'
+[sample 1.29] evidence after filter: 36 strings
+[sample 1.29] score=1.000 n_ev=36 osam_ratio=? pred='Paris, Rome'
+[sample 1.30] evidence after filter: 36 strings
+[sample 1.30] score=0.400 n_ev=36 osam_ratio=? pred='January 2023'
+[sample 1.31] evidence after filter: 36 strings
+[sample 1.31] score=0.000 n_ev=36 osam_ratio=? pred='From January to June 2023.'
+[sample 1.32] evidence after filter: 36 strings
+[sample 1.32] score=0.571 n_ev=36 osam_ratio=? pred='The week before 21 June, 2023.'
+[sample 1.33] evidence after filter: 36 strings
+[sample 1.33] score=0.857 n_ev=36 osam_ratio=? pred='Yesterday (20 June, 2023)'
+[sample 1.34] evidence after filter: 36 strings
+[sample 1.34] score=0.444 n_ev=36 osam_ratio=? pred='Last week (the week before 9 July, 2023)'
+[sample 1.35] evidence after filter: 36 strings
+[sample 1.35] score=0.800 n_ev=36 osam_ratio=? pred='9 July, 2023'
+[sample 1.36] evidence after filter: 36 strings
+[sample 1.36] score=1.000 n_ev=36 osam_ratio=? pred='21 July, 2023'
+[sample 1.37] evidence after filter: 36 strings
+[sample 1.37] score=1.000 n_ev=36 osam_ratio=? pred='23 July, 2023'
+[sample 1.38] evidence after filter: 36 strings
+[sample 1.38] score=0.000 n_ev=36 osam_ratio=? pred='I used to love spending time in the studio.'
+[sample 1.39] evidence after filter: 36 strings
+[sample 1.39] score=0.667 n_ev=36 osam_ratio=? pred='Contemporary dance.'
+[sample 1.40] evidence after filter: 36 strings
+[sample 1.40] score=1.000 n_ev=36 osam_ratio=? pred='Contemporary.'
+[sample 1.41] evidence after filter: 36 strings
+[sample 1.41] score=0.667 n_ev=36 osam_ratio=? pred='Winning first place at a regionals at age fifteen.'
+[sample 1.42] evidence after filter: 36 strings
+[sample 1.42] score=0.000 n_ev=36 osam_ratio=? pred="There is no information about the specific dance piece Gina'"
+[sample 1.43] evidence after filter: 36 strings
+[sample 1.43] score=0.000 n_ev=36 osam_ratio=? pred='Local talent, dancers, dancers of all ages and levels, dance'
+[sample 1.44] evidence after filter: 36 strings
+[sample 1.44] score=0.000 n_ev=36 osam_ratio=? pred='Seeing my students succeed motivates me.'
+[sample 1.45] evidence after filter: 36 strings
+[sample 1.45] score=0.000 n_ev=36 osam_ratio=? pred='"Awesome, it was great, so many people complementing my danc'
+[sample 1.46] evidence after filter: 36 strings
+[sample 1.46] score=1.000 n_ev=36 osam_ratio=? pred='Marley flooring.'
+[sample 1.47] evidence after filter: 36 strings
+[sample 1.47] score=0.571 n_ev=36 osam_ratio=? pred='The perfect spot.'
+[sample 1.48] evidence after filter: 36 strings
+[sample 1.48] score=0.000 n_ev=36 osam_ratio=? pred='Fashion piece, clothing store items, dance-inspired items, u'
+[sample 1.49] evidence after filter: 36 strings
+[sample 1.49] score=0.000 n_ev=36 osam_ratio=? pred='A cool oasis.'
+[sample 1.50] evidence after filter: 36 strings
+[sample 1.50] score=0.727 n_ev=36 osam_ratio=? pred='"Way to go, hard work\'s paying off!"'
+[sample 1.51] evidence after filter: 36 strings
+[sample 1.51] score=0.111 n_ev=36 osam_ratio=? pred='Gina wanted to make the place look like her own style and ma'
+[sample 1.52] evidence after filter: 36 strings
+[sample 1.52] score=0.696 n_ev=36 osam_ratio=? pred='Creating a special experience for customers is the key to ma'
+[sample 1.53] evidence after filter: 36 strings
+[sample 1.53] score=0.286 n_ev=36 osam_ratio=? pred='"Making my spot comfortable and inviting for my customers is'
+[sample 1.54] evidence after filter: 36 strings
+[sample 1.54] score=0.364 n_ev=36 osam_ratio=? pred="The store's doing great, a wild ride, but rewarding."
+[sample 1.55] evidence after filter: 36 strings
+[sample 1.55] score=0.000 n_ev=36 osam_ratio=? pred='Dancing without worrying what people think.'
+[sample 1.56] evidence after filter: 36 strings
+[sample 1.56] score=0.000 n_ev=36 osam_ratio=? pred='Wild ride, tough road, gateway to awesome things, dance it o'
+[sample 1.57] evidence after filter: 36 strings
+[sample 1.57] score=0.045 n_ev=36 osam_ratio=? pred='Believe in yourself, push through, stay motivated, take brea'
+[sample 1.58] evidence after filter: 36 strings
+[sample 1.58] score=0.133 n_ev=36 osam_ratio=? pred='It was tough, but I needed to do it for my biz.'
+[sample 1.59] evidence after filter: 36 strings
+[sample 1.59] score=0.000 n_ev=36 osam_ratio=? pred='To show her creativity and share her love with others, and t'
+[sample 1.60] evidence after filter: 36 strings
+[sample 1.60] score=0.333 n_ev=36 osam_ratio=? pred='Happy, himself, pumped, inspired, and free.'
+[sample 1.61] evidence after filter: 36 strings
+[sample 1.61] score=1.000 n_ev=36 osam_ratio=? pred='Trophy.'
+[sample 1.62] evidence after filter: 36 strings
+[sample 1.62] score=0.545 n_ev=36 osam_ratio=? pred='Reminding myself of my successes and progress, good support '
+[sample 1.63] evidence after filter: 36 strings
+[sample 1.63] score=1.000 n_ev=36 osam_ratio=? pred='Fashion internship.'
+[sample 1.64] evidence after filter: 36 strings
+[sample 1.64] score=0.769 n_ev=36 osam_ratio=? pred='part-time position in the fashion department of an internati'
+[sample 1.65] evidence after filter: 36 strings
+[sample 1.65] score=1.000 n_ev=36 osam_ratio=? pred='"The Lean Startup"'
+[sample 1.66] evidence after filter: 36 strings
+[sample 1.66] score=0.545 n_ev=36 osam_ratio=? pred='dance classes, workshops, one-on-one mentoring, training, gu'
+[sample 1.67] evidence after filter: 36 strings
+[sample 1.67] score=0.476 n_ev=36 osam_ratio=? pred='It sets goals, tracks my achievements and helps me find area'
+[sample 1.68] evidence after filter: 36 strings
+[sample 1.68] score=0.000 n_ev=36 osam_ratio=? pred='Give up.'
+[sample 1.69] evidence after filter: 36 strings
+[sample 1.69] score=1.000 n_ev=36 osam_ratio=? pred='To clear his mind.'
+[sample 1.70] evidence after filter: 36 strings
+[sample 1.70] score=1.000 n_ev=36 osam_ratio=? pred='dance studio'
+[sample 1.71] evidence after filter: 36 strings
+[sample 1.71] score=0.000 n_ev=36 osam_ratio=? pred='Awesome, gonna make a huge difference, gonna make a hit.'
+[sample 1.72] evidence after filter: 36 strings
+[sample 1.72] score=0.000 n_ev=36 osam_ratio=? pred="Can't wait to see it all come together."
+[sample 1.73] evidence after filter: 36 strings
+[sample 1.73] score=0.000 n_ev=36 osam_ratio=? pred='"ain\'t nothing like the feeling it gives us"'
+[sample 1.74] evidence after filter: 36 strings
+[sample 1.74] score=0.000 n_ev=36 osam_ratio=? pred='Guiding and mentoring aspiring dancers, teaching others, bri'
+[sample 1.75] evidence after filter: 36 strings
+[sample 1.75] score=0.000 n_ev=36 osam_ratio=? pred="Can't wait for tomorrow's grand opening!"
+[sample 1.76] evidence after filter: 36 strings
+[sample 1.76] score=0.000 n_ev=36 osam_ratio=? pred="Exciting, awesome, can't wait, pumped, make some awesome mem"
+[sample 1.77] evidence after filter: 36 strings
+[sample 1.77] score=0.000 n_ev=36 osam_ratio=? pred='fashion'
+[sample 1.78] evidence after filter: 36 strings
+[sample 1.78] score=0.800 n_ev=36 osam_ratio=? pred='positivity and determination.'
+[sample 1.80] evidence after filter: 36 strings
+[sample 1.80] score=0.087 n_ev=36 osam_ratio=? pred='Following the advice, Jon plans to "go after my goals."'
+[sample 1.81] evidence after filter: 36 strings
+[sample 1.81] score=0.421 n_ev=36 osam_ratio=? pred="Let's create some cool content and manage your social media "
+[sample 2] Loading cached CTC graph from /home/banajmahajan/caimms/outputs/graph_cache_G_Qwen/sample_2.json...
+[sample 2] Graph ready: ? nodes.
+[sample 2] Experience bank: empty.
+[sample 2] dates_resolved=True
+[sample 2.0] evidence after filter: 36 strings
+[sample 2.0] score=0.500 n_ev=36 osam_ratio=? pred='Her mom.'
+[sample 2.1] evidence after filter: 36 strings
+[sample 2.1] score=1.000 n_ev=36 osam_ratio=? pred='21 December, 2022.'
+[sample 2.2] evidence after filter: 36 strings
+[sample 2.2] score=1.000 n_ev=36 osam_ratio=? pred='Kickboxing, taekwondo, yoga.'
+[sample 2.3] evidence after filter: 36 strings
+[sample 2.3] score=0.667 n_ev=36 osam_ratio=? pred="Homeless shelter, charity work, mentorship, veterans' suppor"
+[sample 2.4] evidence after filter: 36 strings
+[sample 2.4] score=1.000 n_ev=36 osam_ratio=? pred='The week before 1 January, 2023.'
+[sample 2.5] evidence after filter: 36 strings
+[sample 2.5] score=0.333 n_ev=36 osam_ratio=? pred='December 2022, and also mentioned in a beach pic shared with'
+[sample 2.6] evidence after filter: 36 strings
+[sample 2.6] score=0.222 n_ev=36 osam_ratio=? pred='Volunteer group, shelter, and online service-focused group.'
+[sample 2.7] evidence after filter: 36 strings
+[sample 2.7] score=0.333 n_ev=36 osam_ratio=? pred='A little doll.'
+[sample 2.8] evidence after filter: 36 strings
+[sample 2.8] score=0.000 n_ev=36 osam_ratio=? pred='Strained, tough, uphill battle, rough, tanked.'
+[sample 2.9] evidence after filter: 36 strings
+[sample 2.9] score=0.000 n_ev=36 osam_ratio=? pred='Auntie.'
+[sample 2.10] evidence after filter: 36 strings
+[sample 2.10] score=0.667 n_ev=36 osam_ratio=? pred='While volunteering yesterday (24 February, 2023).'
+[sample 2.11] evidence after filter: 36 strings
+[sample 2.11] score=0.750 n_ev=36 osam_ratio=? pred='Jean, Laura, Cindy.'
+[sample 2.12] evidence after filter: 36 strings
+[sample 2.12] score=1.000 n_ev=36 osam_ratio=? pred='Military aptitude test.'
+[sample 2.13] evidence after filter: 36 strings
+[sample 2.13] score=1.000 n_ev=36 osam_ratio=? pred='The week before 6 March, 2023.'
+[sample 2.14] evidence after filter: 36 strings
+[sample 2.14] score=0.000 n_ev=36 osam_ratio=? pred='Strong urge to serve country, community, and military.'
+[sample 2.15] evidence after filter: 36 strings
+[sample 2.15] score=0.400 n_ev=36 osam_ratio=? pred='Creative writing class.'
+[sample 2.16] evidence after filter: 36 strings
+[sample 2.16] score=0.833 n_ev=36 osam_ratio=? pred='Last week (the week before 2 April, 2023).'
+[sample 2.17] evidence after filter: 36 strings
+[sample 2.17] score=0.000 n_ev=36 osam_ratio=? pred='Education, Infrastructure, Community Development, or a relat'
+[sample 2.18] evidence after filter: 36 strings
+[sample 2.18] score=0.667 n_ev=36 osam_ratio=? pred='A colleague, specifically Rob, and a weekend class with a co'
+[sample 2.19] evidence after filter: 36 strings
+[sample 2.19] score=0.400 n_ev=36 osam_ratio=? pred='broke down, car trouble, putting a strain on my wallet, poth'
+[sample 2.20] evidence after filter: 36 strings
+[sample 2.20] score=0.000 n_ev=36 osam_ratio=? pred='Up in the Pacific Northwest.'
+[sample 2.21] evidence after filter: 36 strings
+[sample 2.21] score=1.000 n_ev=36 osam_ratio=? pred='Pacific Northwest, East Coast.'
+[sample 2.22] evidence after filter: 36 strings
+[sample 2.22] score=0.667 n_ev=36 osam_ratio=? pred='Last month (March 2023).'
+[sample 2.23] evidence after filter: 36 strings
+[sample 2.23] score=1.000 n_ev=36 osam_ratio=? pred='Peach cobbler, banana split sundae.'
+[sample 2.24] evidence after filter: 36 strings
+[sample 2.24] score=0.000 n_ev=36 osam_ratio=? pred='Last month (April 2023).'
+[sample 2.25] evidence after filter: 36 strings
+[sample 2.25] score=0.500 n_ev=36 osam_ratio=? pred='Spain.'
+[sample 2.26] evidence after filter: 36 strings
+[sample 2.26] score=0.500 n_ev=36 osam_ratio=? pred='Joined a nearby church, bought a cross necklace.'
+[sample 2.27] evidence after filter: 36 strings
+[sample 2.27] score=0.833 n_ev=36 osam_ratio=? pred='Last Friday (the Friday before 20 May, 2023).'
+[sample 2.28] evidence after filter: 36 strings
+[sample 2.28] score=0.333 n_ev=36 osam_ratio=? pred='Education, mentorship, job training, resume building, vetera'
+[sample 2.29] evidence after filter: 36 strings
+[sample 2.29] score=0.500 n_ev=36 osam_ratio=? pred='Ring-toss tournament.'
+[sample 2.30] evidence after filter: 36 strings
+[sample 2.30] score=0.750 n_ev=36 osam_ratio=? pred='Homeless shelter.'
+[sample 2.31] evidence after filter: 36 strings
+[sample 2.31] score=0.333 n_ev=36 osam_ratio=? pred='Not mentioned in the conversations.'
+[sample 2.32] evidence after filter: 36 strings
+[sample 2.32] score=0.833 n_ev=36 osam_ratio=? pred='Mountaineering trip, hiking, camping.'
+[sample 2.33] evidence after filter: 36 strings
+[sample 2.33] score=0.667 n_ev=36 osam_ratio=? pred='Aerial yoga, kundalini yoga.'
+[sample 2.34] evidence after filter: 36 strings
+[sample 2.34] score=1.000 n_ev=36 osam_ratio=? pred='The week before 16 June, 2023.'
+[sample 2.35] evidence after filter: 36 strings
+[sample 2.35] score=0.500 n_ev=36 osam_ratio=? pred='Oregon.'
+[sample 2.36] evidence after filter: 36 strings
+[sample 2.36] score=1.000 n_ev=36 osam_ratio=? pred='Violin concert, live music event.'
+[sample 2.37] evidence after filter: 36 strings
+[sample 2.37] score=0.400 n_ev=36 osam_ratio=? pred="Marching event, visiting a veteran's hospital, rescue missio"
+[sample 2.38] evidence after filter: 36 strings
+[sample 2.38] score=1.000 n_ev=36 osam_ratio=? pred='2 July, 2023'
+[sample 2.39] evidence after filter: 36 strings
+[sample 2.39] score=1.000 n_ev=36 osam_ratio=? pred='Independence Day'
+[sample 2.40] evidence after filter: 36 strings
+[sample 2.40] score=0.500 n_ev=36 osam_ratio=? pred='Kyle.'
+[sample 2.41] evidence after filter: 36 strings
+[sample 2.41] score=0.200 n_ev=36 osam_ratio=? pred='Pacific Northwest, East Coast, California, Oregon, Florida, '
+[sample 2.42] evidence after filter: 36 strings
+[sample 2.42] score=0.000 n_ev=36 osam_ratio=? pred="John's old area."
+[sample 2.43] evidence after filter: 36 strings
+[sample 2.43] score=1.000 n_ev=36 osam_ratio=? pred='The week before 7 July, 2023.'
+[sample 2.44] evidence after filter: 36 strings
+[sample 2.44] score=0.500 n_ev=36 osam_ratio=? pred='charity work, game nights, movie nights, hiking, shared meal'
+[sample 2.45] evidence after filter: 36 strings
+[sample 2.45] score=0.091 n_ev=36 osam_ratio=? pred='No, England was mentioned but no desire to move.'
+[sample 2.46] evidence after filter: 36 strings
+[sample 2.46] score=1.000 n_ev=36 osam_ratio=? pred='The weekend before 22 July, 2023.'
+[sample 2.47] evidence after filter: 36 strings
+[sample 2.47] score=1.000 n_ev=36 osam_ratio=? pred='Kickboxing, yoga, weight training, circuit training.'
+[sample 2.48] evidence after filter: 36 strings
+[sample 2.48] score=0.667 n_ev=36 osam_ratio=? pred='Last Sunday (the Sunday before 31 July, 2023)'
+[sample 2.49] evidence after filter: 36 strings
+[sample 2.49] score=0.000 n_ev=36 osam_ratio=? pred='Baked stuff.'
+[sample 2.50] evidence after filter: 36 strings
+[sample 2.50] score=0.125 n_ev=36 osam_ratio=? pred='Compassionate, supportive, dedicated, inspiring, optimistic,'
+[sample 2.51] evidence after filter: 36 strings
+[sample 2.51] score=0.286 n_ev=36 osam_ratio=? pred='About a year ago (2022)'
+[sample 2.52] evidence after filter: 36 strings
+[sample 2.52] score=1.000 n_ev=36 osam_ratio=? pred='Laura, Cindy'
+[sample 2.53] evidence after filter: 36 strings
+[sample 2.53] score=0.500 n_ev=36 osam_ratio=? pred='Last year (2022).'
+[sample 2.54] evidence after filter: 36 strings
+[sample 2.54] score=0.250 n_ev=36 osam_ratio=? pred='Just yesterday (5 May, 2023)'
+[sample 2.55] evidence after filter: 36 strings
+[sample 2.55] score=0.833 n_ev=36 osam_ratio=? pred='Last week (the week before 9 August, 2023)'
+[sample 2.56] evidence after filter: 36 strings
+[sample 2.56] score=0.250 n_ev=36 osam_ratio=? pred='7 April, 2023'
+[sample 2.57] evidence after filter: 36 strings
+[sample 2.57] score=0.306 n_ev=36 osam_ratio=? pred='Homeless shelter, toy drive for kids in need, charity event,'
+[sample 2.58] evidence after filter: 36 strings
+[sample 2.58] score=0.444 n_ev=36 osam_ratio=? pred='Two weeks ago.'
+[sample 2.59] evidence after filter: 36 strings
+[sample 2.59] score=0.750 n_ev=36 osam_ratio=? pred='Last summer (the summer of 2022).'
+[sample 2.60] evidence after filter: 36 strings
+[sample 2.60] score=1.000 n_ev=36 osam_ratio=? pred='Coco, Shadow.'
+[sample 2.61] evidence after filter: 36 strings
+[sample 2.61] score=0.000 n_ev=36 osam_ratio=? pred='There is no mention of Maria adopting Shadow.'
+[sample 2.62] evidence after filter: 36 strings
+[sample 2.62] score=1.000 n_ev=36 osam_ratio=? pred='Two.'
+[sample 2.63] evidence after filter: 36 strings
+[sample 2.63] score=1.000 n_ev=36 osam_ratio=? pred='Two weeks'
+[sample 2.64] evidence after filter: 36 strings
+[sample 2.64] score=0.000 n_ev=36 osam_ratio=? pred='Charity work, networking, helping out at events, research, o'
+[sample 2.65] evidence after filter: 36 strings
+[sample 2.65] score=1.000 n_ev=36 osam_ratio=? pred='Improving education and infrastructure.'
+[sample 2.66] evidence after filter: 36 strings
+[sample 2.66] score=0.750 n_ev=36 osam_ratio=? pred='Growing up in a neighborhood affected by lack of education a'
+[sample 2.67] evidence after filter: 36 strings
+[sample 2.67] score=0.960 n_ev=36 osam_ratio=? pred='It enabled needed repairs and renovations, making the learni'
+[sample 2.68] evidence after filter: 36 strings
+[sample 2.68] score=1.000 n_ev=36 osam_ratio=? pred='Aerial yoga.'
+[sample 2.69] evidence after filter: 36 strings
+[sample 2.69] score=1.000 n_ev=36 osam_ratio=? pred='Old car.'
+[sample 2.70] evidence after filter: 36 strings
+[sample 2.70] score=1.000 n_ev=36 osam_ratio=? pred='Pizza.'
+[sample 2.71] evidence after filter: 36 strings
+[sample 2.71] score=1.000 n_ev=36 osam_ratio=? pred='service-focused online group'
+[sample 2.72] evidence after filter: 36 strings
+[sample 2.72] score=0.280 n_ev=36 osam_ratio=? pred='Food drives, toy drives, volunteering at homeless shelters, '
+[sample 2.73] evidence after filter: 36 strings
+[sample 2.73] score=1.000 n_ev=36 osam_ratio=? pred='Her aunt.'
+[sample 2.74] evidence after filter: 36 strings
+[sample 2.74] score=0.364 n_ev=36 osam_ratio=? pred='She seemed so sad.'
+[sample 2.75] evidence after filter: 36 strings
+[sample 2.75] score=0.308 n_ev=36 osam_ratio=? pred='Going through a divorce, losing her job, and ending up homel'
+[sample 2.76] evidence after filter: 36 strings
+[sample 2.76] score=0.696 n_ev=36 osam_ratio=? pred='After my last run, I saw the impact I could make in the comm'
+[sample 2.77] evidence after filter: 36 strings
+[sample 2.77] score=1.000 n_ev=36 osam_ratio=? pred="A beginner's yoga class."
+[sample 2.78] evidence after filter: 36 strings
+[sample 2.78] score=1.000 n_ev=36 osam_ratio=? pred='Kyle.'
+[sample 2.79] evidence after filter: 36 strings
+[sample 2.79] score=1.000 n_ev=36 osam_ratio=? pred='a few times a week.'
+[sample 2.80] evidence after filter: 36 strings
+[sample 2.80] score=0.333 n_ev=36 osam_ratio=? pred='A painting.'
+[sample 2.81] evidence after filter: 36 strings
+[sample 2.81] score=0.250 n_ev=36 osam_ratio=? pred='That trip to England a few years ago.'
+[sample 2.82] evidence after filter: 36 strings
+[sample 2.82] score=0.000 n_ev=36 osam_ratio=? pred='Promotion.'
+[sample 2.83] evidence after filter: 36 strings
+[sample 2.83] score=1.000 n_ev=36 osam_ratio=? pred='Education and infrastructure.'
+[sample 2.84] evidence after filter: 36 strings
+[sample 2.84] score=0.000 n_ev=36 osam_ratio=? pred='Organized a meal for shelter residents.'
+[sample 2.85] evidence after filter: 36 strings
+[sample 2.85] score=0.000 n_ev=36 osam_ratio=? pred='A community event to raise money for a good cause.'
+[sample 2.86] evidence after filter: 36 strings
+[sample 2.86] score=0.750 n_ev=36 osam_ratio=? pred='My car broke down.'
+[sample 2.87] evidence after filter: 36 strings
+[sample 2.87] score=1.000 n_ev=36 osam_ratio=? pred='The Pacific Northwest.'
+[sample 2.88] evidence after filter: 36 strings
+[sample 2.88] score=1.000 n_ev=36 osam_ratio=? pred='Politics and the government.'
+[sample 2.89] evidence after filter: 36 strings
+[sample 2.89] score=0.941 n_ev=36 osam_ratio=? pred='To raise awareness and start conversations to create positiv'
+[sample 2.90] evidence after filter: 36 strings
+[sample 2.90] score=1.000 n_ev=36 osam_ratio=? pred='Education reform and infrastructure development.'
+[sample 2.91] evidence after filter: 36 strings
+[sample 2.91] score=0.000 n_ev=36 osam_ratio=? pred='Tech for change.'
+[sample 2.92] evidence after filter: 36 strings
+[sample 2.92] score=0.444 n_ev=36 osam_ratio=? pred='Lots more often, a few times a week.'
+[sample 2.93] evidence after filter: 36 strings
+[sample 2.93] score=0.800 n_ev=36 osam_ratio=? pred='Lots more energy, noticed some gains in strength and enduran'
+[sample 2.94] evidence after filter: 36 strings
+[sample 2.94] score=0.727 n_ev=36 osam_ratio=? pred='salads, sandwiches, homemade desserts, banana split sundae'
+[sample 2.95] evidence after filter: 36 strings
+[sample 2.95] score=0.000 n_ev=36 osam_ratio=? pred="No information is available about Maria's mom."
+[sample 2.96] evidence after filter: 36 strings
+[sample 2.96] score=1.000 n_ev=36 osam_ratio=? pred='Joined a nearby church.'
+[sample 2.97] evidence after filter: 36 strings
+[sample 2.97] score=0.750 n_ev=36 osam_ratio=? pred='I wanted to feel closer to a community and my faith.'
+[sample 2.98] evidence after filter: 36 strings
+[sample 2.98] score=0.500 n_ev=36 osam_ratio=? pred='A small party.'
+[sample 2.99] evidence after filter: 36 strings
+[sample 2.99] score=0.286 n_ev=36 osam_ratio=? pred='They shared their stories and made connections, finding cama'
+[sample 2.100] evidence after filter: 36 strings
+[sample 2.100] score=0.250 n_ev=36 osam_ratio=? pred='heartwarming, awesome, new friendships, grateful, peaceful, '
+[sample 2.101] evidence after filter: 36 strings
+[sample 2.101] score=1.000 n_ev=36 osam_ratio=? pred='Fundraiser.'
+[sample 2.102] evidence after filter: 36 strings
+[sample 2.102] score=0.667 n_ev=36 osam_ratio=? pred='The chili cook-off at the fundraiser.'
+[sample 2.103] evidence after filter: 36 strings
+[sample 2.103] score=1.000 n_ev=36 osam_ratio=? pred='Max.'
+[sample 2.104] evidence after filter: 36 strings
+[sample 2.104] score=1.000 n_ev=36 osam_ratio=? pred='10 years.'
+[sample 2.105] evidence after filter: 36 strings
+[sample 2.105] score=0.500 n_ev=36 osam_ratio=? pred='Adopting a rescue dog, teaching kids responsibility and comp'
+[sample 2.106] evidence after filter: 36 strings
+[sample 2.106] score=0.667 n_ev=36 osam_ratio=? pred='Love, loyalty, responsibility, and compassion.'
+[sample 2.107] evidence after filter: 36 strings
+[sample 2.107] score=0.000 n_ev=36 osam_ratio=? pred='Max was truly awesome.'
+[sample 2.108] evidence after filter: 36 strings
+[sample 2.108] score=0.333 n_ev=36 osam_ratio=? pred='I felt like I was in a fairy tale! The water sounded so calm'
+[sample 2.109] evidence after filter: 36 strings
+[sample 2.109] score=1.000 n_ev=36 osam_ratio=? pred='free and light.'
+[sample 2.110] evidence after filter: 36 strings
+[sample 2.110] score=0.000 n_ev=36 osam_ratio=? pred='Congrats on the promotion.'
+[sample 2.111] evidence after filter: 36 strings
+[sample 2.111] score=1.000 n_ev=36 osam_ratio=? pred='Kundalini yoga.'
+[sample 2.112] evidence after filter: 36 strings
+[sample 2.112] score=1.000 n_ev=36 osam_ratio=? pred='assistant manager'
+[sample 2.113] evidence after filter: 36 strings
+[sample 2.113] score=1.000 n_ev=36 osam_ratio=? pred='Self-doubt.'
+[sample 2.114] evidence after filter: 36 strings
+[sample 2.114] score=0.133 n_ev=36 osam_ratio=? pred='"Appreciate your support, It means a lot to me."'
+[sample 2.115] evidence after filter: 36 strings
+[sample 2.115] score=0.250 n_ev=36 osam_ratio=? pred='arts and crafts at a community event'
+[sample 2.116] evidence after filter: 36 strings
+[sample 2.116] score=0.800 n_ev=36 osam_ratio=? pred='Her cousin had to leave and find a new place in a hurry, whi'
+[sample 2.117] evidence after filter: 36 strings
+[sample 2.117] score=1.000 n_ev=36 osam_ratio=? pred='Marching event.'
+[sample 2.118] evidence after filter: 36 strings
+[sample 2.118] score=0.857 n_ev=36 osam_ratio=? pred='Respect for the military and wanting to show support.'
+[sample 2.119] evidence after filter: 36 strings
+[sample 2.119] score=1.000 n_ev=36 osam_ratio=? pred='at least once a week.'
+[sample 2.120] evidence after filter: 36 strings
+[sample 2.120] score=0.667 n_ev=36 osam_ratio=? pred='nasty flood'
+[sample 2.121] evidence after filter: 36 strings
+[sample 2.121] score=1.000 n_ev=36 osam_ratio=? pred='Lots of homes were ruined.'
+[sample 2.122] evidence after filter: 36 strings
+[sample 2.122] score=0.000 n_ev=36 osam_ratio=? pred='Making our community better.'
+[sample 2.123] evidence after filter: 36 strings
+[sample 2.123] score=0.000 n_ev=36 osam_ratio=? pred='Join the meeting and contribute to making our community bett'
+[sample 2.124] evidence after filter: 36 strings
+[sample 2.124] score=0.286 n_ev=36 osam_ratio=? pred='chilled under the trees, played games, and ate yummy food.'
+[sample 2.125] evidence after filter: 36 strings
+[sample 2.125] score=0.667 n_ev=36 osam_ratio=? pred='Their resilience, inspiring stories, and heartbreaking exper'
+[sample 2.126] evidence after filter: 36 strings
+[sample 2.126] score=0.080 n_ev=36 osam_ratio=? pred='appreciate what we have, the need to give back, inspired, he'
+[sample 2.127] evidence after filter: 36 strings
+[sample 2.127] score=0.267 n_ev=36 osam_ratio=? pred='Seeing their resilience, it reminded me why I wanted to join'
+[sample 2.128] evidence after filter: 36 strings
+[sample 2.128] score=0.000 n_ev=36 osam_ratio=? pred='Picnic with friends from church.'
+[sample 2.129] evidence after filter: 36 strings
+[sample 2.129] score=0.833 n_ev=36 osam_ratio=? pred='Trying new classes sounds like a fun way to switch up your e'
+[sample 2.130] evidence after filter: 36 strings
+[sample 2.130] score=0.571 n_ev=36 osam_ratio=? pred='Kickboxing, weight training, circuit training.'
+[sample 2.131] evidence after filter: 36 strings
+[sample 2.131] score=0.286 n_ev=36 osam_ratio=? pred='Volunteering at shelters.'
+[sample 2.132] evidence after filter: 36 strings
+[sample 2.132] score=0.571 n_ev=36 osam_ratio=? pred='Witnessing a family struggling on the streets.'
+[sample 2.133] evidence after filter: 36 strings
+[sample 2.133] score=0.182 n_ev=36 osam_ratio=? pred='Arts and crafts at a community event.'
+[sample 2.134] evidence after filter: 36 strings
+[sample 2.134] score=0.667 n_ev=36 osam_ratio=? pred='They were awestruck and humbled.'
+[sample 2.135] evidence after filter: 36 strings
+[sample 2.135] score=0.706 n_ev=36 osam_ratio=? pred="It's important for younger generations to remember and appre"
+[sample 2.136] evidence after filter: 36 strings
+[sample 2.136] score=0.250 n_ev=36 osam_ratio=? pred='Respect, appreciate, and remember what they did for us.'
+[sample 2.137] evidence after filter: 36 strings
+[sample 2.137] score=0.500 n_ev=36 osam_ratio=? pred='He lost his job.'
+[sample 2.138] evidence after filter: 36 strings
+[sample 2.138] score=0.000 n_ev=36 osam_ratio=? pred='Picnic.'
+[sample 2.139] evidence after filter: 36 strings
+[sample 2.139] score=0.273 n_ev=36 osam_ratio=? pred='Renovated a community center, gave out food and supplies at '
+[sample 2.140] evidence after filter: 36 strings
+[sample 2.140] score=1.000 n_ev=36 osam_ratio=? pred='veterans and their families.'
+[sample 2.141] evidence after filter: 36 strings
+[sample 2.141] score=0.400 n_ev=36 osam_ratio=? pred='A local organization that helps victims of domestic abuse.'
+[sample 2.142] evidence after filter: 36 strings
+[sample 2.142] score=0.500 n_ev=36 osam_ratio=? pred='a medal'
+[sample 2.143] evidence after filter: 36 strings
+[sample 2.143] score=1.000 n_ev=36 osam_ratio=? pred='Coco.'
+[sample 2.144] evidence after filter: 36 strings
+[sample 2.144] score=0.500 n_ev=36 osam_ratio=? pred='Camping, hiking, and swimming.'
+[sample 2.145] evidence after filter: 36 strings
+[sample 2.145] score=0.250 n_ev=36 osam_ratio=? pred='"peaceful and awesome experience," "blast," "peaceful and pr'
+[sample 2.146] evidence after filter: 36 strings
+[sample 2.146] score=0.625 n_ev=36 osam_ratio=? pred="Don't feel like I'm making much of an impact here."
+[sample 2.147] evidence after filter: 36 strings
+[sample 2.147] score=1.000 n_ev=36 osam_ratio=? pred='Shadow.'
+[sample 2.148] evidence after filter: 36 strings
+[sample 2.148] score=0.800 n_ev=36 osam_ratio=? pred='Learning commands and house training.'
+[sample 2.149] evidence after filter: 36 strings
+[sample 2.149] score=0.364 n_ev=36 osam_ratio=? pred='Mentor for a local school, fire-fighting brigade.'
+[sample 2.150] evidence after filter: 36 strings
+[sample 2.150] score=0.444 n_ev=36 osam_ratio=? pred='Climbing, sliding, playing games, hiking, picnics, board gam'
+[sample 2.151] evidence after filter: 36 strings
+[sample 2.151] score=1.000 n_ev=36 osam_ratio=? pred='A brand new fire truck.'
+[sample 3] Loading cached CTC graph from /home/banajmahajan/caimms/outputs/graph_cache_G_Qwen/sample_3.json...
+[sample 3] Graph ready: ? nodes.
+[sample 3] Experience bank: empty.
+[sample 3] dates_resolved=True
+[sample 3.0] evidence after filter: 36 strings
+[sample 3.0] score=0.000 n_ev=36 osam_ratio=? pred='Old friends and teammates from other tournaments.'
+[sample 3.1] evidence after filter: 36 strings
+[sample 3.1] score=0.333 n_ev=36 osam_ratio=? pred='Writing, reading, movies, nature, video games, and animals.'
+[sample 3.2] evidence after filter: 36 strings
+[sample 3.2] score=0.333 n_ev=36 osam_ratio=? pred='Around 3 years ago (2019).'
+[sample 3.3] evidence after filter: 36 strings
+[sample 3.3] score=0.667 n_ev=36 osam_ratio=? pred='The week before 21 January, 2022.'
+[sample 3.4] evidence after filter: 36 strings
+[sample 3.4] score=0.000 n_ev=36 osam_ratio=? pred='Reptiles, insects.'
+[sample 3.5] evidence after filter: 36 strings
+[sample 3.5] score=0.250 n_ev=36 osam_ratio=? pred='Writing, reading, watching movies, exploring nature.'
+[sample 3.6] evidence after filter: 36 strings
+[sample 3.6] score=0.500 n_ev=36 osam_ratio=? pred='3 years.'
+[sample 3.7] evidence after filter: 36 strings
+[sample 3.7] score=0.545 n_ev=36 osam_ratio=? pred='Last Friday (the Friday before 23 January, 2022).'
+[sample 3.8] evidence after filter: 36 strings
+[sample 3.8] score=0.000 n_ev=36 osam_ratio=? pred='No specific date mentioned.'
+[sample 3.9] evidence after filter: 36 strings
+[sample 3.9] score=0.000 n_ev=36 osam_ratio=? pred='No specific achievement mentioned in January 2022.'
+[sample 3.10] evidence after filter: 36 strings
+[sample 3.10] score=0.800 n_ev=36 osam_ratio=? pred='Relief, excitement, anxiety, worry, nervousness, terror, joy'
+[sample 3.11] evidence after filter: 36 strings
+[sample 3.11] score=0.750 n_ev=36 osam_ratio=? pred='Most reptiles, animals with fur, and cockroaches.'
+[sample 3.12] evidence after filter: 36 strings
+[sample 3.12] score=0.000 n_ev=36 osam_ratio=? pred='Atopic dermatitis or eczema.'
+[sample 3.13] evidence after filter: 36 strings
+[sample 3.13] score=1.000 n_ev=36 osam_ratio=? pred='23 March, 2022'
+[sample 3.14] evidence after filter: 36 strings
+[sample 3.14] score=0.000 n_ev=36 osam_ratio=? pred='None, no nickname mentioned.'
+[sample 3.15] evidence after filter: 36 strings
+[sample 3.15] score=0.000 n_ev=36 osam_ratio=? pred='There is no mention of Nate getting purple hair.'
+[sample 3.16] evidence after filter: 36 strings
+[sample 3.16] score=0.000 n_ev=36 osam_ratio=? pred='No information available.'
+[sample 3.17] evidence after filter: 36 strings
+[sample 3.17] score=0.857 n_ev=36 osam_ratio=? pred='"The Lord of the Rings" Trilogy.'
+[sample 3.18] evidence after filter: 36 strings
+[sample 3.18] score=0.800 n_ev=36 osam_ratio=? pred='Whispering Falls.'
+[sample 3.19] evidence after filter: 36 strings
+[sample 3.19] score=0.000 n_ev=36 osam_ratio=? pred='At least 3 times: \n1. "I found an awesome hiking trail in my'
+[sample 3.20] evidence after filter: 36 strings
+[sample 3.20] score=0.800 n_ev=36 osam_ratio=? pred='20 May, 2022'
+[sample 3.21] evidence after filter: 36 strings
+[sample 3.21] score=1.000 n_ev=36 osam_ratio=? pred='Max.'
+[sample 3.22] evidence after filter: 36 strings
+[sample 3.22] score=0.000 n_ev=36 osam_ratio=? pred='No specific date mentioned for starting the third screenplay'
+[sample 3.23] evidence after filter: 36 strings
+[sample 3.23] score=0.536 n_ev=36 osam_ratio=? pred='First screenplay, second screenplay, and third screenplay.'
+[sample 3.24] evidence after filter: 36 strings
+[sample 3.24] score=0.000 n_ev=36 osam_ratio=? pred='Two weekends later.'
+[sample 3.25] evidence after filter: 36 strings
+[sample 3.25] score=0.286 n_ev=36 osam_ratio=? pred='12 May, 2022'
+[sample 3.26] evidence after filter: 36 strings
+[sample 3.26] score=0.000 n_ev=36 osam_ratio=? pred='There is no mention of Nate winning his third tourney.'
+[sample 3.27] evidence after filter: 36 strings
+[sample 3.27] score=0.000 n_ev=36 osam_ratio=? pred='Production company, writers group, and conventions.'
+[sample 3.28] evidence after filter: 36 strings
+[sample 3.28] score=0.545 n_ev=36 osam_ratio=? pred='Last Friday (the Friday before 24 June, 2022).'
+[sample 3.29] evidence after filter: 36 strings
+[sample 3.29] score=0.000 n_ev=36 osam_ratio=? pred="Can't wait to surprise my family with something delicious!"
+[sample 3.30] evidence after filter: 36 strings
+[sample 3.30] score=0.000 n_ev=36 osam_ratio=? pred='Dramas, romcoms, and personal stories.'
+[sample 3.31] evidence after filter: 36 strings
+[sample 3.31] score=0.667 n_ev=36 osam_ratio=? pred='Friday before 10 July, 2022.'
+[sample 3.32] evidence after filter: 36 strings
+[sample 3.32] score=0.000 n_ev=36 osam_ratio=? pred='Road trip.'
+[sample 3.33] evidence after filter: 36 strings
+[sample 3.33] score=0.545 n_ev=36 osam_ratio=? pred='Last week (the week before 14 August, 2022)'
+[sample 3.34] evidence after filter: 36 strings
+[sample 3.34] score=0.000 n_ev=36 osam_ratio=? pred='Fantasy book series, that series (no title mentioned).'
+[sample 3.35] evidence after filter: 36 strings
+[sample 3.35] score=0.667 n_ev=36 osam_ratio=? pred='The weekend of 22 August, 2022.'
+[sample 3.36] evidence after filter: 36 strings
+[sample 3.36] score=0.545 n_ev=36 osam_ratio=? pred='Last week (the week before 22 August, 2022)'
+[sample 3.37] evidence after filter: 36 strings
+[sample 3.37] score=1.000 n_ev=36 osam_ratio=? pred='21 August, 2022'
+[sample 3.38] evidence after filter: 36 strings
+[sample 3.38] score=0.545 n_ev=36 osam_ratio=? pred='Last Friday (the Friday before 14 September, 2022).'
+[sample 3.39] evidence after filter: 36 strings
+[sample 3.39] score=0.545 n_ev=36 osam_ratio=? pred='Last Monday (the Monday before 14 September, 2022)'
+[sample 3.40] evidence after filter: 36 strings
+[sample 3.40] score=0.667 n_ev=36 osam_ratio=? pred='The week before 14 September, 2022.'
+[sample 3.41] evidence after filter: 36 strings
+[sample 3.41] score=0.333 n_ev=36 osam_ratio=? pred='14 September, 2022'
+[sample 3.42] evidence after filter: 36 strings
+[sample 3.42] score=0.500 n_ev=36 osam_ratio=? pred='Little Women'
+[sample 3.43] evidence after filter: 36 strings
+[sample 3.43] score=0.000 n_ev=36 osam_ratio=? pred='Last week (the week before 6 October, 2022).'
+[sample 3.44] evidence after filter: 36 strings
+[sample 3.44] score=0.400 n_ev=36 osam_ratio=? pred='6 October, 2022'
+[sample 3.45] evidence after filter: 36 strings
+[sample 3.45] score=0.667 n_ev=36 osam_ratio=? pred='The week before 6 October, 2022.'
+[sample 3.46] evidence after filter: 36 strings
+[sample 3.46] score=0.500 n_ev=36 osam_ratio=? pred='Catan.'
+[sample 3.47] evidence after filter: 36 strings
+[sample 3.47] score=0.500 n_ev=36 osam_ratio=? pred='Tournament, game convention.'
+[sample 3.48] evidence after filter: 36 strings
+[sample 3.48] score=0.545 n_ev=36 osam_ratio=? pred='Last Friday (the Friday before 9 October, 2022)'
+[sample 3.49] evidence after filter: 36 strings
+[sample 3.49] score=0.000 n_ev=36 osam_ratio=? pred='Three times.'
+[sample 3.50] evidence after filter: 36 strings
+[sample 3.50] score=0.000 n_ev=36 osam_ratio=? pred='Little guys (animals)'
+[sample 3.51] evidence after filter: 36 strings
+[sample 3.51] score=0.000 n_ev=36 osam_ratio=? pred='There is no mention of Nate getting Tilly for Joanna in the '
+[sample 3.52] evidence after filter: 36 strings
+[sample 3.52] score=0.000 n_ev=36 osam_ratio=? pred='Three.'
+[sample 3.53] evidence after filter: 36 strings
+[sample 3.53] score=0.000 n_ev=36 osam_ratio=? pred='At least 3 times: \n\n1. 25 October, 2022 - "I was bored today'
+[sample 3.54] evidence after filter: 36 strings
+[sample 3.54] score=0.286 n_ev=36 osam_ratio=? pred='4 June, 2022'
+[sample 3.55] evidence after filter: 36 strings
+[sample 3.55] score=0.322 n_ev=36 osam_ratio=? pred='Nature, relationships, memory, writing, friends, loss, ident'
+[sample 3.56] evidence after filter: 36 strings
+[sample 3.56] score=1.000 n_ev=36 osam_ratio=? pred='Turtles.'
+[sample 3.57] evidence after filter: 36 strings
+[sample 3.57] score=0.000 n_ev=36 osam_ratio=? pred="There is no mention of Joanna planning to go over to Nate's "
+[sample 3.58] evidence after filter: 36 strings
+[sample 3.58] score=0.000 n_ev=36 osam_ratio=? pred='Keep doing what you love, stay strong, be true to yourself, '
+[sample 3.59] evidence after filter: 36 strings
+[sample 3.59] score=0.111 n_ev=36 osam_ratio=? pred='Writing, taking notes, and looking back on fond memories.'
+[sample 3.60] evidence after filter: 36 strings
+[sample 3.60] score=0.000 n_ev=36 osam_ratio=? pred='No information is available about the console Nate owns.'
+[sample 3.61] evidence after filter: 36 strings
+[sample 3.61] score=0.333 n_ev=36 osam_ratio=? pred='Video games, PC, local tournaments, online tournaments, cons'
+[sample 3.62] evidence after filter: 36 strings
+[sample 3.62] score=0.000 n_ev=36 osam_ratio=? pred='One generic rejection letter, one letter from a reader, and '
+[sample 3.63] evidence after filter: 36 strings
+[sample 3.63] score=0.367 n_ev=36 osam_ratio=? pred='Counter-Strike: Global Offensive, Cyberpunk 2077, Xeonoblade'
+[sample 3.64] evidence after filter: 36 strings
+[sample 3.64] score=0.545 n_ev=36 osam_ratio=? pred='Last Saturday (the Saturday before 7 November, 2022).'
+[sample 3.65] evidence after filter: 36 strings
+[sample 3.65] score=0.667 n_ev=36 osam_ratio=? pred='Valorant tournament.'
+[sample 3.66] evidence after filter: 36 strings
+[sample 3.66] score=0.000 n_ev=36 osam_ratio=? pred='Creating gaming content for YouTube.'
+[sample 3.67] evidence after filter: 36 strings
+[sample 3.67] score=0.500 n_ev=36 osam_ratio=? pred='Turtles, dog (Max), and another dog.'
+[sample 3.68] evidence after filter: 36 strings
+[sample 3.68] score=0.000 n_ev=36 osam_ratio=? pred='At least 5 hikes.'
+[sample 3.69] evidence after filter: 36 strings
+[sample 3.69] score=1.000 n_ev=36 osam_ratio=? pred='Three.'
+[sample 3.70] evidence after filter: 36 strings
+[sample 3.70] score=0.125 n_ev=36 osam_ratio=? pred='Playing, watching, taking for walks, holding, feeding, givin'
+[sample 3.71] evidence after filter: 36 strings
+[sample 3.71] score=1.000 n_ev=36 osam_ratio=? pred='Nature, little things, life, and peacefulness.'
+[sample 3.72] evidence after filter: 36 strings
+[sample 3.72] score=0.000 n_ev=36 osam_ratio=? pred="There is no mention of Joanna planning to go to Nate's to wa"
+[sample 3.73] evidence after filter: 36 strings
+[sample 3.73] score=0.000 n_ev=36 osam_ratio=? pred='There is no information about Joanna visiting a state in sum'
+[sample 3.74] evidence after filter: 36 strings
+[sample 3.74] score=0.151 n_ev=36 osam_ratio=? pred='Reach for your dreams, stay strong, be true to yourself, che'
+[sample 3.75] evidence after filter: 36 strings
+[sample 3.75] score=0.593 n_ev=36 osam_ratio=? pred='Coconut milk ice cream, chocolate, mixed berry, chocolate an'
+[sample 3.76] evidence after filter: 36 strings
+[sample 3.76] score=0.750 n_ev=36 osam_ratio=? pred='Teaching people, cooking show, sharing recipes, spreading jo'
+[sample 3.77] evidence after filter: 36 strings
+[sample 3.77] score=1.000 n_ev=36 osam_ratio=? pred='The week before 2 May, 2022.'
+[sample 3.78] evidence after filter: 36 strings
+[sample 3.78] score=0.000 n_ev=36 osam_ratio=? pred='At least 10 video game tournaments.'
+[sample 3.79] evidence after filter: 36 strings
+[sample 3.79] score=0.000 n_ev=36 osam_ratio=? pred='At least 5 screenplays.'
+[sample 3.80] evidence after filter: 36 strings
+[sample 3.80] score=0.000 n_ev=36 osam_ratio=? pred='At least 8 tournaments.'
+[sample 3.81] evidence after filter: 36 strings
+[sample 3.81] score=0.403 n_ev=36 osam_ratio=? pred='Dairy-free desserts, ice cream, cake, cookies, pies, cakes, '
+[sample 3.82] evidence after filter: 36 strings
+[sample 3.82] score=0.786 n_ev=36 osam_ratio=? pred='Coconut milk ice cream, chocolate and vanilla swirl, vegan i'
+[sample 3.83] evidence after filter: 36 strings
+[sample 3.83] score=0.167 n_ev=36 osam_ratio=? pred='Improving their game, tips on how to improve their game.'
+[sample 3.84] evidence after filter: 36 strings
+[sample 3.84] score=1.000 n_ev=36 osam_ratio=? pred='No.'
+[sample 3.85] evidence after filter: 36 strings
+[sample 3.85] score=0.000 n_ev=36 osam_ratio=? pred='Screenwriter, Producer, Director.'
+[sample 3.86] evidence after filter: 36 strings
+[sample 3.86] score=1.000 n_ev=36 osam_ratio=? pred='10 November, 2022'
+[sample 3.87] evidence after filter: 36 strings
+[sample 3.87] score=0.000 n_ev=36 osam_ratio=? pred='No information is available about Nate visiting a specific s'
+[sample 3.88] evidence after filter: 36 strings
+[sample 3.88] score=0.000 n_ev=36 osam_ratio=? pred='Romantic drama'
+[sample 3.89] evidence after filter: 36 strings
+[sample 3.89] score=0.000 n_ev=36 osam_ratio=? pred='Bright and bold.'
+[sample 3.90] evidence after filter: 36 strings
+[sample 3.90] score=0.000 n_ev=36 osam_ratio=? pred='The world building, battles, and storytelling always blow me'
+[sample 3.91] evidence after filter: 36 strings
+[sample 3.91] score=0.000 n_ev=36 osam_ratio=? pred="Fantasy and sci-fi movies, they're a great escape and get my"
+[sample 3.92] evidence after filter: 36 strings
+[sample 3.92] score=0.000 n_ev=36 osam_ratio=? pred='Dark sky.'
+[sample 3.93] evidence after filter: 36 strings
+[sample 3.93] score=0.000 n_ev=36 osam_ratio=? pred='Counter-Strike: Global Offensive'
+[sample 3.94] evidence after filter: 36 strings
+[sample 3.94] score=0.000 n_ev=36 osam_ratio=? pred='A love story with lots of challenges.'
+[sample 3.95] evidence after filter: 36 strings
+[sample 3.95] score=0.000 n_ev=36 osam_ratio=? pred='Counter-Strike: Global Offensive'
+[sample 3.96] evidence after filter: 36 strings
+[sample 3.96] score=0.800 n_ev=36 osam_ratio=? pred='Action and sci-fi movies.'
+[sample 3.97] evidence after filter: 36 strings
+[sample 3.97] score=0.000 n_ev=36 osam_ratio=? pred='What was is called?'
+[sample 3.98] evidence after filter: 36 strings
+[sample 3.98] score=0.500 n_ev=36 osam_ratio=? pred='Romantic drama.'
+[sample 3.99] evidence after filter: 36 strings
+[sample 3.99] score=0.353 n_ev=36 osam_ratio=? pred='Send it to a film festival.'
+[sample 3.100] evidence after filter: 36 strings
+[sample 3.100] score=1.000 n_ev=36 osam_ratio=? pred='3 years.'
+[sample 3.101] evidence after filter: 36 strings
+[sample 3.101] score=0.571 n_ev=36 osam_ratio=? pred='Super good, rich and creamy, might be my new favorite snack.'
+[sample 3.102] evidence after filter: 36 strings
+[sample 3.102] score=0.316 n_ev=36 osam_ratio=? pred='Coconut milk, chocolate, mixed berry, chocolate and vanilla '
+[sample 3.103] evidence after filter: 36 strings
+[sample 3.103] score=0.000 n_ev=36 osam_ratio=? pred='Nothing is mentioned about Joanna recommending a movie to Na'
+[sample 3.104] evidence after filter: 36 strings
+[sample 3.104] score=1.000 n_ev=36 osam_ratio=? pred='Sisterhood, love, and reaching for your dreams.'
+[sample 3.105] evidence after filter: 36 strings
+[sample 3.105] score=1.000 n_ev=36 osam_ratio=? pred='Chocolate and vanilla swirl.'
+[sample 3.106] evidence after filter: 36 strings
+[sample 3.106] score=0.353 n_ev=36 osam_ratio=? pred='A thirty year old woman on a journey of self-discovery after'
+[sample 3.107] evidence after filter: 36 strings
+[sample 3.107] score=0.182 n_ev=36 osam_ratio=? pred='Unique, low-maintenance, calming, and bring joy and peace.'
+[sample 3.108] evidence after filter: 36 strings
+[sample 3.108] score=0.667 n_ev=36 osam_ratio=? pred='Just keep their area clean, feed them properly, and make sur'
+[sample 3.109] evidence after filter: 36 strings
+[sample 3.109] score=1.000 n_ev=36 osam_ratio=? pred='A writing gig.'
+[sample 3.110] evidence after filter: 36 strings
+[sample 3.110] score=0.750 n_ev=36 osam_ratio=? pred='Bright and bold - like me.'
+[sample 3.111] evidence after filter: 36 strings
+[sample 3.111] score=0.857 n_ev=36 osam_ratio=? pred='Coconut milk, vanilla extract, sugar, and a pinch of salt.'
+[sample 3.112] evidence after filter: 36 strings
+[sample 3.112] score=0.000 n_ev=36 osam_ratio=? pred='Not specified.'
+[sample 3.113] evidence after filter: 36 strings
+[sample 3.113] score=0.400 n_ev=36 osam_ratio=? pred='Action and sci-fi movies.'
+[sample 3.114] evidence after filter: 36 strings
+[sample 3.114] score=0.400 n_ev=36 osam_ratio=? pred='Fantasy, sci-fi, and series with adventures, magic, and grea'
+[sample 3.115] evidence after filter: 36 strings
+[sample 3.115] score=0.857 n_ev=36 osam_ratio=? pred='Dramas, romcoms, emotionally-driven films.'
+[sample 3.116] evidence after filter: 36 strings
+[sample 3.116] score=0.364 n_ev=36 osam_ratio=? pred='Playing video games, watching movies, and fantasy/sci-fi mov'
+[sample 3.117] evidence after filter: 36 strings
+[sample 3.117] score=0.667 n_ev=36 osam_ratio=? pred='Strawberry filling.'
+[sample 3.118] evidence after filter: 36 strings
+[sample 3.118] score=0.800 n_ev=36 osam_ratio=? pred='Coconut cream frosting.'
+[sample 3.119] evidence after filter: 36 strings
+[sample 3.119] score=0.000 n_ev=36 osam_ratio=? pred='Go with someone else.'
+[sample 3.120] evidence after filter: 36 strings
+[sample 3.120] score=0.000 n_ev=36 osam_ratio=? pred='Drawing.'
+[sample 3.121] evidence after filter: 36 strings
+[sample 3.121] score=1.000 n_ev=36 osam_ratio=? pred='Joanna.'
+[sample 3.122] evidence after filter: 36 strings
+[sample 3.122] score=0.000 n_ev=36 osam_ratio=? pred="It's all about finding those little things and cherishing th"
+[sample 3.123] evidence after filter: 36 strings
+[sample 3.123] score=0.286 n_ev=36 osam_ratio=? pred="It's a nice reminder, a cute stuffed animal."
+[sample 3.124] evidence after filter: 36 strings
+[sample 3.124] score=1.000 n_ev=36 osam_ratio=? pred='A gaming party.'
+[sample 3.125] evidence after filter: 36 strings
+[sample 3.125] score=0.545 n_ev=36 osam_ratio=? pred='Old friends and teammates from other tournaments.'
+[sample 3.126] evidence after filter: 36 strings
+[sample 3.126] score=0.000 n_ev=36 osam_ratio=? pred='No information is available about Nate getting special items'
+[sample 3.127] evidence after filter: 36 strings
+[sample 3.127] score=0.667 n_ev=36 osam_ratio=? pred='A few bits for a screenplay.'
+[sample 3.128] evidence after filter: 36 strings
+[sample 3.128] score=1.000 n_ev=36 osam_ratio=? pred='Spider-Man'
+[sample 3.129] evidence after filter: 36 strings
+[sample 3.129] score=1.000 n_ev=36 osam_ratio=? pred='Iron Man'
+[sample 3.130] evidence after filter: 36 strings
+[sample 3.130] score=0.889 n_ev=36 osam_ratio=? pred='Quotes, photos, and little keepsakes.'
+[sample 3.131] evidence after filter: 36 strings
+[sample 3.131] score=1.000 n_ev=36 osam_ratio=? pred='The love and encouragement from her family.'
+[sample 3.132] evidence after filter: 36 strings
+[sample 3.132] score=1.000 n_ev=36 osam_ratio=? pred='Vegan ice cream.'
+[sample 3.133] evidence after filter: 36 strings
+[sample 3.133] score=0.143 n_ev=36 osam_ratio=? pred='7 people attended, 6 of them wanted to do it again next mont'
+[sample 3.134] evidence after filter: 36 strings
+[sample 3.134] score=0.500 n_ev=36 osam_ratio=? pred='Homemade coconut ice cream.'
+[sample 3.135] evidence after filter: 36 strings
+[sample 3.135] score=0.182 n_ev=36 osam_ratio=? pred='Surprise my family with something delicious.'
+[sample 3.136] evidence after filter: 36 strings
+[sample 3.136] score=1.000 n_ev=36 osam_ratio=? pred='Four.'
+[sample 3.137] evidence after filter: 36 strings
+[sample 3.137] score=0.000 n_ev=36 osam_ratio=? pred="No information is available about the location of Joanna's r"
+[sample 3.138] evidence after filter: 36 strings
+[sample 3.138] score=0.333 n_ev=36 osam_ratio=? pred='A super cool book from the 1900s with stories and sketches.'
+[sample 3.139] evidence after filter: 36 strings
+[sample 3.139] score=0.333 n_ev=36 osam_ratio=? pred='Loss, identity, and connection.'
+[sample 3.140] evidence after filter: 36 strings
+[sample 3.140] score=0.000 n_ev=36 osam_ratio=? pred='loss, redemption, and forgiveness.'
+[sample 3.141] evidence after filter: 36 strings
+[sample 3.141] score=0.000 n_ev=36 osam_ratio=? pred='Nothing mentioned.'
+[sample 3.142] evidence after filter: 36 strings
+[sample 3.142] score=0.462 n_ev=36 osam_ratio=? pred='Video game tournaments, creating gaming content for YouTube.'
+[sample 3.143] evidence after filter: 36 strings
+[sample 3.143] score=0.000 n_ev=36 osam_ratio=? pred='It was awesome to realize my words had that kind of power.'
+[sample 3.144] evidence after filter: 36 strings
+[sample 3.144] score=0.222 n_ev=36 osam_ratio=? pred='Make a difference, have an impact, bring comfort, be true to'
+[sample 3.145] evidence after filter: 36 strings
+[sample 3.145] score=0.615 n_ev=36 osam_ratio=? pred='A hard moment in my life.'
+[sample 3.146] evidence after filter: 36 strings
+[sample 3.146] score=0.055 n_ev=36 osam_ratio=? pred="Writing's a huge part of me now. \nWriting's such a huge part"
+[sample 3.147] evidence after filter: 36 strings
+[sample 3.147] score=1.000 n_ev=36 osam_ratio=? pred='Coconut milk ice cream.'
+[sample 3.148] evidence after filter: 36 strings
+[sample 3.148] score=0.000 n_ev=36 osam_ratio=? pred='fun and rewarding.'
+[sample 3.149] evidence after filter: 36 strings
+[sample 3.149] score=1.000 n_ev=36 osam_ratio=? pred='Her book.'
+[sample 3.150] evidence after filter: 36 strings
+[sample 3.150] score=0.000 n_ev=36 osam_ratio=? pred='Got great feedback, awesome feeling.'
+[sample 3.151] evidence after filter: 36 strings
+[sample 3.151] score=0.000 n_ev=36 osam_ratio=? pred='Nothing mentioned.'
+[sample 3.152] evidence after filter: 36 strings
+[sample 3.152] score=1.000 n_ev=36 osam_ratio=? pred='Lactose intolerance.'
+[sample 3.153] evidence after filter: 36 strings
+[sample 3.153] score=1.000 n_ev=36 osam_ratio=? pred='Dairy-free margarine or coconut oil.'
+[sample 3.154] evidence after filter: 36 strings
+[sample 3.154] score=0.667 n_ev=36 osam_ratio=? pred='His own cooking show.'
+[sample 3.155] evidence after filter: 36 strings
+[sample 3.155] score=0.000 n_ev=36 osam_ratio=? pred='Not mentioned.'
+[sample 3.156] evidence after filter: 36 strings
+[sample 3.156] score=1.000 n_ev=36 osam_ratio=? pred='Dairy-free chocolate mousse.'
+[sample 3.157] evidence after filter: 36 strings
+[sample 3.157] score=1.000 n_ev=36 osam_ratio=? pred='Chocolate raspberry tart.'
+[sample 3.158] evidence after filter: 36 strings
+[sample 3.158] score=0.400 n_ev=36 osam_ratio=? pred='Almond flour, coconut oil, chocolate, and raspberries.'
+[sample 3.159] evidence after filter: 36 strings
+[sample 3.159] score=1.000 n_ev=36 osam_ratio=? pred='Blueberries, coconut milk.'
+[sample 3.160] evidence after filter: 36 strings
+[sample 3.160] score=1.000 n_ev=36 osam_ratio=? pred='"Little Women"'
+[sample 3.161] evidence after filter: 36 strings
+[sample 3.161] score=0.500 n_ev=36 osam_ratio=? pred='A cute little bookmark.'
+[sample 3.162] evidence after filter: 36 strings
+[sample 3.162] score=0.000 n_ev=36 osam_ratio=? pred='boardgame'
+[sample 3.163] evidence after filter: 36 strings
+[sample 3.163] score=1.000 n_ev=36 osam_ratio=? pred='"Inception"'
+[sample 3.164] evidence after filter: 36 strings
+[sample 3.164] score=1.000 n_ev=36 osam_ratio=? pred='"Cyberpunk 2077"'
+[sample 3.165] evidence after filter: 36 strings
+[sample 3.165] score=0.000 n_ev=36 osam_ratio=? pred='A videogame controller.'
+[sample 3.166] evidence after filter: 36 strings
+[sample 3.166] score=0.545 n_ev=36 osam_ratio=? pred='The story was so gripping and the actors were great.'
+[sample 3.167] evidence after filter: 36 strings
+[sample 3.167] score=0.696 n_ev=36 osam_ratio=? pred='Couch that can sit multiple people, fluffy, blanket with wei'
+[sample 3.168] evidence after filter: 36 strings
+[sample 3.168] score=0.182 n_ev=36 osam_ratio=? pred='Writing, nature, friends, Tilly, and creating stories.'
+[sample 3.169] evidence after filter: 36 strings
+[sample 3.169] score=0.143 n_ev=36 osam_ratio=? pred='Hanging with friends, writing, and playing games.'
+[sample 3.170] evidence after filter: 36 strings
+[sample 3.170] score=0.276 n_ev=36 osam_ratio=? pred='I used to have a dog back in Michigan with that name, but th'
+[sample 3.171] evidence after filter: 36 strings
+[sample 3.171] score=0.118 n_ev=36 osam_ratio=? pred="Don't give up on her dreams, keep at it, and she'll find the"
+[sample 3.172] evidence after filter: 36 strings
+[sample 3.172] score=0.400 n_ev=36 osam_ratio=? pred='Nate is proud of Joanna for staying strong and being true to'
+[sample 3.173] evidence after filter: 36 strings
+[sample 3.173] score=0.000 n_ev=36 osam_ratio=? pred='"Your hard work will pay off, I promise. Believe in yourself'
+[sample 3.174] evidence after filter: 36 strings
+[sample 3.174] score=0.000 n_ev=36 osam_ratio=? pred='Pets, hobbies, video games, friends, and spending time at ho'
+[sample 3.175] evidence after filter: 36 strings
+[sample 3.175] score=0.800 n_ev=36 osam_ratio=? pred='A stuffed animal dog named Tilly.'
+[sample 3.176] evidence after filter: 36 strings
+[sample 3.176] score=0.667 n_ev=36 osam_ratio=? pred='A movie.'
+[sample 3.177] evidence after filter: 36 strings
+[sample 3.177] score=0.741 n_ev=36 osam_ratio=? pred='Visuals to bring them alive in my head so I can write better'
+[sample 3.178] evidence after filter: 36 strings
+[sample 3.178] score=0.222 n_ev=36 osam_ratio=? pred='people I know, stuff I saw, even what I imagined.'
+[sample 3.179] evidence after filter: 36 strings
+[sample 3.179] score=0.286 n_ev=36 osam_ratio=? pred='It was such a cool feeling.'
+[sample 3.180] evidence after filter: 36 strings
+[sample 3.180] score=1.000 n_ev=36 osam_ratio=? pred='A combination of vegetables, fruits, and insects.'
+[sample 3.181] evidence after filter: 36 strings
+[sample 3.181] score=1.000 n_ev=36 osam_ratio=? pred='Coconut milk.'
+[sample 3.182] evidence after filter: 36 strings
+[sample 3.182] score=0.500 n_ev=36 osam_ratio=? pred='Old notebooks with her early writings.'
+[sample 3.183] evidence after filter: 36 strings
+[sample 3.183] score=0.000 n_ev=36 osam_ratio=? pred='Counter-Strike: Global Offensive'
+[sample 3.184] evidence after filter: 36 strings
+[sample 3.184] score=0.000 n_ev=36 osam_ratio=? pred='cute notes'
+[sample 3.185] evidence after filter: 36 strings
+[sample 3.185] score=1.000 n_ev=36 osam_ratio=? pred='Fantasy RPG.'
+[sample 3.186] evidence after filter: 36 strings
+[sample 3.186] score=1.000 n_ev=36 osam_ratio=? pred='Homemade coconut ice cream.'
+[sample 3.187] evidence after filter: 36 strings
+[sample 3.187] score=1.000 n_ev=36 osam_ratio=? pred='A suspenseful thriller set in a small Midwestern town.'
+[sample 3.188] evidence after filter: 36 strings
+[sample 3.188] score=0.800 n_ev=36 osam_ratio=? pred='Creating gaming content.'
+[sample 3.189] evidence after filter: 36 strings
+[sample 3.189] score=0.200 n_ev=36 osam_ratio=? pred='A big fan of them and thought it would be a fun idea.'
+[sample 3.190] evidence after filter: 36 strings
+[sample 3.190] score=0.500 n_ev=36 osam_ratio=? pred='Gaming content.'
+[sample 3.191] evidence after filter: 36 strings
+[sample 3.191] score=0.571 n_ev=36 osam_ratio=? pred='Watch other peoples videos first.'
+[sample 3.192] evidence after filter: 36 strings
+[sample 3.192] score=0.500 n_ev=36 osam_ratio=? pred='The sunset and the surrounding beauty.'
+[sample 3.193] evidence after filter: 36 strings
+[sample 3.193] score=0.667 n_ev=36 osam_ratio=? pred="Nature's beauty, the sunset, and the surrounding beauty."
+[sample 3.194] evidence after filter: 36 strings
+[sample 3.194] score=0.000 n_ev=36 osam_ratio=? pred='The tank is big enough now for three, so I figured why not!'
+[sample 3.195] evidence after filter: 36 strings
+[sample 3.195] score=0.000 n_ev=36 osam_ratio=? pred='Hang with them.'
+[sample 3.196] evidence after filter: 36 strings
+[sample 3.196] score=0.667 n_ev=36 osam_ratio=? pred='His turtles.'
+[sample 3.197] evidence after filter: 36 strings
+[sample 3.197] score=0.133 n_ev=36 osam_ratio=? pred='They bring joy, peace, and calmness.'
+[sample 3.198] evidence after filter: 36 strings
+[sample 3.198] score=0.000 n_ev=36 osam_ratio=? pred='A videogame controller.'
+
+============================================================
+OVERALL F1 (all 584 incl. skipped): 0.4831
+OVERALL F1 (answered only, 584):  0.4831
+  [MULTI_HOP] 0.4547  (111 questions)
+  [TEMPORAL] 0.5962  (130 questions)
+  [OPEN_DOMAIN] 0.1520  (32 questions)
+  [SINGLE_HOP] 0.4800  (311 questions)
+==============================================
+  Done at Wednesday 16 December 2026 12:26:32 AM IST | exit 0
+  Rows written: 584 (expect 1540)
+  Results: /home/banajmahajan/caimms/outputs/BL_locomo4_Llama-3.1-8B_flat.jsonl
+==============================================
+Stopping vLLM (process group 173984)...
+BL Llama flat exit 0 Wednesday 16 December 2026 12:26:33 AM IST
+[gpu-wait] GPU 0: 24067 MiB free -- starting (Wednesday 16 December 2026 12:26:33 AM IST)
+==============================================
+  C-AIMMS SUBSET (4 sample(s)) -> BL_locomo4_Llama-3.1-8B_full.jsonl
+  run  : 20261216_002633_178713 on resiliente-2003 at Wednesday 16 December 2026 12:26:33 AM IST
+  out  : /home/banajmahajan/caimms/outputs/BL_locomo4_Llama-3.1-8B_full.jsonl
+  logs : /home/banajmahajan/caimms/outputs/run_20261216_002633_178713.log
+==============================================
+GPU 0: 24067 MiB free -- OK
+GPUs (vLLM on 0, eval on 0, SINGLE-GPU mode, vLLM capped at 0.90):
+  0, NVIDIA GeForce RTX 4090, 15 MiB, 24564 MiB
+preflight: MiniLM retrieval encoder OK
+Ensuring port 8005 is free...
+      port 8005 free.
+[1/3] Starting vLLM on GPU 0 (port 8005)...
+      pid 179013, log /home/banajmahajan/caimms/outputs/server_20261216_002633_178713.log
+[2/3] Waiting for server (up to 600s)...
+      ...10s
+      ...20s
+      ...30s
+      server online (pid 179013, model verified).
+[3/3] Starting eval on GPU 0...
+[init] MAX_SAMPLES=4  OUTPUT_FILE='/home/banajmahajan/caimms/outputs/BL_locomo4_Llama-3.1-8B_full.jsonl'
+[init] Answering through vLLM (meta-llama/Llama-3.1-8B-Instruct), no delta-mem.
+
+[init] Loading dataset from /home/banajmahajan/caimms/del-mem/delta-Mem/data/locomo10.json
+[init] 10 samples loaded.
+[sample 0] Loading cached CTC graph from /home/banajmahajan/caimms/outputs/graph_cache_G_Qwen/sample_0.json...
+[sample 0] Graph ready: ? nodes.
+[sample 0] Experience bank: empty.
+[sample 0] dates_resolved=True
+[sample 0.0] score=1.000 n_ev=419 osam_ratio=? pred='7 May, 2023.'
+[sample 0.1] score=0.500 n_ev=419 osam_ratio=? pred='Last year (2022).'
+[sample 0.2] score=0.200 n_ev=419 osam_ratio=? pred='Counseling, mental health, LGBTQ advocacy, art therapy.'
+[sample 0.3] score=1.000 n_ev=419 osam_ratio=? pred='Counseling, mental health, adoption agencies, career options'
+[sample 0.4] score=0.500 n_ev=419 osam_ratio=? pred='Trans woman.'
+[sample 0.5] score=0.667 n_ev=419 osam_ratio=? pred='Last Saturday (the Saturday before 25 May, 2023).'
+[sample 0.6] score=0.667 n_ev=419 osam_ratio=? pred='Next month (June 2023).'
+[sample 0.7] score=0.667 n_ev=419 osam_ratio=? pred='Single parent'
+[sample 0.8] score=0.833 n_ev=419 osam_ratio=? pred='Last week (the week before 9 June, 2023).'
+[sample 0.9] score=0.000 n_ev=419 osam_ratio=? pred='4 years ago, since she moved from her home country.'
+[sample 0.10] score=1.000 n_ev=419 osam_ratio=? pred='4 years'
+[sample 0.11] score=1.000 n_ev=419 osam_ratio=? pred="Caroline's home country, Sweden."
+[sample 0.12] score=0.571 n_ev=419 osam_ratio=? pred='ten years ago (2013)'
+[sample 0.13] score=0.667 n_ev=419 osam_ratio=? pred='Counseling or mental health work, specifically helping trans'
+[sample 0.14] score=0.400 n_ev=419 osam_ratio=? pred="No, she wouldn't."
+[sample 0.15] score=0.750 n_ev=419 osam_ratio=? pred='Pottery, painting, running, hiking, camping, playing violin,'
+[sample 0.16] score=0.857 n_ev=419 osam_ratio=? pred='Yesterday (2 July, 2023).'
+[sample 0.17] score=0.667 n_ev=419 osam_ratio=? pred='This month (July 2023).'
+[sample 0.18] score=1.000 n_ev=419 osam_ratio=? pred='The mountains, the forest, the beach, and the Grand Canyon.'
+[sample 0.19] score=1.000 n_ev=419 osam_ratio=? pred='Dinosaurs, nature, animals, playing, hiking, exploring, camp'
+[sample 0.20] score=0.857 n_ev=419 osam_ratio=? pred='Yesterday (5 July, 2023)'
+[sample 0.21] score=0.833 n_ev=419 osam_ratio=? pred='Last week (the week before 6 July, 2023).'
+[sample 0.22] score=0.000 n_ev=419 osam_ratio=? pred='No'
+[sample 0.23] score=0.167 n_ev=419 osam_ratio=? pred='"Charlotte\'s Web" and a book that reminds her to pursue her '
+[sample 0.24] score=1.000 n_ev=419 osam_ratio=? pred='Running, pottery, reading, playing violin, and spending time'
+[sample 0.25] score=1.000 n_ev=419 osam_ratio=? pred='10 July, 2023'
+[sample 0.26] score=0.500 n_ev=419 osam_ratio=? pred='last year (2022)'
+[sample 0.27] score=0.167 n_ev=419 osam_ratio=? pred="No, she's keen on counseling or working in mental health."
+[sample 0.28] score=0.500 n_ev=419 osam_ratio=? pred='Last week (the week before 3 July, 2023)'
+[sample 0.29] score=0.500 n_ev=419 osam_ratio=? pred='Last Friday (15 July, 2023) and yesterday (15 July, 2023) wi'
+[sample 0.30] score=0.348 n_ev=419 osam_ratio=? pred='No, Melanie is not explicitly mentioned as a member of the L'
+[sample 0.31] score=0.444 n_ev=419 osam_ratio=? pred='Next month (June 2023).'
+[sample 0.32] score=0.533 n_ev=419 osam_ratio=? pred='LGBTQ support group, LGBTQ+ counseling workshop, LGBTQ+ prid'
+[sample 0.33] score=0.286 n_ev=419 osam_ratio=? pred='June 2023'
+[sample 0.34] score=0.143 n_ev=419 osam_ratio=? pred='LGBTQ support group, LGBTQ counseling workshop, mentorship p'
+[sample 0.35] score=0.364 n_ev=419 osam_ratio=? pred='The week before 27 June, 2023'
+[sample 0.36] score=0.833 n_ev=419 osam_ratio=? pred='Last weekend (the weekend before 17 July, 2023).'
+[sample 0.37] score=0.000 n_ev=419 osam_ratio=? pred='A bowl with black and white design, a landscape, a still lif'
+[sample 0.38] score=0.333 n_ev=419 osam_ratio=? pred='Camping, hiking, exploring forests, playing games, eating go'
+[sample 0.39] score=0.310 n_ev=419 osam_ratio=? pred='LGBTQ support group, LGBTQ counseling workshop, LGBTQ art sh'
+[sample 0.40] score=0.000 n_ev=419 osam_ratio=? pred='At least twice.'
+[sample 0.41] score=0.286 n_ev=419 osam_ratio=? pred='Last Tuesday.'
+[sample 0.42] score=1.000 n_ev=419 osam_ratio=? pred='National park.'
+[sample 0.43] score=1.000 n_ev=419 osam_ratio=? pred='Paintings, self-portraits, abstract art, stained glass windo'
+[sample 0.44] score=0.174 n_ev=419 osam_ratio=? pred='Last night (13 August, 2023) was amazing! We celebrated my d'
+[sample 0.45] score=0.833 n_ev=419 osam_ratio=? pred='last Friday (the Friday before 14 August, 2023)'
+[sample 0.46] score=0.500 n_ev=419 osam_ratio=? pred='Yes, supportive, loving, and accepting.'
+[sample 0.47] score=0.000 n_ev=419 osam_ratio=? pred='Melanie.'
+[sample 0.48] score=0.500 n_ev=419 osam_ratio=? pred='Pots, cups, bowls, and a vase.'
+[sample 0.49] score=0.500 n_ev=419 osam_ratio=? pred='Last year (2022).'
+[sample 0.50] score=0.333 n_ev=419 osam_ratio=? pred='Progressive, liberal, LGBTQ+ rights advocate.'
+[sample 0.51] score=0.889 n_ev=419 osam_ratio=? pred='Lake sunrise, pottery bowls, a black and white bowl, a natur'
+[sample 0.52] score=1.000 n_ev=419 osam_ratio=? pred='Luna, Oliver, and Bailey.'
+[sample 0.53] score=0.833 n_ev=419 osam_ratio=? pred='This week (the week of 23 August, 2023).'
+[sample 0.54] score=0.833 n_ev=419 osam_ratio=? pred='last week (the week before 23 August, 2023)'
+[sample 0.55] score=0.000 n_ev=419 osam_ratio=? pred='Nature, flowers, landscapes, and still life.'
+[sample 0.56] score=0.500 n_ev=419 osam_ratio=? pred='Rainbow flag, eagle, rainbow sidewalk, rainbow flag mural, s'
+[sample 0.57] score=0.833 n_ev=419 osam_ratio=? pred='Last week (the week before 25 August, 2023)'
+[sample 0.58] score=0.857 n_ev=419 osam_ratio=? pred='Yesterday (24 August, 2023).'
+[sample 0.59] score=0.000 n_ev=419 osam_ratio=? pred='No'
+[sample 0.60] score=0.667 n_ev=419 osam_ratio=? pred='Clarinet.'
+[sample 0.61] score=0.500 n_ev=419 osam_ratio=? pred='Summer Sounds'
+[sample 0.62] score=0.857 n_ev=419 osam_ratio=? pred='Yesterday (27 August, 2023).'
+[sample 0.63] score=0.667 n_ev=419 osam_ratio=? pred='Next month (September 2023).'
+[sample 0.64] score=0.000 n_ev=419 osam_ratio=? pred='Classical like Bach and Mozart.'
+[sample 0.65] score=0.125 n_ev=419 osam_ratio=? pred='Transitioning, self-acceptance, finding support, embracing i'
+[sample 0.66] score=0.833 n_ev=419 osam_ratio=? pred='Explore nature, roast marshmallows, tell stories around the '
+[sample 0.67] score=0.833 n_ev=419 osam_ratio=? pred='Last weekend (the weekend before 13 September, 2023).'
+[sample 0.68] score=0.000 n_ev=419 osam_ratio=? pred='Seven years.'
+[sample 0.69] score=0.118 n_ev=419 osam_ratio=? pred='Empathetic, understanding, brave, courageous, strong, resili'
+[sample 0.70] score=0.733 n_ev=419 osam_ratio=? pred='LGBTQ support group, LGBTQ counseling workshop, LGBTQ art sh'
+[sample 0.71] score=1.000 n_ev=419 osam_ratio=? pred='"becoming nicole"'
+[sample 0.72] score=0.500 n_ev=419 osam_ratio=? pred='Last year (2022).'
+[sample 0.73] score=0.667 n_ev=419 osam_ratio=? pred='Last month (September 2023)'
+[sample 0.74] score=1.000 n_ev=419 osam_ratio=? pred='The weekend before 20 October, 2023.'
+[sample 0.75] score=0.000 n_ev=419 osam_ratio=? pred='Three.'
+[sample 0.76] score=0.000 n_ev=419 osam_ratio=? pred="After the roadtrip, Melanie didn't go on a hike."
+[sample 0.77] score=0.000 n_ev=419 osam_ratio=? pred='Maybe, after the recent accident.'
+[sample 0.78] score=1.000 n_ev=419 osam_ratio=? pred='Figurines, shoes, pottery supplies, a book, a painting, a pl'
+[sample 0.79] score=0.833 n_ev=419 osam_ratio=? pred='Last Friday (the Friday before 22 October, 2023).'
+[sample 0.80] score=0.857 n_ev=419 osam_ratio=? pred='Yesterday (21 October, 2023).'
+[sample 0.81] score=0.250 n_ev=419 osam_ratio=? pred="No, she's settled in her new home."
+[sample 0.82] score=1.000 n_ev=419 osam_ratio=? pred='Mental health.'
+[sample 0.83] score=0.000 n_ev=419 osam_ratio=? pred='Taking care of our minds.'
+[sample 0.84] score=0.333 n_ev=419 osam_ratio=? pred='Running, reading, playing violin, pottery, and spending time'
+[sample 0.85] score=0.333 n_ev=419 osam_ratio=? pred='Camping with family, creating a library for kids, researchin'
+[sample 0.86] score=0.500 n_ev=419 osam_ratio=? pred='LGBTQ+ folks.'
+[sample 0.87] score=0.381 n_ev=419 osam_ratio=? pred='They help LGBTQ+ folks with adoption. Their inclusivity and '
+[sample 0.88] score=0.750 n_ev=419 osam_ratio=? pred='Thrilled to make a family for kids who need one.'
+[sample 0.89] score=0.167 n_ev=419 osam_ratio=? pred='Melanie is proud of Caroline for taking this step, thinks it'
+[sample 0.90] score=0.364 n_ev=419 osam_ratio=? pred='5 years'
+[sample 0.91] score=1.000 n_ev=419 osam_ratio=? pred='Love, faith, and strength.'
+[sample 0.92] score=1.000 n_ev=419 osam_ratio=? pred='Sweden.'
+[sample 0.93] score=0.250 n_ev=419 osam_ratio=? pred='A necklace that stands for love, faith, and strength.'
+[sample 0.94] score=0.000 n_ev=419 osam_ratio=? pred='a fun way to express her feelings and get creative, a great '
+[sample 0.95] score=0.364 n_ev=419 osam_ratio=? pred='roasted marshmallows, told stories around the campfire, expl'
+[sample 0.96] score=1.000 n_ev=419 osam_ratio=? pred='Working with trans people, helping them accept themselves an'
+[sample 0.97] score=1.000 n_ev=419 osam_ratio=? pred='LGBTQ+ counseling workshop'
+[sample 0.98] score=0.947 n_ev=419 osam_ratio=? pred='Different therapeutic methods and how to best work with tran'
+[sample 0.99] score=0.500 n_ev=419 osam_ratio=? pred='Her own journey and the support she got made a huge differen'
+[sample 0.100] score=0.267 n_ev=419 osam_ratio=? pred='A safe, loving home for kids who need it.'
+[sample 0.101] score=0.333 n_ev=419 osam_ratio=? pred='Yes, Melanie made that bowl.'
+[sample 0.102] score=0.875 n_ev=419 osam_ratio=? pred='Classics, stories from different cultures, educational books'
+[sample 0.103] score=1.000 n_ev=419 osam_ratio=? pred='"Charlotte\'s Web"'
+[sample 0.104] score=1.000 n_ev=419 osam_ratio=? pred='"Becoming Nicole"'
+[sample 0.105] score=0.667 n_ev=419 osam_ratio=? pred='Self-acceptance, hope, and finding support.'
+[sample 0.106] score=1.000 n_ev=419 osam_ratio=? pred='Running.'
+[sample 0.107] score=1.000 n_ev=419 osam_ratio=? pred='To de-stress and clear her mind.'
+[sample 0.108] score=0.400 n_ev=419 osam_ratio=? pred='Her headspace.'
+[sample 0.109] score=1.000 n_ev=419 osam_ratio=? pred='Pots.'
+[sample 0.110] score=0.286 n_ev=419 osam_ratio=? pred='Cup.'
+[sample 0.111] score=0.400 n_ev=419 osam_ratio=? pred='Painting, especially nature-inspired ones.'
+[sample 0.112] score=0.000 n_ev=419 osam_ratio=? pred='Nature-inspired paintings, specifically flowers.'
+[sample 0.113] score=0.870 n_ev=419 osam_ratio=? pred='So many people wanted to create loving homes for children in'
+[sample 0.114] score=1.000 n_ev=419 osam_ratio=? pred='Warmth and happiness.'
+[sample 0.115] score=0.435 n_ev=419 osam_ratio=? pred='They represent growth, beauty, and reminding us to appreciat'
+[sample 0.116] score=0.190 n_ev=419 osam_ratio=? pred='Her trans experience and wanting to show her story and help '
+[sample 0.117] score=1.000 n_ev=419 osam_ratio=? pred='Once or twice a year.'
+[sample 0.118] score=1.000 n_ev=419 osam_ratio=? pred='Perseid meteor shower.'
+[sample 0.119] score=0.889 n_ev=419 osam_ratio=? pred='Tiny and in awe of the universe.'
+[sample 0.120] score=0.400 n_ev=419 osam_ratio=? pred="Melanie's daughter's birthday."
+[sample 0.121] score=1.000 n_ev=419 osam_ratio=? pred='Matt Patterson.'
+[sample 0.122] score=0.857 n_ev=419 osam_ratio=? pred='To catch the eye and make people smile.'
+[sample 0.123] score=0.800 n_ev=419 osam_ratio=? pred='Oscar, the guinea pig.'
+[sample 0.124] score=0.000 n_ev=419 osam_ratio=? pred='Luna, Oliver, and Bailey.'
+[sample 0.125] score=0.400 n_ev=419 osam_ratio=? pred="Mel's slipper."
+[sample 0.126] score=1.000 n_ev=419 osam_ratio=? pred='horseback riding'
+[sample 0.127] score=1.000 n_ev=419 osam_ratio=? pred='A stained glass window.'
+[sample 0.128] score=0.500 n_ev=419 osam_ratio=? pred='A cool rainbow sidewalk for Pride Month.'
+[sample 0.129] score=1.000 n_ev=419 osam_ratio=? pred='"Brave" by Sara Bareilles.'
+[sample 0.130] score=0.667 n_ev=419 osam_ratio=? pred='Bach, Mozart, and Ed Sheeran.'
+[sample 0.131] score=1.000 n_ev=419 osam_ratio=? pred='Ed Sheeran'
+[sample 0.132] score=0.500 n_ev=419 osam_ratio=? pred='Seven years.'
+[sample 0.133] score=0.211 n_ev=419 osam_ratio=? pred='A sign that said "Please be aware of your belongings"'
+[sample 0.134] score=0.733 n_ev=419 osam_ratio=? pred='Do your research, find an adoption agency or lawyer, gather '
+[sample 0.135] score=0.571 n_ev=419 osam_ratio=? pred='Hurt, took a break from pottery.'
+[sample 0.136] score=0.000 n_ev=419 osam_ratio=? pred='Reading, painting.'
+[sample 0.137] score=0.333 n_ev=419 osam_ratio=? pred='Abstract painting with blue streaks.'
+[sample 0.138] score=0.250 n_ev=419 osam_ratio=? pred='Abstract'
+[sample 0.139] score=0.818 n_ev=419 osam_ratio=? pred='A transgender poetry reading where transgender people shared'
+[sample 0.140] score=0.000 n_ev=419 osam_ratio=? pred='Pride and strength.'
+[sample 0.141] score=0.500 n_ev=419 osam_ratio=? pred='Freedom and being real.'
+[sample 0.142] score=0.047 n_ev=419 osam_ratio=? pred='"Making a real impact together," "tackling life\'s challenges'
+[sample 0.143] score=1.000 n_ev=419 osam_ratio=? pred='He got into an accident.'
+[sample 0.144] score=0.400 n_ev=419 osam_ratio=? pred='Scared but reassured, they were tough kids.'
+[sample 0.145] score=0.000 n_ev=419 osam_ratio=? pred='Scared, thankful, and appreciative.'
+[sample 0.146] score=0.444 n_ev=419 osam_ratio=? pred='They were scared but we reassured them and explained their b'
+[sample 0.147] score=0.500 n_ev=419 osam_ratio=? pred='Scared, thankful, lucky, and appreciative of her family.'
+[sample 0.148] score=0.000 n_ev=419 osam_ratio=? pred='They enjoyed it a lot.'
+[sample 0.149] score=0.333 n_ev=419 osam_ratio=? pred='Love, motivation, joy, and support.'
+[sample 0.150] score=0.182 n_ev=419 osam_ratio=? pred='Lucky, thankful, awesome, great, special, loved, appreciated'
+[sample 0.151] score=0.105 n_ev=419 osam_ratio=? pred='She went to a park with the kids yesterday (19 October, 2023'
+[sample 1] Loading cached CTC graph from /home/banajmahajan/caimms/outputs/graph_cache_G_Qwen/sample_1.json...
+[sample 1] Graph ready: ? nodes.
+[sample 1] Experience bank: empty.
+[sample 1] dates_resolved=True
+[sample 1.0] score=1.000 n_ev=369 osam_ratio=? pred='19 January, 2023'
+[sample 1.1] score=1.000 n_ev=369 osam_ratio=? pred='January 2023.'
+[sample 1.2] score=0.000 n_ev=369 osam_ratio=? pred='Dance.'
+[sample 1.3] score=0.429 n_ev=369 osam_ratio=? pred='Both lost their jobs, passionate about dance, starting their'
+[sample 1.4] score=0.167 n_ev=369 osam_ratio=? pred="He's passionate about dancing and wants to share it with oth"
+[sample 1.5] score=0.875 n_ev=369 osam_ratio=? pred='By the water, with natural light, and a good dance floor wit'
+[sample 1.6] score=0.667 n_ev=369 osam_ratio=? pred='Next month (February 2023).'
+[sample 1.7] score=1.000 n_ev=369 osam_ratio=? pred='29 January, 2023'
+[sample 1.8] score=1.000 n_ev=369 osam_ratio=? pred='28 January, 2023'
+[sample 1.9] score=0.000 n_ev=369 osam_ratio=? pred='Paris'
+[sample 1.10] score=0.800 n_ev=369 osam_ratio=? pred='8 February, 2023'
+[sample 1.11] score=1.000 n_ev=369 osam_ratio=? pred='A few years ago.'
+[sample 1.12] score=0.571 n_ev=369 osam_ratio=? pred='The week before 16 March, 2023.'
+[sample 1.13] score=0.400 n_ev=369 osam_ratio=? pred='January 2023'
+[sample 1.14] score=1.000 n_ev=369 osam_ratio=? pred='April 2023'
+[sample 1.15] score=0.333 n_ev=369 osam_ratio=? pred='Next month (March 2023).'
+[sample 1.16] score=0.857 n_ev=369 osam_ratio=? pred='Yesterday (24 April, 2023).'
+[sample 1.17] score=0.143 n_ev=369 osam_ratio=? pred='Combining her passion for dance and fashion.'
+[sample 1.18] score=1.000 n_ev=369 osam_ratio=? pred='Yes, passion.'
+[sample 1.19] score=0.857 n_ev=369 osam_ratio=? pred='Yesterday (10 May, 2023).'
+[sample 1.20] score=0.667 n_ev=369 osam_ratio=? pred='10 May, 2023'
+[sample 1.21] score=0.333 n_ev=369 osam_ratio=? pred='Yesterday (15 June, 2023).'
+[sample 1.22] score=0.800 n_ev=369 osam_ratio=? pred='13 June, 2023'
+[sample 1.23] score=0.195 n_ev=369 osam_ratio=? pred='Fashion mag, online store, social media, influencers, fashio'
+[sample 1.24] score=0.722 n_ev=369 osam_ratio=? pred='Networking events, dance competitions, festival, dance fair,'
+[sample 1.25] score=0.325 n_ev=369 osam_ratio=? pred='One-on-one mentoring, training, dance classes, workshops, an'
+[sample 1.26] score=0.857 n_ev=369 osam_ratio=? pred='Yesterday (15 June, 2023)'
+[sample 1.27] score=1.000 n_ev=369 osam_ratio=? pred='Yes, they both did.'
+[sample 1.28] score=0.222 n_ev=369 osam_ratio=? pred='Last week (the week before 9 July, 2023)'
+[sample 1.29] score=1.000 n_ev=369 osam_ratio=? pred='Paris, Rome'
+[sample 1.30] score=0.857 n_ev=369 osam_ratio=? pred='Tomorrow (20 June, 2023).'
+[sample 1.31] score=0.000 n_ev=369 osam_ratio=? pred='From January 2023 to June 2023.'
+[sample 1.32] score=0.444 n_ev=369 osam_ratio=? pred='last week (the week before 21 June, 2023)'
+[sample 1.33] score=0.857 n_ev=369 osam_ratio=? pred='Yesterday (20 June, 2023)'
+[sample 1.34] score=0.444 n_ev=369 osam_ratio=? pred='Last week (the week before 9 July, 2023).'
+[sample 1.35] score=0.667 n_ev=369 osam_ratio=? pred='Today (9 July, 2023).'
+[sample 1.36] score=1.000 n_ev=369 osam_ratio=? pred='21 July, 2023'
+[sample 1.37] score=1.000 n_ev=369 osam_ratio=? pred='23 July, 2023'
+[sample 1.38] score=0.400 n_ev=369 osam_ratio=? pred='Last Friday (the Friday before 23 July, 2023)'
+[sample 1.39] score=1.000 n_ev=369 osam_ratio=? pred='Contemporary.'
+[sample 1.40] score=1.000 n_ev=369 osam_ratio=? pred='Contemporary.'
+[sample 1.41] score=0.667 n_ev=369 osam_ratio=? pred='Winning first place at a regionals at age fifteen.'
+[sample 1.42] score=1.000 n_ev=369 osam_ratio=? pred='"Finding Freedom"'
+[sample 1.43] score=0.000 n_ev=369 osam_ratio=? pred="Jon's passion and commitment to dance."
+[sample 1.44] score=0.444 n_ev=369 osam_ratio=? pred='They look great and passionate about dancing.'
+[sample 1.45] score=0.000 n_ev=369 osam_ratio=? pred='Awesome, excited, stoked, super stoked, great chance, hopefu'
+[sample 1.46] score=1.000 n_ev=369 osam_ratio=? pred='Marley flooring.'
+[sample 1.47] score=0.000 n_ev=369 osam_ratio=? pred='wholesaler replied and said yes'
+[sample 1.48] score=0.462 n_ev=369 osam_ratio=? pred='Cozy and inviting space with furniture and decor that matche'
+[sample 1.49] score=0.400 n_ev=369 osam_ratio=? pred='cozy, like an oasis.'
+[sample 1.50] score=0.000 n_ev=369 osam_ratio=? pred='"It\'s been a wild ride, but I\'m loving it."'
+[sample 1.51] score=0.105 n_ev=369 osam_ratio=? pred='She wanted to make the place look like her own style and mak'
+[sample 1.52] score=0.696 n_ev=369 osam_ratio=? pred='Creating a special experience for customers is the key to ma'
+[sample 1.53] score=0.286 n_ev=369 osam_ratio=? pred='"Making my spot comfortable and inviting for my customers is'
+[sample 1.54] score=0.000 n_ev=369 osam_ratio=? pred="It's a wild ride, but rewarding. Customers love the new offe"
+[sample 1.55] score=0.167 n_ev=369 osam_ratio=? pred='Freedom - dancing without worrying what people think.'
+[sample 1.56] score=0.182 n_ev=369 osam_ratio=? pred='Dancing without worrying what people think.'
+[sample 1.57] score=0.069 n_ev=369 osam_ratio=? pred='Stay passionate, focused, and resilient. Believe in yourself'
+[sample 1.58] score=0.133 n_ev=369 osam_ratio=? pred="It was a tough call, but he thought it'd help his biz grow."
+[sample 1.59] score=0.333 n_ev=369 osam_ratio=? pred='Passion, creativity, and love for dance and fashion.'
+[sample 1.60] score=0.000 n_ev=369 osam_ratio=? pred='Alive.'
+[sample 1.61] score=1.000 n_ev=369 osam_ratio=? pred='A trophy.'
+[sample 1.62] score=0.897 n_ev=369 osam_ratio=? pred='Reminding herself of successes and progress, having a good s'
+[sample 1.63] score=1.000 n_ev=369 osam_ratio=? pred='Fashion internship.'
+[sample 1.64] score=0.667 n_ev=369 osam_ratio=? pred="International company's fashion department."
+[sample 1.65] score=1.000 n_ev=369 osam_ratio=? pred='"The Lean Startup"'
+[sample 1.66] score=0.667 n_ev=369 osam_ratio=? pred='One-on-one mentoring, training, and a place for self-express'
+[sample 1.67] score=0.320 n_ev=369 osam_ratio=? pred='He uses it to stay organized and motivated, setting goals, t'
+[sample 1.68] score=1.000 n_ev=369 osam_ratio=? pred='Quit.'
+[sample 1.69] score=0.889 n_ev=369 osam_ratio=? pred='To clear his mind a little.'
+[sample 1.70] score=1.000 n_ev=369 osam_ratio=? pred='A dance studio.'
+[sample 1.71] score=0.000 n_ev=369 osam_ratio=? pred='"A place of support and encouragement for all our dancers."'
+[sample 1.72] score=0.133 n_ev=369 osam_ratio=? pred='Excited, ready, savoring, good vibes, thrilled, awesome nigh'
+[sample 1.73] score=0.000 n_ev=369 osam_ratio=? pred='"like air," "it\'s like second nature to me," "it\'s like a wa'
+[sample 1.74] score=0.462 n_ev=369 osam_ratio=? pred='Enjoy the moment, savor the good vibes, make some great memo'
+[sample 1.75] score=0.108 n_ev=369 osam_ratio=? pred='"Don\'t miss a beat! It\'s gonna be a blast! All those long ni'
+[sample 1.76] score=0.000 n_ev=369 osam_ratio=? pred='Excited, pumped, awesome, unforgettable, happy, thrilled, jo'
+[sample 1.77] score=1.000 n_ev=369 osam_ratio=? pred='Hoodies.'
+[sample 1.78] score=0.000 n_ev=369 osam_ratio=? pred='Loving what you do and bringing joy to others is so rewardin'
+[sample 1.80] score=0.750 n_ev=369 osam_ratio=? pred='Sprucing up biz plan, tweaking pitch, working on online plat'
+[sample 1.81] score=0.824 n_ev=369 osam_ratio=? pred='Help with making content and managing social media accounts.'
+[sample 2] Loading cached CTC graph from /home/banajmahajan/caimms/outputs/graph_cache_G_Qwen/sample_2.json...
+[sample 2] Graph ready: ? nodes.
+[sample 2] Experience bank: empty.
+[sample 2] dates_resolved=True
+[sample 2.0] score=0.000 n_ev=663 osam_ratio=? pred='Friends from the gym.'
+[sample 2.1] score=1.000 n_ev=663 osam_ratio=? pred='21 December, 2022'
+[sample 2.2] score=0.500 n_ev=663 osam_ratio=? pred='Kickboxing'
+[sample 2.3] score=0.667 n_ev=663 osam_ratio=? pred='Homeless shelter, charity work, community events, fire-fight'
+[sample 2.4] score=1.000 n_ev=663 osam_ratio=? pred='The week before 1 January, 2023.'
+[sample 2.5] score=0.667 n_ev=663 osam_ratio=? pred='Last month (December 2022).'
+[sample 2.6] score=1.000 n_ev=663 osam_ratio=? pred='Church, gym, and homeless shelter.'
+[sample 2.7] score=1.000 n_ev=663 osam_ratio=? pred='Film camera, doll.'
+[sample 2.8] score=0.000 n_ev=663 osam_ratio=? pred='Strained, tough, rough, broke down, stressful, wallet, tanke'
+[sample 2.9] score=0.500 n_ev=663 osam_ratio=? pred="Maria's aunt."
+[sample 2.10] score=0.200 n_ev=663 osam_ratio=? pred='Last week (the week before 28 January, 2023)'
+[sample 2.11] score=1.000 n_ev=663 osam_ratio=? pred='David, Laura, Cindy, a little girl around 8, Jean, a homeles'
+[sample 2.12] score=1.000 n_ev=663 osam_ratio=? pred='Military aptitude test.'
+[sample 2.13] score=0.833 n_ev=663 osam_ratio=? pred='Last week (the week before 6 March, 2023).'
+[sample 2.14] score=0.500 n_ev=663 osam_ratio=? pred='Yes, he is.'
+[sample 2.15] score=0.400 n_ev=663 osam_ratio=? pred='Creative writing class.'
+[sample 2.16] score=0.833 n_ev=663 osam_ratio=? pred='Last week (the week before 2 April, 2023).'
+[sample 2.17] score=0.000 n_ev=663 osam_ratio=? pred='Policymaking'
+[sample 2.18] score=0.000 n_ev=663 osam_ratio=? pred='A colleague'
+[sample 2.19] score=0.500 n_ev=663 osam_ratio=? pred='Car broke down, putting a strain on his wallet.'
+[sample 2.20] score=0.500 n_ev=663 osam_ratio=? pred='Last year (2022).'
+[sample 2.21] score=1.000 n_ev=663 osam_ratio=? pred='Pacific Northwest, East Coast, California, Oregon, Florida.'
+[sample 2.22] score=0.667 n_ev=663 osam_ratio=? pred='Last month (March 2023).'
+[sample 2.23] score=1.000 n_ev=663 osam_ratio=? pred='Peach cobbler, banana split sundae.'
+[sample 2.24] score=0.000 n_ev=663 osam_ratio=? pred='Last month (April 2023).'
+[sample 2.25] score=0.500 n_ev=663 osam_ratio=? pred='England'
+[sample 2.26] score=0.167 n_ev=663 osam_ratio=? pred='Joined a nearby church.'
+[sample 2.27] score=0.833 n_ev=663 osam_ratio=? pred='Last Friday (the Friday before 20 May, 2023)'
+[sample 2.28] score=0.667 n_ev=663 osam_ratio=? pred='Education, infrastructure, veterans, homeless shelter, commu'
+[sample 2.29] score=0.500 n_ev=663 osam_ratio=? pred='Chili cook-off'
+[sample 2.30] score=0.750 n_ev=663 osam_ratio=? pred='Homeless shelter.'
+[sample 2.31] score=0.000 n_ev=663 osam_ratio=? pred='Last year (2022).'
+[sample 2.32] score=1.000 n_ev=663 osam_ratio=? pred='Hiking, mountaineering, camping, and rock climbing.'
+[sample 2.33] score=0.667 n_ev=663 osam_ratio=? pred='Aerial yoga, kundalini yoga.'
+[sample 2.34] score=0.833 n_ev=663 osam_ratio=? pred='Last week (the week before 16 June, 2023).'
+[sample 2.35] score=1.000 n_ev=663 osam_ratio=? pred='Florida, Oregon, England (London)'
+[sample 2.36] score=0.833 n_ev=663 osam_ratio=? pred='Live music event, concert.'
+[sample 2.37] score=0.320 n_ev=663 osam_ratio=? pred="Marching event for veterans' rights, visiting a veteran's ho"
+[sample 2.38] score=0.857 n_ev=663 osam_ratio=? pred='Yesterday (2 July, 2023)'
+[sample 2.39] score=0.000 n_ev=663 osam_ratio=? pred='No specific US holiday is mentioned in the conversations.'
+[sample 2.40] score=1.000 n_ev=663 osam_ratio=? pred='Kyle, Sara'
+[sample 2.41] score=0.200 n_ev=663 osam_ratio=? pred='Beach, Pacific Northwest, mountains, Oregon, California, Flo'
+[sample 2.42] score=0.000 n_ev=663 osam_ratio=? pred="John's old area."
+[sample 2.43] score=0.833 n_ev=663 osam_ratio=? pred='Last week (the week before 7 July, 2023).'
+[sample 2.44] score=0.667 n_ev=663 osam_ratio=? pred='Hiking, picnic, chilling under trees, playing games, eating '
+[sample 2.45] score=0.182 n_ev=663 osam_ratio=? pred="No, he's passionate about making a difference in his communi"
+[sample 2.46] score=1.000 n_ev=663 osam_ratio=? pred='The weekend before 22 July, 2023.'
+[sample 2.47] score=0.875 n_ev=663 osam_ratio=? pred='Kickboxing, weight training, rock climbing, yoga, and boot c'
+[sample 2.48] score=0.667 n_ev=663 osam_ratio=? pred='Last Sunday (the Sunday before 31 July, 2023).'
+[sample 2.49] score=1.000 n_ev=663 osam_ratio=? pred='Cakes.'
+[sample 2.50] score=0.023 n_ev=663 osam_ratio=? pred='Dedicated, passionate, enthusiastic, optimistic, resilient, '
+[sample 2.51] score=0.333 n_ev=663 osam_ratio=? pred='Last year (2022).'
+[sample 2.52] score=1.000 n_ev=663 osam_ratio=? pred='Cindy, Laura'
+[sample 2.53] score=0.500 n_ev=663 osam_ratio=? pred='Last year (2022).'
+[sample 2.54] score=0.200 n_ev=663 osam_ratio=? pred='Last weekend (the weekend before 22 July, 2023).'
+[sample 2.55] score=0.833 n_ev=663 osam_ratio=? pred='Last week (the week before 9 August, 2023).'
+[sample 2.56] score=0.500 n_ev=663 osam_ratio=? pred='Last weekend (the weekend before 9 August, 2023).'
+[sample 2.57] score=0.350 n_ev=663 osam_ratio=? pred='Veterans, domestic abuse victims, and education.'
+[sample 2.58] score=1.000 n_ev=663 osam_ratio=? pred='Two weeks before 11 August, 2023.'
+[sample 2.59] score=0.750 n_ev=663 osam_ratio=? pred='Last summer (the summer of 2022).'
+[sample 2.60] score=0.667 n_ev=663 osam_ratio=? pred='Coco and Shadow.'
+[sample 2.61] score=0.833 n_ev=663 osam_ratio=? pred='Last week (the week before 13 August, 2023).'
+[sample 2.62] score=1.000 n_ev=663 osam_ratio=? pred='Two.'
+[sample 2.63] score=1.000 n_ev=663 osam_ratio=? pred='Two weeks.'
+[sample 2.64] score=0.000 n_ev=663 osam_ratio=? pred='Poetry class, creative writing, charity work, volunteering, '
+[sample 2.65] score=1.000 n_ev=663 osam_ratio=? pred='Improving education and infrastructure.'
+[sample 2.66] score=0.846 n_ev=663 osam_ratio=? pred='Growing up, he saw how lack of education and crumbling infra'
+[sample 2.67] score=0.960 n_ev=663 osam_ratio=? pred='It enabled needed repairs and renovations, making the learni'
+[sample 2.68] score=1.000 n_ev=663 osam_ratio=? pred='Aerial yoga.'
+[sample 2.69] score=1.000 n_ev=663 osam_ratio=? pred='Old car.'
+[sample 2.70] score=1.000 n_ev=663 osam_ratio=? pred='Pizza.'
+[sample 2.71] score=1.000 n_ev=663 osam_ratio=? pred='A service-focused online group.'
+[sample 2.72] score=0.323 n_ev=663 osam_ratio=? pred='Giving out food and supplies, organizing a toy drive, helpin'
+[sample 2.73] score=0.444 n_ev=663 osam_ratio=? pred="Maria's aunt inspired her to start volunteering."
+[sample 2.74] score=0.364 n_ev=663 osam_ratio=? pred='She seemed so sad.'
+[sample 2.75] score=0.333 n_ev=663 osam_ratio=? pred='Tough time, divorce, lost job, ended up homeless.'
+[sample 2.76] score=0.364 n_ev=663 osam_ratio=? pred="He couldn't let go of his dream to make a difference in his "
+[sample 2.77] score=1.000 n_ev=663 osam_ratio=? pred="beginner's yoga class"
+[sample 2.78] score=1.000 n_ev=663 osam_ratio=? pred='Kyle'
+[sample 2.79] score=0.667 n_ev=663 osam_ratio=? pred='Three times a week.'
+[sample 2.80] score=0.750 n_ev=663 osam_ratio=? pred='A painting of a castle.'
+[sample 2.81] score=0.500 n_ev=663 osam_ratio=? pred='England, specifically London.'
+[sample 2.82] score=0.000 n_ev=663 osam_ratio=? pred='Aptitude test'
+[sample 2.83] score=0.800 n_ev=663 osam_ratio=? pred='Improving education and infrastructure.'
+[sample 2.84] score=0.667 n_ev=663 osam_ratio=? pred='A 5K charity run for a homeless shelter.'
+[sample 2.85] score=0.000 n_ev=663 osam_ratio=? pred='5K charity run.'
+[sample 2.86] score=1.000 n_ev=663 osam_ratio=? pred='His car broke down.'
+[sample 2.87] score=0.500 n_ev=663 osam_ratio=? pred='The Pacific Northwest and some cool national parks.'
+[sample 2.88] score=1.000 n_ev=663 osam_ratio=? pred='Politics and the government.'
+[sample 2.89] score=0.727 n_ev=663 osam_ratio=? pred='He wants to make a real impact, raise awareness, and start c'
+[sample 2.90] score=1.000 n_ev=663 osam_ratio=? pred='Education reform and infrastructure development.'
+[sample 2.91] score=0.667 n_ev=663 osam_ratio=? pred='A convention.'
+[sample 2.92] score=1.000 n_ev=663 osam_ratio=? pred='Three times a week.'
+[sample 2.93] score=0.706 n_ev=663 osam_ratio=? pred="We've had lots more energy and noticed some gains in strengt"
+[sample 2.94] score=1.000 n_ev=663 osam_ratio=? pred='Salads, sandwiches, and homemade desserts.'
+[sample 2.95] score=0.857 n_ev=663 osam_ratio=? pred='Made some dinner together.'
+[sample 2.96] score=1.000 n_ev=663 osam_ratio=? pred='Joined a nearby church.'
+[sample 2.97] score=0.800 n_ev=663 osam_ratio=? pred='wanted to feel closer to a community and my faith.'
+[sample 2.98] score=0.923 n_ev=663 osam_ratio=? pred='A party and a small gathering to share their stories.'
+[sample 2.99] score=0.250 n_ev=663 osam_ratio=? pred='They shared their stories.'
+[sample 2.100] score=0.250 n_ev=663 osam_ratio=? pred='Heartwarming, inspired, motivated, and a sense of community '
+[sample 2.101] score=0.400 n_ev=663 osam_ratio=? pred='A chili cook-off at the fundraiser.'
+[sample 2.102] score=0.667 n_ev=663 osam_ratio=? pred='The chili cook-off at the fundraiser.'
+[sample 2.103] score=1.000 n_ev=663 osam_ratio=? pred='Max.'
+[sample 2.104] score=1.000 n_ev=663 osam_ratio=? pred='10 years.'
+[sample 2.105] score=0.000 n_ev=663 osam_ratio=? pred="He'll keep doing his best and make progress in the coming we"
+[sample 2.106] score=1.000 n_ev=663 osam_ratio=? pred='Responsibility, compassion.'
+[sample 2.107] score=0.833 n_ev=663 osam_ratio=? pred='Volunteering at a local dog shelter.'
+[sample 2.108] score=0.833 n_ev=663 osam_ratio=? pred='It was like being in a fairy tale.'
+[sample 2.109] score=1.000 n_ev=663 osam_ratio=? pred='free and light'
+[sample 2.110] score=0.333 n_ev=663 osam_ratio=? pred='I joined a gym last week (the week before 16 June, 2023)!'
+[sample 2.111] score=1.000 n_ev=663 osam_ratio=? pred='Kundalini yoga.'
+[sample 2.112] score=0.800 n_ev=663 osam_ratio=? pred='assistant\nAssistant Manager'
+[sample 2.113] score=1.000 n_ev=663 osam_ratio=? pred='Self-doubt.'
+[sample 2.114] score=0.714 n_ev=663 osam_ratio=? pred='"Family, support at home, and my own grit."'
+[sample 2.115] score=1.000 n_ev=663 osam_ratio=? pred='live music event'
+[sample 2.116] score=0.833 n_ev=663 osam_ratio=? pred='Her cousin had to leave and find a new place in a hurry due '
+[sample 2.117] score=1.000 n_ev=663 osam_ratio=? pred='Marching event.'
+[sample 2.118] score=0.600 n_ev=663 osam_ratio=? pred="I've always had a great respect for our military and wanted "
+[sample 2.119] score=1.000 n_ev=663 osam_ratio=? pred='at least once a week.'
+[sample 2.120] score=1.000 n_ev=663 osam_ratio=? pred='Flood.'
+[sample 2.121] score=1.000 n_ev=663 osam_ratio=? pred='Lots of homes were ruined.'
+[sample 2.122] score=0.455 n_ev=663 osam_ratio=? pred="John's old area was hit by a nasty flood, and he wanted to f"
+[sample 2.123] score=0.833 n_ev=663 osam_ratio=? pred='dinner with some friends from the gym.'
+[sample 2.124] score=0.800 n_ev=663 osam_ratio=? pred='charades, scavenger hunt, and games.'
+[sample 2.125] score=0.462 n_ev=663 osam_ratio=? pred='Inspiring stories, resilience, and the need to give back.'
+[sample 2.126] score=0.182 n_ev=663 osam_ratio=? pred='Inspiring stories, resilience, and the need to give back.'
+[sample 2.127] score=0.364 n_ev=663 osam_ratio=? pred='Inspiring and heartbreaking stories, resilience, and seeing '
+[sample 2.128] score=1.000 n_ev=663 osam_ratio=? pred='Hiking.'
+[sample 2.129] score=0.833 n_ev=663 osam_ratio=? pred='Trying new classes sounds like a fun way to switch up your e'
+[sample 2.130] score=0.444 n_ev=663 osam_ratio=? pred='Weight training, rock climbing, kickboxing, circuit training'
+[sample 2.131] score=0.750 n_ev=663 osam_ratio=? pred='Volunteering at the homeless shelter.'
+[sample 2.132] score=0.571 n_ev=663 osam_ratio=? pred='Witnessing a family struggling on the streets.'
+[sample 2.133] score=0.444 n_ev=663 osam_ratio=? pred='Visited a military memorial.'
+[sample 2.134] score=0.667 n_ev=663 osam_ratio=? pred='They were awestruck and humbled.'
+[sample 2.135] score=0.105 n_ev=663 osam_ratio=? pred="It's super important to teach kids about veterans and what t"
+[sample 2.136] score=0.182 n_ev=663 osam_ratio=? pred='Respect, appreciation, and understanding.'
+[sample 2.137] score=0.875 n_ev=663 osam_ratio=? pred='He lost his job at the mechanical engineering company.'
+[sample 2.138] score=0.000 n_ev=663 osam_ratio=? pred='Baking cakes.'
+[sample 2.139] score=0.667 n_ev=663 osam_ratio=? pred='Renovated a rundown community center.'
+[sample 2.140] score=1.000 n_ev=663 osam_ratio=? pred='Veterans and their families.'
+[sample 2.141] score=1.000 n_ev=663 osam_ratio=? pred='Local organization.'
+[sample 2.142] score=0.500 n_ev=663 osam_ratio=? pred='A medal.'
+[sample 2.143] score=0.000 n_ev=663 osam_ratio=? pred='Shadow'
+[sample 2.144] score=0.500 n_ev=663 osam_ratio=? pred='Camping, hiking, and swimming.'
+[sample 2.145] score=0.286 n_ev=663 osam_ratio=? pred='"Awesome, fun, good memories, peaceful, chill, and a nice br'
+[sample 2.146] score=0.667 n_ev=663 osam_ratio=? pred="Don't feel like I'm making much of an impact."
+[sample 2.147] score=1.000 n_ev=663 osam_ratio=? pred='Shadow'
+[sample 2.148] score=0.923 n_ev=663 osam_ratio=? pred="She's doing great, learning commands and house training."
+[sample 2.149] score=0.750 n_ev=663 osam_ratio=? pred='Mentoring a local school.'
+[sample 2.150] score=0.938 n_ev=663 osam_ratio=? pred='Going for hikes, hanging out at the park, having picnics, pl'
+[sample 2.151] score=1.000 n_ev=663 osam_ratio=? pred='A brand new fire truck.'
+[sample 3] Loading cached CTC graph from /home/banajmahajan/caimms/outputs/graph_cache_G_Qwen/sample_3.json...
+[sample 3] Graph ready: ? nodes.
+[sample 3] Experience bank: empty.
+[sample 3] dates_resolved=True
+[sample 3.0] score=0.000 n_ev=629 osam_ratio=? pred='Yes, Nate has friends besides Joanna.'
+[sample 3.1] score=0.667 n_ev=629 osam_ratio=? pred='Writing, movies, video games, nature, hiking, pets, food, de'
+[sample 3.2] score=0.000 n_ev=629 osam_ratio=? pred='There is no mention of Joanna watching "Eternal Sunshine of '
+[sample 3.3] score=0.667 n_ev=629 osam_ratio=? pred='The week before 21 January, 2022.'
+[sample 3.4] score=0.000 n_ev=629 osam_ratio=? pred='Fish.'
+[sample 3.5] score=0.250 n_ev=629 osam_ratio=? pred='Writing, reading, watching movies, exploring nature.'
+[sample 3.6] score=0.500 n_ev=629 osam_ratio=? pred='3 years.'
+[sample 3.7] score=0.286 n_ev=629 osam_ratio=? pred='23 January, 2022'
+[sample 3.8] score=0.000 n_ev=629 osam_ratio=? pred='3 years ago.'
+[sample 3.9] score=0.545 n_ev=629 osam_ratio=? pred='She finished her first full screenplay.'
+[sample 3.10] score=1.000 n_ev=629 osam_ratio=? pred='Relief, excitement, worry, hope, anxiety, and anticipation.'
+[sample 3.11] score=0.667 n_ev=629 osam_ratio=? pred='reptiles, animals with fur, cockroaches'
+[sample 3.12] score=0.000 n_ev=629 osam_ratio=? pred='Atopic dermatitis or eczema.'
+[sample 3.13] score=0.667 n_ev=629 osam_ratio=? pred='23 January, 2022'
+[sample 3.14] score=1.000 n_ev=629 osam_ratio=? pred='Jo'
+[sample 3.15] score=0.545 n_ev=629 osam_ratio=? pred='Last week (the week before 15 April, 2022)'
+[sample 3.16] score=0.857 n_ev=629 osam_ratio=? pred='Dyed his hair.'
+[sample 3.17] score=0.857 n_ev=629 osam_ratio=? pred='The Lord of the Rings Trilogy'
+[sample 3.18] score=0.800 n_ev=629 osam_ratio=? pred='Whispering Falls.'
+[sample 3.19] score=0.000 n_ev=629 osam_ratio=? pred='At least 3 times.'
+[sample 3.20] score=0.800 n_ev=629 osam_ratio=? pred='20 May, 2022'
+[sample 3.21] score=1.000 n_ev=629 osam_ratio=? pred='Max'
+[sample 3.22] score=0.000 n_ev=629 osam_ratio=? pred='I started working on it recently.'
+[sample 3.23] score=0.125 n_ev=629 osam_ratio=? pred='Third one.'
+[sample 3.24] score=0.222 n_ev=629 osam_ratio=? pred='Two weekends later (July 2022).'
+[sample 3.25] score=0.444 n_ev=629 osam_ratio=? pred='The weekend of 3 June, 2022.'
+[sample 3.26] score=0.286 n_ev=629 osam_ratio=? pred='2 May, 2022'
+[sample 3.27] score=0.500 n_ev=629 osam_ratio=? pred='Film festivals, production companies, and a major company.'
+[sample 3.28] score=0.545 n_ev=629 osam_ratio=? pred='Last Friday (the Friday before 24 June, 2022).'
+[sample 3.29] score=0.545 n_ev=629 osam_ratio=? pred='This weekend (the weekend of 24 June, 2022).'
+[sample 3.30] score=0.500 n_ev=629 osam_ratio=? pred='Movie scripts, screenplays, and books.'
+[sample 3.31] score=0.444 n_ev=629 osam_ratio=? pred='the week before 6 October, 2022'
+[sample 3.32] score=0.333 n_ev=629 osam_ratio=? pred='Woodhaven, a small town in the Midwest.'
+[sample 3.33] score=0.250 n_ev=629 osam_ratio=? pred='Yesterday (5 October, 2022)'
+[sample 3.34] score=0.125 n_ev=629 osam_ratio=? pred='The Lord of the Rings Trilogy, fantasy book series, and a se'
+[sample 3.35] score=0.667 n_ev=629 osam_ratio=? pred='The weekend of 22 August, 2022.'
+[sample 3.36] score=0.545 n_ev=629 osam_ratio=? pred='last week (the week before 22 August, 2022)'
+[sample 3.37] score=0.667 n_ev=629 osam_ratio=? pred='22 August, 2022'
+[sample 3.38] score=0.545 n_ev=629 osam_ratio=? pred='Last Friday (the Friday before 14 September, 2022).'
+[sample 3.39] score=0.545 n_ev=629 osam_ratio=? pred='Last Monday (the Monday before 14 September, 2022).'
+[sample 3.40] score=0.667 n_ev=629 osam_ratio=? pred='The week before 14 September, 2022.'
+[sample 3.41] score=0.200 n_ev=629 osam_ratio=? pred='Last Friday (the Friday before 14 September, 2022).'
+[sample 3.42] score=0.500 n_ev=629 osam_ratio=? pred='Little Women, Inception.'
+[sample 3.43] score=0.000 n_ev=629 osam_ratio=? pred="I won't give up on my goals as long as your here to support "
+[sample 3.44] score=0.222 n_ev=629 osam_ratio=? pred='Last week (the week before 6 October, 2022).'
+[sample 3.45] score=0.545 n_ev=629 osam_ratio=? pred='last week (the week before 6 October, 2022)'
+[sample 3.46] score=0.500 n_ev=629 osam_ratio=? pred='Catan'
+[sample 3.47] score=0.400 n_ev=629 osam_ratio=? pred='Game convention, video game tournament, and online Valorant '
+[sample 3.48] score=0.364 n_ev=629 osam_ratio=? pred='Last Monday (the Monday before 14 September, 2022)'
+[sample 3.49] score=0.000 n_ev=629 osam_ratio=? pred='At least 3 times.'
+[sample 3.50] score=0.250 n_ev=629 osam_ratio=? pred='A stuffed animal dog named Tilly.'
+[sample 3.51] score=0.000 n_ev=629 osam_ratio=? pred="Nate didn't get Tilly for Joanna."
+[sample 3.52] score=0.000 n_ev=629 osam_ratio=? pred='Three.'
+[sample 3.53] score=0.000 n_ev=629 osam_ratio=? pred='At least 3 times: \n1. 5 September, 2022: "Hanging with them '
+[sample 3.54] score=0.250 n_ev=629 osam_ratio=? pred='Yesterday (5 October, 2022)'
+[sample 3.55] score=0.576 n_ev=629 osam_ratio=? pred='Nature, personal experiences, feelings, stories, people, los'
+[sample 3.56] score=1.000 n_ev=629 osam_ratio=? pred='Turtles.'
+[sample 3.57] score=0.857 n_ev=629 osam_ratio=? pred='Tomorrow (5 November, 2022)'
+[sample 3.58] score=0.419 n_ev=629 osam_ratio=? pred='Coconut milk ice cream, dairy-free chocolate mousse, fantasy'
+[sample 3.59] score=0.143 n_ev=629 osam_ratio=? pred='Writing them down, looking at old notebooks, and creating DI'
+[sample 3.60] score=0.667 n_ev=629 osam_ratio=? pred='Nintendo'
+[sample 3.61] score=0.000 n_ev=629 osam_ratio=? pred='Video game, CS:GO, Street Fighter, Valorant, Xeonoblade Chro'
+[sample 3.62] score=0.000 n_ev=629 osam_ratio=? pred='A letter from a fan after reading her online blog post.'
+[sample 3.63] score=0.367 n_ev=629 osam_ratio=? pred='Counter-Strike: Global Offensive, Street Fighter, Valorant, '
+[sample 3.64] score=0.545 n_ev=629 osam_ratio=? pred='last Saturday (the Saturday before 7 November, 2022)'
+[sample 3.65] score=1.000 n_ev=629 osam_ratio=? pred='Valorant'
+[sample 3.66] score=0.000 n_ev=629 osam_ratio=? pred='Cooking, baking, or YouTube content creation.'
+[sample 3.67] score=0.000 n_ev=629 osam_ratio=? pred='Turtles.'
+[sample 3.68] score=0.000 n_ev=629 osam_ratio=? pred='Several, including one to Whispering Falls and another to a '
+[sample 3.69] score=1.000 n_ev=629 osam_ratio=? pred='Three.'
+[sample 3.70] score=0.325 n_ev=629 osam_ratio=? pred='Walking, playing, relaxing, watching them eat, holding them,'
+[sample 3.71] score=1.000 n_ev=629 osam_ratio=? pred='Nature, turtles, and small joys in life.'
+[sample 3.72] score=0.857 n_ev=629 osam_ratio=? pred='Tomorrow (10 November, 2022)'
+[sample 3.73] score=0.000 n_ev=629 osam_ratio=? pred='Michigan'
+[sample 3.74] score=0.250 n_ev=629 osam_ratio=? pred='Fantasy book series, "The Lord of the Rings" Trilogy, "Incep'
+[sample 3.75] score=0.601 n_ev=629 osam_ratio=? pred='Coconut milk ice cream, dairy-free chocolate mousse, coconut'
+[sample 3.76] score=0.375 n_ev=629 osam_ratio=? pred='Teaching people on his cooking show, sharing recipes with Jo'
+[sample 3.77] score=0.833 n_ev=629 osam_ratio=? pred='Last week (the week before 2 May, 2022)'
+[sample 3.78] score=0.000 n_ev=629 osam_ratio=? pred='4'
+[sample 3.79] score=1.000 n_ev=629 osam_ratio=? pred='Three.'
+[sample 3.80] score=0.000 n_ev=629 osam_ratio=? pred='4'
+[sample 3.81] score=0.548 n_ev=629 osam_ratio=? pred='Chocolate raspberry tart, dairy-free chocolate cake with ras'
+[sample 3.82] score=0.567 n_ev=629 osam_ratio=? pred='Coconut milk ice cream, dairy-free chocolate mousse, vegan i'
+[sample 3.83] score=0.259 n_ev=629 osam_ratio=? pred='cooking, dairy-free baking, vegan ice cream recipes, gaming,'
+[sample 3.84] score=0.000 n_ev=629 osam_ratio=? pred='Yes.'
+[sample 3.85] score=0.000 n_ev=629 osam_ratio=? pred='Screenwriter.'
+[sample 3.86] score=0.857 n_ev=629 osam_ratio=? pred='Yesterday (10 November, 2022)'
+[sample 3.87] score=0.000 n_ev=629 osam_ratio=? pred='Tampa'
+[sample 3.88] score=0.000 n_ev=629 osam_ratio=? pred='Little Women'
+[sample 3.89] score=0.000 n_ev=629 osam_ratio=? pred='Bright and bold.'
+[sample 3.90] score=1.000 n_ev=629 osam_ratio=? pred='The Lord of the Rings'
+[sample 3.91] score=0.000 n_ev=629 osam_ratio=? pred='This series'
+[sample 3.92] score=0.000 n_ev=629 osam_ratio=? pred='Dimmable lights.'
+[sample 3.93] score=1.000 n_ev=629 osam_ratio=? pred='Street Fighter.'
+[sample 3.94] score=0.154 n_ev=629 osam_ratio=? pred='A thirty year old woman on a journey of self-discovery after'
+[sample 3.95] score=0.250 n_ev=629 osam_ratio=? pred='CS:GO, Street Fighter, Valorant, Xeonoblade Chronicles.'
+[sample 3.96] score=0.800 n_ev=629 osam_ratio=? pred='Action and sci-fi movies.'
+[sample 3.97] score=0.400 n_ev=629 osam_ratio=? pred='Her first full screenplay.'
+[sample 3.98] score=1.000 n_ev=629 osam_ratio=? pred='Drama and romance.'
+[sample 3.99] score=0.960 n_ev=629 osam_ratio=? pred='Submit it to some film festivals and get producers and direc'
+[sample 3.100] score=1.000 n_ev=629 osam_ratio=? pred='3 years'
+[sample 3.101] score=0.571 n_ev=629 osam_ratio=? pred='Super good, rich and creamy - might be my new favorite snack'
+[sample 3.102] score=0.600 n_ev=629 osam_ratio=? pred='Coconut milk, chocolate, mixed berry, and chocolate mousse.'
+[sample 3.103] score=1.000 n_ev=629 osam_ratio=? pred='"Little Women"'
+[sample 3.104] score=1.000 n_ev=629 osam_ratio=? pred='Sisterhood, love, and reaching for your dreams.'
+[sample 3.105] score=1.000 n_ev=629 osam_ratio=? pred='Chocolate and vanilla swirl.'
+[sample 3.106] score=1.000 n_ev=629 osam_ratio=? pred='Personal experiences and her own journey of self-discovery.'
+[sample 3.107] score=0.000 n_ev=629 osam_ratio=? pred="They're unique, calm, and low-maintenance."
+[sample 3.108] score=0.667 n_ev=629 osam_ratio=? pred='"Just keep their area clean, feed them properly, and make su'
+[sample 3.109] score=1.000 n_ev=629 osam_ratio=? pred='Writing gig.'
+[sample 3.110] score=0.667 n_ev=629 osam_ratio=? pred="It's bright and bold - like me!"
+[sample 3.111] score=0.857 n_ev=629 osam_ratio=? pred='Coconut milk, vanilla extract, sugar, and a pinch of salt.'
+[sample 3.112] score=1.000 n_ev=629 osam_ratio=? pred='"Finding Home"'
+[sample 3.113] score=0.400 n_ev=629 osam_ratio=? pred='Action and sci-fi movies.'
+[sample 3.114] score=0.000 n_ev=629 osam_ratio=? pred='Fantasy and sci-fi books.'
+[sample 3.115] score=0.857 n_ev=629 osam_ratio=? pred='Dramas, romcoms, and emotionally-driven films.'
+[sample 3.116] score=0.000 n_ev=629 osam_ratio=? pred='Playing video games.'
+[sample 3.117] score=0.667 n_ev=629 osam_ratio=? pred='strawberry filling'
+[sample 3.118] score=0.800 n_ev=629 osam_ratio=? pred='Coconut cream frosting.'
+[sample 3.119] score=1.000 n_ev=629 osam_ratio=? pred='Write a whole movie.'
+[sample 3.120] score=0.250 n_ev=629 osam_ratio=? pred='Writing a screenplay.'
+[sample 3.121] score=1.000 n_ev=629 osam_ratio=? pred='Joanna'
+[sample 3.122] score=0.667 n_ev=629 osam_ratio=? pred='Gave her a cute stuffed animal.'
+[sample 3.123] score=0.000 n_ev=629 osam_ratio=? pred="It's like having joy in your pocket."
+[sample 3.124] score=1.000 n_ev=629 osam_ratio=? pred='Gaming party.'
+[sample 3.125] score=1.000 n_ev=629 osam_ratio=? pred='Tournament friends, old friends, and teammates.'
+[sample 3.126] score=1.000 n_ev=629 osam_ratio=? pred='Custom controller decorations.'
+[sample 3.127] score=0.333 n_ev=629 osam_ratio=? pred='A few bits for a screenplay that appeared on the big screen '
+[sample 3.128] score=1.000 n_ev=629 osam_ratio=? pred='Spider-Man'
+[sample 3.129] score=1.000 n_ev=629 osam_ratio=? pred='Iron Man'
+[sample 3.130] score=1.000 n_ev=629 osam_ratio=? pred='Inspiring quotes, photos, and little keepsakes.'
+[sample 3.131] score=1.000 n_ev=629 osam_ratio=? pred='The love and encouragement from her family.'
+[sample 3.132] score=1.000 n_ev=629 osam_ratio=? pred='Vegan ice cream.'
+[sample 3.133] score=0.133 n_ev=629 osam_ratio=? pred="7 people, 6 of them said they'd want to do it again next mon"
+[sample 3.134] score=0.500 n_ev=629 osam_ratio=? pred='Coconut milk ice cream.'
+[sample 3.135] score=0.769 n_ev=629 osam_ratio=? pred='She planned to make it for her family.'
+[sample 3.136] score=1.000 n_ev=629 osam_ratio=? pred='Four.'
+[sample 3.137] score=0.333 n_ev=629 osam_ratio=? pred='Woodhaven, a small town in the Midwest.'
+[sample 3.138] score=0.333 n_ev=629 osam_ratio=? pred='A super cool book from the 1900s with stories and sketches.'
+[sample 3.139] score=0.333 n_ev=629 osam_ratio=? pred='Loss, identity, and connection.'
+[sample 3.140] score=0.353 n_ev=629 osam_ratio=? pred='Woodhaven, a small town in the Midwest, and its interesting '
+[sample 3.141] score=0.727 n_ev=629 osam_ratio=? pred='He won his fourth video game tournament.'
+[sample 3.142] score=0.667 n_ev=629 osam_ratio=? pred='Gaming, video game tournaments.'
+[sample 3.143] score=0.000 n_ev=629 osam_ratio=? pred='It was surreal.'
+[sample 3.144] score=0.000 n_ev=629 osam_ratio=? pred='Change lives, make a difference, bring comfort, inspire othe'
+[sample 3.145] score=0.364 n_ev=629 osam_ratio=? pred='an online blog post'
+[sample 3.146] score=0.778 n_ev=629 osam_ratio=? pred='Knowing that her writing can make a difference and bring com'
+[sample 3.147] score=1.000 n_ev=629 osam_ratio=? pred='Coconut milk ice cream.'
+[sample 3.148] score=0.600 n_ev=629 osam_ratio=? pred='Always happy to share them with you.'
+[sample 3.149] score=0.667 n_ev=629 osam_ratio=? pred='She shared her book.'
+[sample 3.150] score=0.571 n_ev=629 osam_ratio=? pred='She made a delicious treat.'
+[sample 3.151] score=0.000 n_ev=629 osam_ratio=? pred='He was "buzzing" and didn\'t mention any specific celebration'
+[sample 3.152] score=1.000 n_ev=629 osam_ratio=? pred='Lactose intolerance.'
+[sample 3.153] score=1.000 n_ev=629 osam_ratio=? pred='Dairy-free margarine or coconut oil.'
+[sample 3.154] score=1.000 n_ev=629 osam_ratio=? pred='Cooking show.'
+[sample 3.155] score=1.000 n_ev=629 osam_ratio=? pred='Coconut milk ice cream.'
+[sample 3.156] score=1.000 n_ev=629 osam_ratio=? pred='Dairy-free chocolate mousse.'
+[sample 3.157] score=1.000 n_ev=629 osam_ratio=? pred='Chocolate raspberry tart.'
+[sample 3.158] score=0.889 n_ev=629 osam_ratio=? pred='Dairy-free chocolate cake with raspberries.'
+[sample 3.159] score=1.000 n_ev=629 osam_ratio=? pred='Blueberries and coconut milk.'
+[sample 3.160] score=1.000 n_ev=629 osam_ratio=? pred='Little Women'
+[sample 3.161] score=0.500 n_ev=629 osam_ratio=? pred='A cute little bookmark.'
+[sample 3.162] score=1.000 n_ev=629 osam_ratio=? pred='Catan'
+[sample 3.163] score=1.000 n_ev=629 osam_ratio=? pred='"Inception"'
+[sample 3.164] score=1.000 n_ev=629 osam_ratio=? pred='Cyberpunk 2077.'
+[sample 3.165] score=0.000 n_ev=629 osam_ratio=? pred='Video game controller'
+[sample 3.166] score=0.462 n_ev=629 osam_ratio=? pred='9 out of 10, amazing, gripping story, great actors.'
+[sample 3.167] score=0.615 n_ev=629 osam_ratio=? pred='Couch that can sit multiple people, fluffy, dimmable lights,'
+[sample 3.168] score=0.471 n_ev=629 osam_ratio=? pred='Writing, creating stories, watching them come alive, and hav'
+[sample 3.169] score=0.421 n_ev=629 osam_ratio=? pred='She listens to music, watches nature, and has her stuffed an'
+[sample 3.170] score=0.385 n_ev=629 osam_ratio=? pred='She used to have a dog named Tilly back in Michigan, but had'
+[sample 3.171] score=0.400 n_ev=629 osam_ratio=? pred="She won't let it slow her down, keeps grinding, and moving a"
+[sample 3.172] score=0.609 n_ev=629 osam_ratio=? pred='I really respect you for that and being able to bounce back '
+[sample 3.173] score=0.500 n_ev=629 osam_ratio=? pred="Don't give up, keep at it, you'll find the perfect opportuni"
+[sample 3.174] score=0.333 n_ev=629 osam_ratio=? pred='Turtles, video games, and cooking.'
+[sample 3.175] score=0.800 n_ev=629 osam_ratio=? pred='A stuffed animal dog named Tilly.'
+[sample 3.176] score=1.000 n_ev=629 osam_ratio=? pred='A movie script.'
+[sample 3.177] score=0.692 n_ev=629 osam_ratio=? pred='Seeing them come alive in her head so she can write better.'
+[sample 3.178] score=0.526 n_ev=629 osam_ratio=? pred='Everywhere: people she knows, stuff she saw, even what she i'
+[sample 3.179] score=0.571 n_ev=629 osam_ratio=? pred='Surreal, amazing, cool feeling, rewarding.'
+[sample 3.180] score=1.000 n_ev=629 osam_ratio=? pred='A combination of vegetables, fruits, and insects.'
+[sample 3.181] score=1.000 n_ev=629 osam_ratio=? pred='Coconut milk.'
+[sample 3.182] score=0.500 n_ev=629 osam_ratio=? pred='Old notebooks with her early writings.'
+[sample 3.183] score=0.500 n_ev=629 osam_ratio=? pred='Xeonoblade Chronicles'
+[sample 3.184] score=0.000 n_ev=629 osam_ratio=? pred='cute notes'
+[sample 3.185] score=1.000 n_ev=629 osam_ratio=? pred='Fantasy RPG.'
+[sample 3.186] score=1.000 n_ev=629 osam_ratio=? pred='Homemade coconut ice cream.'
+[sample 3.187] score=1.000 n_ev=629 osam_ratio=? pred='A suspenseful thriller set in a small Midwestern town.'
+[sample 3.188] score=1.000 n_ev=629 osam_ratio=? pred='Gaming content.'
+[sample 3.189] score=0.160 n_ev=629 osam_ratio=? pred='a big fan of them and thought it would be a fun idea to star'
+[sample 3.190] score=0.500 n_ev=629 osam_ratio=? pred='Gaming content.'
+[sample 3.191] score=0.609 n_ev=629 osam_ratio=? pred='Watch other peoples videos first so you get a handle on what'
+[sample 3.192] score=1.000 n_ev=629 osam_ratio=? pred='A sunset.'
+[sample 3.193] score=0.800 n_ev=629 osam_ratio=? pred='The sunset and surrounding beauty were just incredible.'
+[sample 3.194] score=0.000 n_ev=629 osam_ratio=? pred='Turtles bring me joy and peace.'
+[sample 3.195] score=0.222 n_ev=629 osam_ratio=? pred="Try some of Joanna's dairy-free chocolate and raspberry cake"
+[sample 3.196] score=0.667 n_ev=629 osam_ratio=? pred='his turtles'
+[sample 3.197] score=0.514 n_ev=629 osam_ratio=? pred="They're so cool, they make me feel calm, they don't require "
+[sample 3.198] score=0.545 n_ev=629 osam_ratio=? pred='Homemade coconut ice cream'
+
+============================================================
+OVERALL F1 (all 584 incl. skipped): 0.5763
+OVERALL F1 (answered only, 584):  0.5763
+  [MULTI_HOP] 0.5310  (111 questions)
+  [TEMPORAL] 0.6260  (130 questions)
+  [OPEN_DOMAIN] 0.1840  (32 questions)
+  [SINGLE_HOP] 0.6120  (311 questions)
+==============================================
+  Done at Wednesday 16 December 2026 12:31:36 AM IST | exit 0
+  Rows written: 584 (expect 1540)
+  Results: /home/banajmahajan/caimms/outputs/BL_locomo4_Llama-3.1-8B_full.jsonl
+==============================================
+Stopping vLLM (process group 179013)...
+BL Llama full exit 0 Wednesday 16 December 2026 12:31:37 AM IST
