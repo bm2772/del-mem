@@ -1,0 +1,67 @@
+[gpu-wait] GPU 0: 24067 MiB free -- starting (Tuesday 15 December 2026 01:01:44 AM IST)
+==============================================
+  C-AIMMS SUBSET (4 sample(s)) -> G_locomo4_Mistral-7B_guided.jsonl
+  run  : 20261215_010144_3036232 on resiliente-2003 at Tuesday 15 December 2026 01:01:45 AM IST
+  out  : /home/banajmahajan/caimms/outputs/G_locomo4_Mistral-7B_guided.jsonl
+  logs : /home/banajmahajan/caimms/outputs/run_20261215_010144_3036232.log
+==============================================
+GPU 0: 24067 MiB free -- OK
+GPUs (vLLM on 0, eval on 0, SINGLE-GPU mode, vLLM capped at 0.85):
+  0, NVIDIA GeForce RTX 4090, 15 MiB, 24564 MiB
+preflight: MiniLM retrieval encoder OK
+Ensuring port 8002 is free...
+      port 8002 free.
+[1/3] Starting vLLM on GPU 0 (port 8002)...
+      pid 3038218, log /home/banajmahajan/caimms/outputs/server_20261215_010144_3036232.log
+[2/3] Waiting for server (up to 600s)...
+      ...10s
+      ...20s
+      ...30s
+      server online (pid 3038218, model verified).
+[3/3] Starting eval on GPU 0...
+[init] MAX_SAMPLES=4  OUTPUT_FILE='/home/banajmahajan/caimms/outputs/G_locomo4_Mistral-7B_guided.jsonl'
+[init] Answering through vLLM (mistralai/Mistral-7B-Instruct-v0.3), no delta-mem.
+
+[init] Loading dataset from /home/banajmahajan/caimms/del-mem/delta-Mem/data/locomo10.json
+[init] 10 samples loaded.
+[sample 0] Building CTC graph (419 turns, 199 questions)...
+[sample 0] Graph ready: ? nodes.
+[sample 0] Experience bank: empty.
+[sample 0] dates_resolved=True
+[sample 0.0] evidence after filter: 6 strings
+[sample 0.0] score=0.462 n_ev=6 osam_ratio=? pred=' Caroline went to the LGBTQ support group on 7 May, 2023.'
+[sample 0.1] evidence after filter: 5 strings
+[sample 0.1] score=0.286 n_ev=5 osam_ratio=? pred=' Melanie painted a sunrise last year (2022).'
+[sample 0.2] evidence after filter: 6 strings
+[sample 0.2] score=0.333 n_ev=6 osam_ratio=? pred=' Counseling, Mental Health'
+[sample 0.3] evidence after filter: 3 strings
+[sample 0.3] score=0.000 n_ev=3 osam_ratio=? pred=' Caroline did not research anything in the provided conversa'
+[sample 0.4] evidence after filter: 1 strings
+[sample 0.4] score=0.000 n_ev=1 osam_ratio=? pred=' Caroline is not explicitly identified, but she expresses a '
+[sample 0.5] evidence after filter: 5 strings
+[sample 0.5] score=0.533 n_ev=5 osam_ratio=? pred=' Melanie ran a charity race on the Saturday before 25 May, 2'
+[sample 0.6] evidence after filter: 6 strings
+[sample 0.6] score=0.250 n_ev=6 osam_ratio=? pred=' Melanie went camping in June and July 2023, and is planning'
+[sample 0.7] evidence after filter: 6 strings
+[sample 0.7] score=0.000 n_ev=6 osam_ratio=? pred=' Friends with Melanie.'
+[sample 0.8] evidence after filter: 6 strings
+[sample 0.8] score=0.667 n_ev=6 osam_ratio=? pred=' Caroline gave a speech at a school the week before 9 June, '
+[sample 0.9] evidence after filter: 6 strings
+[sample 0.9] score=0.150 n_ev=6 osam_ratio=? pred=' Caroline met up with her friends last week (before 6 July, '
+[sample 0.10] evidence after filter: 6 strings
+[sample 0.10] score=0.308 n_ev=6 osam_ratio=? pred=' Caroline has had her current group of friends for 4 years.'
+[sample 0.11] evidence after filter: 5 strings
+[sample 0.11] score=0.000 n_ev=5 osam_ratio=? pred=' Caroline moved 4 years ago (implied from context).'
+[sample 0.12] evidence after filter: 6 strings
+[sample 0.12] score=0.000 n_ev=6 osam_ratio=? pred=' The conversations do not provide information about Caroline'
+[sample 0.13] evidence after filter: 4 strings
+[sample 0.13] score=0.375 n_ev=4 osam_ratio=? pred=' Caroline decided to pursue a career in counseling and menta'
+[sample 0.14] evidence after filter: 5 strings
+[sample 0.14] score=0.000 n_ev=5 osam_ratio=? pred=' Yes, Caroline still wants to pursue counseling as a career,'
+[FATAL] graph LLM appears dead: 15/15 of the first answered questions routed ENTIRELY via fail_open_parse_failed -- the vLLM server at http://localhost:8002/v1 is not returning parseable JSON (stale/wrong server or crashed). Fix vLLM and re-run; the checkpoint keeps what is already done. Refusing to grind through the full set.
+==============================================
+  Done at Tuesday 15 December 2026 01:09:59 AM IST | exit 1
+  Rows written: 15 (expect 1540)
+  Results: /home/banajmahajan/caimms/outputs/G_locomo4_Mistral-7B_guided.jsonl
+==============================================
+Stopping vLLM (process group 3038218)...
