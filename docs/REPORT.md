@@ -1,6 +1,6 @@
 # IterRet with δ-mem: tests, changes and final configuration
 
-*Status: draft, 2026-12-15. All runs reported here are complete.*
+*Status: draft, 2026-12-16. All runs reported here are complete.*
 
 ## 1. Starting point and goals
 
@@ -556,6 +556,19 @@ We did not run vanilla mode inside our pipeline on LoCoMo. The authors' own code
 | Full LoCoMo, retrieval configuration of Section 3 | F1 0.487 |
 | LongMemEval, 300 questions | judge accuracy 0.480 |
 | Qasper, 200 papers | F1 0.450 |
+
+**Against the baselines (Qwen3-4B-Instruct-2507, LoCoMo-4, 584 questions).** Every row uses the same date-resolved passages. The last column is the final configuration's F1 minus the row's F1, paired by question, with a 95% bootstrap interval.
+
+| System | F1 | Multi-hop | Temporal | Open-domain | Single-hop | Passages read (median) | Final config. minus this row |
+|---|---|---|---|---|---|---|---|
+| Flat top-36 similarity search + δ-mem | 0.412 | 0.375 | 0.551 | 0.075 | 0.402 | 36 | **+0.059** (+0.035 to +0.083) |
+| IterRet, no δ-mem | 0.435 | 0.411 | 0.572 | 0.069 | 0.424 | 23 | **+0.036** (+0.020 to +0.055) |
+| Whole conversation, no retrieval, no δ-mem | 0.448 | 0.395 | 0.508 | 0.108 | **0.476** | all | +0.023 (0.000 to +0.049) |
+| **IterRet + δ-mem (final configuration)** | **0.471** | **0.439** | **0.597** | **0.108** | 0.467 | 23 | — |
+
+- The final configuration is ahead of all three baselines. The lead over flat similarity search and over IterRet without δ-mem is significant; the lead over the whole conversation is at the edge of significance.
+- The whole conversation is still the best on single-hop questions (0.476 vs 0.467). The final configuration's advantage comes from temporal (+0.089 over the whole conversation) and multi-hop (+0.044) questions.
+- The final configuration reads a median of 23 passages, fewer than flat search's 36 and a small fraction of the whole conversation.
 
 | Setting | Value |
 |---|---|
